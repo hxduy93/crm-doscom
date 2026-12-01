@@ -27,7 +27,7 @@ const TOI_DA_MOI_LAN = 50;      // chặn trên, phòng khi Sheet chết cả tu
 
 // Nhãn sản phẩm -> tab đích trong file Sheet "Data D1 Thái Lan".
 const TAB = { N911TH: "NOMA 911 TH" };   // D1TH không gửi sheet_tab -> vào tab đầu tiên
-const COD_MAC_DINH = { D1TH: 3590, N911TH: 0 };
+const COD_MAC_DINH = { D1TH: 3590, N911TH: 0, D2PTH: 3990 };
 
 async function daySangSheet(url, row) {
   // Cột thời gian trong Sheet là lúc Apps Script NHẬN được, không phải lúc khách đặt.
@@ -71,7 +71,7 @@ export async function buDonThai(env) {
       `SELECT id, product, product_label, name, phone, province, note, source, url,
               referrer, pancake, created_at, created_date
          FROM landing_leads
-        WHERE product IN ('D1TH','N911TH')
+        WHERE product IN ('D1TH','N911TH','D2PTH')
           AND created_at >= strftime('%s','now') - ?
           AND pancake LIKE 'sheet_%'
           AND pancake NOT IN ('sheet_ok','sheet_ok_bu')

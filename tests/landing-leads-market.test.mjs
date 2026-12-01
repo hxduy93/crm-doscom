@@ -27,6 +27,9 @@ test("isThaiProduct chỉ đúng với mã đã khai, không bắt theo đuôi '
   assert.equal(isThaiProduct("D1TH"), true);
   // 21/08/2026: landing NOMA 911 tiếng Thái (noma120.asia) ghi product=N911TH.
   assert.equal(isThaiProduct("N911TH"), true);
+  // 01/12/2026: shop noma955.click/ws bán D2 Pro Thái, ghi product=D2PTH.
+  assert.equal(isThaiProduct("D2PTH"), true);
+  assert.equal(isThaiProduct("D2PRO"), false);     // D2 Pro bản Việt, phải ở rổ VN
   assert.equal(isThaiProduct("NOMA911"), false);   // mã bản Việt, phải ở rổ VN
   assert.equal(isThaiProduct("D1"), false);
   assert.equal(isThaiProduct("DR1"), false);
