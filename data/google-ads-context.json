@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30 16:06",
+  "generated_at": "2026-12-01 23:42",
   "source_data_date_range": {
-    "start_7d": "2026-11-23",
-    "end": "2026-11-29",
-    "start_30d": "2026-10-31"
+    "start_7d": "2026-11-24",
+    "end": "2026-11-30",
+    "start_30d": "2026-11-01"
   },
   "ga_account": {
     "id": "477-705-2298",
@@ -41,57 +41,53 @@
     }
   },
   "summary": {
-    "total_spend_30d_vnd": 61936505.0,
-    "total_clicks_30d": 8372,
-    "total_impressions_30d": 366581,
+    "total_spend_30d_vnd": 61479905.0,
+    "total_clicks_30d": 8305,
+    "total_impressions_30d": 366987,
     "active_campaigns_30d": 12,
     "total_campaigns": 12
   },
   "roas_proxy": {
-    "google_ads_spend_30d": 61936505.0,
-    "website_revenue_30d_vnd": 149575000.0,
-    "roas_overall": 2.41,
+    "google_ads_spend_30d": 61479905.0,
+    "website_revenue_30d_vnd": 159222000.0,
+    "roas_overall": 2.59,
     "target_roas": 3.0,
     "status": "borderline",
     "note": "ROAS = Pancake Website revenue (30d) / Google Ads spend (30d). Proxy — mua qua Zalo/Hotline sau khi thay Google Ads khong count vao day."
   },
   "website_revenue_pancake": {
-    "total_30d": 149575000.0,
-    "orders_30d": 90,
+    "total_30d": 159222000.0,
+    "orders_30d": 94,
     "by_status": {
       "delivered": {
-        "revenue": 110772000.0,
+        "revenue": 111007000.0,
         "orders": 69
       },
-      "returning": {
-        "revenue": 234000.0,
-        "orders": 1
-      },
       "returned": {
-        "revenue": 10315000.0,
-        "orders": 4
+        "revenue": 10549000.0,
+        "orders": 5
       },
       "canceled": {
         "revenue": 5415000.0,
         "orders": 4
       },
       "other": {
-        "revenue": 22839000.0,
-        "orders": 12
+        "revenue": 32251000.0,
+        "orders": 16
       }
     },
     "by_source": {
       "WEBSITE": {
-        "revenue": 77597000.0,
-        "orders": 55
+        "revenue": 78059000.0,
+        "orders": 58
       },
       "ZALO_OA": {
-        "revenue": 35378000.0,
-        "orders": 23
+        "revenue": 34663000.0,
+        "orders": 22
       },
       "HOTLINE": {
-        "revenue": 36600000.0,
-        "orders": 12
+        "revenue": 46500000.0,
+        "orders": 14
       }
     },
     "note": "Gộp 3 nguồn POS: WEBSITE + ZALO_OA + HOTLINE (filter 'Website' trên POS). Loại DUY + PHUONG_NAM (team FB Ads). Match: delivered + other. Excluded returning/returned/canceled/refunded."
@@ -100,8 +96,8 @@
     "today": {
       "label": "Hôm nay",
       "date_range": {
-        "start": "2026-11-30",
-        "end": "2026-11-30"
+        "start": "2026-12-01",
+        "end": "2026-12-01"
       },
       "total_spend": 0,
       "total_clicks": 0,
@@ -193,38 +189,38 @@
     "yesterday": {
       "label": "Hôm qua",
       "date_range": {
-        "start": "2026-11-29",
-        "end": "2026-11-29"
+        "start": "2026-11-30",
+        "end": "2026-11-30"
       },
-      "total_spend": 1899120,
-      "total_clicks": 307,
-      "total_impressions": 13912,
+      "total_spend": 1774394,
+      "total_clicks": 278,
+      "total_impressions": 13233,
       "categories": {
         "MAY_DO": {
           "label": "Máy dò",
-          "spend": 745451,
-          "clicks": 75,
-          "impressions": 2054,
-          "ctr": 0.0365,
-          "cpc": 9939,
+          "spend": 663467,
+          "clicks": 59,
+          "impressions": 2093,
+          "ctr": 0.0282,
+          "cpc": 11245,
           "campaigns_count": 2
         },
         "CAMERA_WIFI": {
           "label": "Camera wifi",
-          "spend": 293027,
-          "clicks": 91,
-          "impressions": 4647,
-          "ctr": 0.0196,
-          "cpc": 3220,
+          "spend": 244785,
+          "clicks": 65,
+          "impressions": 4002,
+          "ctr": 0.0162,
+          "cpc": 3766,
           "campaigns_count": 2
         },
         "CAMERA_4G": {
           "label": "Camera 4G",
-          "spend": 175309,
-          "clicks": 68,
-          "impressions": 4291,
-          "ctr": 0.0158,
-          "cpc": 2578,
+          "spend": 182689,
+          "clicks": 67,
+          "impressions": 4269,
+          "ctr": 0.0157,
+          "cpc": 2727,
           "campaigns_count": 2
         },
         "CAMERA_VIDEO_CALL": {
@@ -238,20 +234,20 @@
         },
         "GHI_AM": {
           "label": "Máy ghi âm",
-          "spend": 452510,
-          "clicks": 52,
-          "impressions": 625,
-          "ctr": 0.0832,
-          "cpc": 8702,
+          "spend": 424564,
+          "clicks": 56,
+          "impressions": 558,
+          "ctr": 0.1004,
+          "cpc": 7582,
           "campaigns_count": 2
         },
         "CHONG_GHI_AM": {
           "label": "Chống ghi âm",
-          "spend": 232823,
-          "clicks": 21,
-          "impressions": 2295,
-          "ctr": 0.0092,
-          "cpc": 11087,
+          "spend": 258888,
+          "clicks": 31,
+          "impressions": 2311,
+          "ctr": 0.0134,
+          "cpc": 8351,
           "campaigns_count": 2
         },
         "DINH_VI": {
@@ -287,7 +283,193 @@
       "label": "Tuần này",
       "date_range": {
         "start": "2026-11-30",
-        "end": "2026-11-30"
+        "end": "2026-12-01"
+      },
+      "total_spend": 1774394,
+      "total_clicks": 278,
+      "total_impressions": 13233,
+      "categories": {
+        "MAY_DO": {
+          "label": "Máy dò",
+          "spend": 663467,
+          "clicks": 59,
+          "impressions": 2093,
+          "ctr": 0.0282,
+          "cpc": 11245,
+          "campaigns_count": 2
+        },
+        "CAMERA_WIFI": {
+          "label": "Camera wifi",
+          "spend": 244785,
+          "clicks": 65,
+          "impressions": 4002,
+          "ctr": 0.0162,
+          "cpc": 3766,
+          "campaigns_count": 2
+        },
+        "CAMERA_4G": {
+          "label": "Camera 4G",
+          "spend": 182689,
+          "clicks": 67,
+          "impressions": 4269,
+          "ctr": 0.0157,
+          "cpc": 2727,
+          "campaigns_count": 2
+        },
+        "CAMERA_VIDEO_CALL": {
+          "label": "Camera gọi video 2 chiều",
+          "spend": 0,
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "campaigns_count": 0
+        },
+        "GHI_AM": {
+          "label": "Máy ghi âm",
+          "spend": 424564,
+          "clicks": 56,
+          "impressions": 558,
+          "ctr": 0.1004,
+          "cpc": 7582,
+          "campaigns_count": 2
+        },
+        "CHONG_GHI_AM": {
+          "label": "Chống ghi âm",
+          "spend": 258888,
+          "clicks": 31,
+          "impressions": 2311,
+          "ctr": 0.0134,
+          "cpc": 8351,
+          "campaigns_count": 2
+        },
+        "DINH_VI": {
+          "label": "Định vị",
+          "spend": 0,
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "campaigns_count": 0
+        },
+        "NOMA": {
+          "label": "NOMA",
+          "spend": 0,
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "campaigns_count": 0
+        },
+        "OTHER": {
+          "label": "Khác",
+          "spend": 0,
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "campaigns_count": 0
+        }
+      }
+    },
+    "last_week": {
+      "label": "Tuần trước",
+      "date_range": {
+        "start": "2026-11-23",
+        "end": "2026-11-29"
+      },
+      "total_spend": 12341269,
+      "total_clicks": 1854,
+      "total_impressions": 77380,
+      "categories": {
+        "MAY_DO": {
+          "label": "Máy dò",
+          "spend": 4577310,
+          "clicks": 437,
+          "impressions": 12128,
+          "ctr": 0.036,
+          "cpc": 10474,
+          "campaigns_count": 2
+        },
+        "CAMERA_WIFI": {
+          "label": "Camera wifi",
+          "spend": 1646385,
+          "clicks": 444,
+          "impressions": 28362,
+          "ctr": 0.0157,
+          "cpc": 3708,
+          "campaigns_count": 2
+        },
+        "CAMERA_4G": {
+          "label": "Camera 4G",
+          "spend": 1270088,
+          "clicks": 434,
+          "impressions": 21184,
+          "ctr": 0.0205,
+          "cpc": 2926,
+          "campaigns_count": 2
+        },
+        "CAMERA_VIDEO_CALL": {
+          "label": "Camera gọi video 2 chiều",
+          "spend": 0,
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "campaigns_count": 0
+        },
+        "GHI_AM": {
+          "label": "Máy ghi âm",
+          "spend": 3319651,
+          "clicks": 397,
+          "impressions": 4176,
+          "ctr": 0.0951,
+          "cpc": 8362,
+          "campaigns_count": 2
+        },
+        "CHONG_GHI_AM": {
+          "label": "Chống ghi âm",
+          "spend": 1527836,
+          "clicks": 142,
+          "impressions": 11530,
+          "ctr": 0.0123,
+          "cpc": 10759,
+          "campaigns_count": 2
+        },
+        "DINH_VI": {
+          "label": "Định vị",
+          "spend": 0,
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "campaigns_count": 0
+        },
+        "NOMA": {
+          "label": "NOMA",
+          "spend": 0,
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "campaigns_count": 0
+        },
+        "OTHER": {
+          "label": "Khác",
+          "spend": 0,
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "campaigns_count": 0
+        }
+      }
+    },
+    "this_month": {
+      "label": "Tháng này",
+      "date_range": {
+        "start": "2026-12-01",
+        "end": "2026-12-01"
       },
       "total_spend": 0,
       "total_clicks": 0,
@@ -376,134 +558,41 @@
         }
       }
     },
-    "last_week": {
-      "label": "Tuần trước",
+    "last_month": {
+      "label": "Tháng trước",
       "date_range": {
-        "start": "2026-11-23",
-        "end": "2026-11-29"
+        "start": "2026-11-01",
+        "end": "2026-11-30"
       },
-      "total_spend": 12366134,
-      "total_clicks": 1858,
-      "total_impressions": 77380,
+      "total_spend": 61479905,
+      "total_clicks": 8305,
+      "total_impressions": 366987,
       "categories": {
         "MAY_DO": {
           "label": "Máy dò",
-          "spend": 4594027,
-          "clicks": 438,
-          "impressions": 12128,
-          "ctr": 0.0361,
-          "cpc": 10489,
+          "spend": 24887344,
+          "clicks": 1882,
+          "impressions": 58753,
+          "ctr": 0.032,
+          "cpc": 13224,
           "campaigns_count": 2
         },
         "CAMERA_WIFI": {
           "label": "Camera wifi",
-          "spend": 1651680,
-          "clicks": 445,
-          "impressions": 28362,
-          "ctr": 0.0157,
+          "spend": 8062843,
+          "clicks": 2172,
+          "impressions": 128410,
+          "ctr": 0.0169,
           "cpc": 3712,
           "campaigns_count": 2
         },
         "CAMERA_4G": {
           "label": "Camera 4G",
-          "spend": 1272940,
-          "clicks": 436,
-          "impressions": 21184,
-          "ctr": 0.0206,
-          "cpc": 2920,
-          "campaigns_count": 2
-        },
-        "CAMERA_VIDEO_CALL": {
-          "label": "Camera gọi video 2 chiều",
-          "spend": 0,
-          "clicks": 0,
-          "impressions": 0,
-          "ctr": 0,
-          "cpc": 0,
-          "campaigns_count": 0
-        },
-        "GHI_AM": {
-          "label": "Máy ghi âm",
-          "spend": 3319651,
-          "clicks": 397,
-          "impressions": 4176,
-          "ctr": 0.0951,
-          "cpc": 8362,
-          "campaigns_count": 2
-        },
-        "CHONG_GHI_AM": {
-          "label": "Chống ghi âm",
-          "spend": 1527836,
-          "clicks": 142,
-          "impressions": 11530,
-          "ctr": 0.0123,
-          "cpc": 10759,
-          "campaigns_count": 2
-        },
-        "DINH_VI": {
-          "label": "Định vị",
-          "spend": 0,
-          "clicks": 0,
-          "impressions": 0,
-          "ctr": 0,
-          "cpc": 0,
-          "campaigns_count": 0
-        },
-        "NOMA": {
-          "label": "NOMA",
-          "spend": 0,
-          "clicks": 0,
-          "impressions": 0,
-          "ctr": 0,
-          "cpc": 0,
-          "campaigns_count": 0
-        },
-        "OTHER": {
-          "label": "Khác",
-          "spend": 0,
-          "clicks": 0,
-          "impressions": 0,
-          "ctr": 0,
-          "cpc": 0,
-          "campaigns_count": 0
-        }
-      }
-    },
-    "this_month": {
-      "label": "Tháng này",
-      "date_range": {
-        "start": "2026-11-01",
-        "end": "2026-11-30"
-      },
-      "total_spend": 59730376,
-      "total_clicks": 8031,
-      "total_impressions": 353754,
-      "categories": {
-        "MAY_DO": {
-          "label": "Máy dò",
-          "spend": 24240595,
-          "clicks": 1824,
-          "impressions": 56660,
-          "ctr": 0.0322,
-          "cpc": 13290,
-          "campaigns_count": 2
-        },
-        "CAMERA_WIFI": {
-          "label": "Camera wifi",
-          "spend": 7823353,
-          "clicks": 2108,
-          "impressions": 124408,
-          "ctr": 0.0169,
-          "cpc": 3711,
-          "campaigns_count": 2
-        },
-        "CAMERA_4G": {
-          "label": "Camera 4G",
-          "spend": 6847727,
-          "clicks": 1634,
-          "impressions": 99636,
+          "spend": 7027563,
+          "clicks": 1699,
+          "impressions": 103905,
           "ctr": 0.0164,
-          "cpc": 4191,
+          "cpc": 4136,
           "campaigns_count": 3
         },
         "CAMERA_VIDEO_CALL": {
@@ -517,20 +606,20 @@
         },
         "GHI_AM": {
           "label": "Máy ghi âm",
-          "spend": 12242436,
-          "clicks": 1628,
-          "impressions": 20489,
-          "ctr": 0.0795,
-          "cpc": 7520,
+          "spend": 12667000,
+          "clicks": 1684,
+          "impressions": 21047,
+          "ctr": 0.08,
+          "cpc": 7522,
           "campaigns_count": 2
         },
         "CHONG_GHI_AM": {
           "label": "Chống ghi âm",
-          "spend": 6775574,
-          "clicks": 689,
-          "impressions": 50930,
+          "spend": 7034463,
+          "clicks": 720,
+          "impressions": 53241,
           "ctr": 0.0135,
-          "cpc": 9834,
+          "cpc": 9770,
           "campaigns_count": 2
         },
         "DINH_VI": {
@@ -562,134 +651,41 @@
         }
       }
     },
-    "last_month": {
-      "label": "Tháng trước",
-      "date_range": {
-        "start": "2026-10-01",
-        "end": "2026-10-31"
-      },
-      "total_spend": 74234942,
-      "total_clicks": 10309,
-      "total_impressions": 440085,
-      "categories": {
-        "MAY_DO": {
-          "label": "Máy dò",
-          "spend": 21459582,
-          "clicks": 1803,
-          "impressions": 12870,
-          "ctr": 0.1401,
-          "cpc": 11902,
-          "campaigns_count": 2
-        },
-        "CAMERA_WIFI": {
-          "label": "Camera wifi",
-          "spend": 11424427,
-          "clicks": 2726,
-          "impressions": 172959,
-          "ctr": 0.0158,
-          "cpc": 4191,
-          "campaigns_count": 2
-        },
-        "CAMERA_4G": {
-          "label": "Camera 4G",
-          "spend": 7891883,
-          "clicks": 2073,
-          "impressions": 146778,
-          "ctr": 0.0141,
-          "cpc": 3807,
-          "campaigns_count": 2
-        },
-        "CAMERA_VIDEO_CALL": {
-          "label": "Camera gọi video 2 chiều",
-          "spend": 0,
-          "clicks": 0,
-          "impressions": 0,
-          "ctr": 0,
-          "cpc": 0,
-          "campaigns_count": 0
-        },
-        "GHI_AM": {
-          "label": "Máy ghi âm",
-          "spend": 13877586,
-          "clicks": 1735,
-          "impressions": 24627,
-          "ctr": 0.0705,
-          "cpc": 7999,
-          "campaigns_count": 2
-        },
-        "CHONG_GHI_AM": {
-          "label": "Chống ghi âm",
-          "spend": 7422310,
-          "clicks": 912,
-          "impressions": 70366,
-          "ctr": 0.013,
-          "cpc": 8138,
-          "campaigns_count": 2
-        },
-        "DINH_VI": {
-          "label": "Định vị",
-          "spend": 0,
-          "clicks": 0,
-          "impressions": 0,
-          "ctr": 0,
-          "cpc": 0,
-          "campaigns_count": 0
-        },
-        "NOMA": {
-          "label": "NOMA",
-          "spend": 0,
-          "clicks": 0,
-          "impressions": 0,
-          "ctr": 0,
-          "cpc": 0,
-          "campaigns_count": 0
-        },
-        "OTHER": {
-          "label": "Khác",
-          "spend": 12159153,
-          "clicks": 1060,
-          "impressions": 12485,
-          "ctr": 0.0849,
-          "cpc": 11471,
-          "campaigns_count": 1
-        }
-      }
-    },
     "last_7d": {
       "label": "7 ngày qua",
       "date_range": {
-        "start": "2026-11-23",
-        "end": "2026-11-29"
+        "start": "2026-11-24",
+        "end": "2026-11-30"
       },
-      "total_spend": 12366134,
-      "total_clicks": 1858,
-      "total_impressions": 77380,
+      "total_spend": 12448782,
+      "total_clicks": 1882,
+      "total_impressions": 79064,
       "categories": {
         "MAY_DO": {
           "label": "Máy dò",
-          "spend": 4594027,
+          "spend": 4640091,
           "clicks": 438,
-          "impressions": 12128,
-          "ctr": 0.0361,
-          "cpc": 10489,
+          "impressions": 12113,
+          "ctr": 0.0362,
+          "cpc": 10594,
           "campaigns_count": 2
         },
         "CAMERA_WIFI": {
           "label": "Camera wifi",
-          "spend": 1651680,
-          "clicks": 445,
-          "impressions": 28362,
-          "ctr": 0.0157,
-          "cpc": 3712,
+          "spend": 1650031,
+          "clicks": 436,
+          "impressions": 26022,
+          "ctr": 0.0168,
+          "cpc": 3784,
           "campaigns_count": 2
         },
         "CAMERA_4G": {
           "label": "Camera 4G",
-          "spend": 1272940,
-          "clicks": 436,
-          "impressions": 21184,
-          "ctr": 0.0206,
-          "cpc": 2920,
+          "spend": 1296340,
+          "clicks": 456,
+          "impressions": 25167,
+          "ctr": 0.0181,
+          "cpc": 2843,
           "campaigns_count": 2
         },
         "CAMERA_VIDEO_CALL": {
@@ -703,20 +699,20 @@
         },
         "GHI_AM": {
           "label": "Máy ghi âm",
-          "spend": 3319651,
-          "clicks": 397,
-          "impressions": 4176,
-          "ctr": 0.0951,
-          "cpc": 8362,
+          "spend": 3293369,
+          "clicks": 400,
+          "impressions": 4035,
+          "ctr": 0.0991,
+          "cpc": 8233,
           "campaigns_count": 2
         },
         "CHONG_GHI_AM": {
           "label": "Chống ghi âm",
-          "spend": 1527836,
-          "clicks": 142,
-          "impressions": 11530,
-          "ctr": 0.0123,
-          "cpc": 10759,
+          "spend": 1568951,
+          "clicks": 152,
+          "impressions": 11727,
+          "ctr": 0.013,
+          "cpc": 10322,
           "campaigns_count": 2
         },
         "DINH_VI": {
@@ -751,38 +747,38 @@
     "last_30d": {
       "label": "30 ngày qua",
       "date_range": {
-        "start": "2026-10-31",
-        "end": "2026-11-29"
+        "start": "2026-11-01",
+        "end": "2026-11-30"
       },
-      "total_spend": 61936506,
-      "total_clicks": 8372,
-      "total_impressions": 366581,
+      "total_spend": 61479905,
+      "total_clicks": 8305,
+      "total_impressions": 366987,
       "categories": {
         "MAY_DO": {
           "label": "Máy dò",
-          "spend": 24919034,
-          "clicks": 1875,
-          "impressions": 57321,
-          "ctr": 0.0327,
-          "cpc": 13290,
+          "spend": 24887344,
+          "clicks": 1882,
+          "impressions": 58753,
+          "ctr": 0.032,
+          "cpc": 13224,
           "campaigns_count": 2
         },
         "CAMERA_WIFI": {
           "label": "Camera wifi",
-          "spend": 8142007,
-          "clicks": 2206,
-          "impressions": 129301,
-          "ctr": 0.0171,
-          "cpc": 3691,
+          "spend": 8062843,
+          "clicks": 2172,
+          "impressions": 128410,
+          "ctr": 0.0169,
+          "cpc": 3712,
           "campaigns_count": 2
         },
         "CAMERA_4G": {
           "label": "Camera 4G",
-          "spend": 7155632,
-          "clicks": 1715,
-          "impressions": 103786,
-          "ctr": 0.0165,
-          "cpc": 4172,
+          "spend": 7027563,
+          "clicks": 1699,
+          "impressions": 103905,
+          "ctr": 0.0164,
+          "cpc": 4136,
           "campaigns_count": 3
         },
         "CAMERA_VIDEO_CALL": {
@@ -796,20 +792,20 @@
         },
         "GHI_AM": {
           "label": "Máy ghi âm",
-          "spend": 12628051,
+          "spend": 12667000,
           "clicks": 1684,
-          "impressions": 21270,
-          "ctr": 0.0792,
-          "cpc": 7499,
+          "impressions": 21047,
+          "ctr": 0.08,
+          "cpc": 7522,
           "campaigns_count": 2
         },
         "CHONG_GHI_AM": {
           "label": "Chống ghi âm",
-          "spend": 6966830,
-          "clicks": 719,
-          "impressions": 53054,
-          "ctr": 0.0136,
-          "cpc": 9690,
+          "spend": 7034463,
+          "clicks": 720,
+          "impressions": 53241,
+          "ctr": 0.0135,
+          "cpc": 9770,
           "campaigns_count": 2
         },
         "DINH_VI": {
@@ -832,11 +828,11 @@
         },
         "OTHER": {
           "label": "Khác",
-          "spend": 2124951,
-          "clicks": 173,
-          "impressions": 1849,
-          "ctr": 0.0936,
-          "cpc": 12283,
+          "spend": 1800692,
+          "clicks": 148,
+          "impressions": 1631,
+          "ctr": 0.0907,
+          "cpc": 12167,
           "campaigns_count": 1
         }
       }
@@ -844,38 +840,38 @@
     "last_90d": {
       "label": "90 ngày qua",
       "date_range": {
-        "start": "2026-09-01",
-        "end": "2026-11-29"
+        "start": "2026-09-02",
+        "end": "2026-11-30"
       },
-      "total_spend": 214141790,
-      "total_clicks": 28409,
-      "total_impressions": 1377946,
+      "total_spend": 215891318,
+      "total_clicks": 28683,
+      "total_impressions": 1391179,
       "categories": {
         "MAY_DO": {
           "label": "Máy dò",
-          "spend": 73859385,
-          "clicks": 5891,
-          "impressions": 245709,
+          "spend": 74506134,
+          "clicks": 5949,
+          "impressions": 247802,
           "ctr": 0.024,
-          "cpc": 12538,
+          "cpc": 12524,
           "campaigns_count": 2
         },
         "CAMERA_WIFI": {
           "label": "Camera wifi",
-          "spend": 31464455,
-          "clicks": 7340,
-          "impressions": 468766,
+          "spend": 31703944,
+          "clicks": 7404,
+          "impressions": 472768,
           "ctr": 0.0157,
-          "cpc": 4287,
+          "cpc": 4282,
           "campaigns_count": 2
         },
         "CAMERA_4G": {
           "label": "Camera 4G",
-          "spend": 21994993,
-          "clicks": 5462,
-          "impressions": 378224,
+          "spend": 22174829,
+          "clicks": 5527,
+          "impressions": 382493,
           "ctr": 0.0144,
-          "cpc": 4027,
+          "cpc": 4012,
           "campaigns_count": 3
         },
         "CAMERA_VIDEO_CALL": {
@@ -889,20 +885,20 @@
         },
         "GHI_AM": {
           "label": "Máy ghi âm",
-          "spend": 39964618,
-          "clicks": 4999,
-          "impressions": 68653,
-          "ctr": 0.0728,
-          "cpc": 7995,
+          "spend": 40389183,
+          "clicks": 5055,
+          "impressions": 69211,
+          "ctr": 0.073,
+          "cpc": 7990,
           "campaigns_count": 2
         },
         "CHONG_GHI_AM": {
           "label": "Chống ghi âm",
-          "spend": 21058402,
-          "clicks": 2379,
-          "impressions": 189000,
+          "spend": 21317290,
+          "clicks": 2410,
+          "impressions": 191311,
           "ctr": 0.0126,
-          "cpc": 8852,
+          "cpc": 8845,
           "campaigns_count": 2
         },
         "DINH_VI": {
@@ -975,62 +971,62 @@
   ],
   "per_category": {
     "CHONG_GHI_AM": {
-      "spend_30d": 6966830.0,
-      "spend_7d": 1527836.0,
-      "clicks_30d": 719,
-      "impressions_30d": 53054,
-      "ctr_30d": 0.0136,
-      "cpc_30d": 9690.0,
-      "spend_trend_7d_pct": -3.6,
+      "spend_30d": 7034463.0,
+      "spend_7d": 1568951.0,
+      "clicks_30d": 720,
+      "impressions_30d": 53241,
+      "ctr_30d": 0.0135,
+      "cpc_30d": 9770.0,
+      "spend_trend_7d_pct": 0.8,
       "campaign_count": 2
     },
     "CAMERA_4G": {
-      "spend_30d": 7155632.0,
-      "spend_7d": 1272940.0,
-      "clicks_30d": 1715,
-      "impressions_30d": 103786,
-      "ctr_30d": 0.0165,
-      "cpc_30d": 4172.0,
-      "spend_trend_7d_pct": -28.7,
+      "spend_30d": 7027563.0,
+      "spend_7d": 1296340.0,
+      "clicks_30d": 1699,
+      "impressions_30d": 103905,
+      "ctr_30d": 0.0164,
+      "cpc_30d": 4136.0,
+      "spend_trend_7d_pct": -17.6,
       "campaign_count": 3
     },
     "MAY_DO": {
-      "spend_30d": 24919034.0,
-      "spend_7d": 4594027.0,
-      "clicks_30d": 1875,
-      "impressions_30d": 57321,
-      "ctr_30d": 0.0327,
-      "cpc_30d": 13290.0,
-      "spend_trend_7d_pct": -16.0,
+      "spend_30d": 24887344.0,
+      "spend_7d": 4640091.0,
+      "clicks_30d": 1882,
+      "impressions_30d": 58753,
+      "ctr_30d": 0.032,
+      "cpc_30d": 13224.0,
+      "spend_trend_7d_pct": -8.9,
       "campaign_count": 2
     },
     "CAMERA_WIFI": {
-      "spend_30d": 8142006.0,
-      "spend_7d": 1651680.0,
-      "clicks_30d": 2206,
-      "impressions_30d": 129301,
-      "ctr_30d": 0.0171,
-      "cpc_30d": 3691.0,
-      "spend_trend_7d_pct": -17.3,
+      "spend_30d": 8062843.0,
+      "spend_7d": 1650031.0,
+      "clicks_30d": 2172,
+      "impressions_30d": 128410,
+      "ctr_30d": 0.0169,
+      "cpc_30d": 3712.0,
+      "spend_trend_7d_pct": -20.3,
       "campaign_count": 2
     },
     "GHI_AM": {
-      "spend_30d": 12628052.0,
-      "spend_7d": 3319651.0,
+      "spend_30d": 12667000.0,
+      "spend_7d": 3293369.0,
       "clicks_30d": 1684,
-      "impressions_30d": 21270,
-      "ctr_30d": 0.0792,
-      "cpc_30d": 7499.0,
-      "spend_trend_7d_pct": 16.2,
+      "impressions_30d": 21047,
+      "ctr_30d": 0.08,
+      "cpc_30d": 7522.0,
+      "spend_trend_7d_pct": 11.6,
       "campaign_count": 2
     },
     "OTHER": {
-      "spend_30d": 2124951.0,
+      "spend_30d": 1800692.0,
       "spend_7d": 0.0,
-      "clicks_30d": 173,
-      "impressions_30d": 1849,
-      "ctr_30d": 0.0936,
-      "cpc_30d": 12283.0,
+      "clicks_30d": 148,
+      "impressions_30d": 1631,
+      "ctr_30d": 0.0907,
+      "cpc_30d": 12167.0,
       "spend_trend_7d_pct": 0,
       "campaign_count": 1
     }
@@ -1041,24 +1037,24 @@
       "channel": "DISPLAY_RMK",
       "ctr_low_threshold": 0.005,
       "ctr_critical_threshold": 0.003,
-      "spend_30d": 959113.0,
-      "spend_7d": 187704.0,
-      "spend_prior_7d": 201029.0,
-      "clicks_30d": 471,
-      "clicks_7d": 81,
-      "impressions_30d": 52057,
-      "impressions_7d": 11290,
-      "ctr_30d": 0.009,
+      "spend_30d": 954528.0,
+      "spend_7d": 192086.0,
+      "spend_prior_7d": 192343.0,
+      "clicks_30d": 467,
+      "clicks_7d": 83,
+      "impressions_30d": 52185,
+      "impressions_7d": 11450,
+      "ctr_30d": 0.0089,
       "ctr_7d": 0.0072,
-      "ctr_prior_7d": 0.0092,
-      "cpc_30d": 2036.0,
-      "cpc_7d": 2317.0,
-      "cpc_prior_7d": 2031.0,
+      "ctr_prior_7d": 0.0083,
+      "cpc_30d": 2044.0,
+      "cpc_7d": 2314.0,
+      "cpc_prior_7d": 2068.0,
       "active_days_30d": 30,
-      "avg_daily_spend_30d": 31970.0,
-      "spend_trend_pct": -6.6,
-      "ctr_trend_pct": -22.1,
-      "cpc_trend_pct": 14.1,
+      "avg_daily_spend_30d": 31818.0,
+      "spend_trend_pct": -0.1,
+      "ctr_trend_pct": -13.1,
+      "cpc_trend_pct": 11.9,
       "flags": []
     },
     "RMK - Camera 4G": {
@@ -1066,24 +1062,24 @@
       "channel": "DISPLAY_RMK",
       "ctr_low_threshold": 0.005,
       "ctr_critical_threshold": 0.003,
-      "spend_30d": 1193608.0,
-      "spend_7d": 220028.0,
-      "spend_prior_7d": 160858.0,
-      "clicks_30d": 604,
-      "clicks_7d": 112,
-      "impressions_30d": 96389,
-      "impressions_7d": 19324,
-      "ctr_30d": 0.0063,
-      "ctr_7d": 0.0058,
-      "ctr_prior_7d": 0.005,
-      "cpc_30d": 1976.0,
-      "cpc_7d": 1965.0,
-      "cpc_prior_7d": 2062.0,
+      "spend_30d": 1195055.0,
+      "spend_7d": 270823.0,
+      "spend_prior_7d": 113055.0,
+      "clicks_30d": 599,
+      "clicks_7d": 133,
+      "impressions_30d": 96653,
+      "impressions_7d": 23269,
+      "ctr_30d": 0.0062,
+      "ctr_7d": 0.0057,
+      "ctr_prior_7d": 0.0051,
+      "cpc_30d": 1995.0,
+      "cpc_7d": 2036.0,
+      "cpc_prior_7d": 1949.0,
       "active_days_30d": 27,
-      "avg_daily_spend_30d": 44208.0,
-      "spend_trend_pct": 36.8,
-      "ctr_trend_pct": 15.2,
-      "cpc_trend_pct": -4.7,
+      "avg_daily_spend_30d": 44261.0,
+      "spend_trend_pct": 139.5,
+      "ctr_trend_pct": 12.0,
+      "cpc_trend_pct": 4.5,
       "flags": []
     },
     "RMK - Máy dò - 2024 - nmt": {
@@ -1091,24 +1087,24 @@
       "channel": "DISPLAY_RMK",
       "ctr_low_threshold": 0.005,
       "ctr_critical_threshold": 0.003,
-      "spend_30d": 9590905.0,
-      "spend_7d": 1900630.0,
-      "spend_prior_7d": 2145948.0,
-      "clicks_30d": 600,
-      "clicks_7d": 206,
-      "impressions_30d": 51316,
-      "impressions_7d": 10958,
-      "ctr_30d": 0.0117,
-      "ctr_7d": 0.0188,
-      "ctr_prior_7d": 0.0157,
-      "cpc_30d": 15985.0,
-      "cpc_7d": 9226.0,
-      "cpc_prior_7d": 13756.0,
+      "spend_30d": 9841069.0,
+      "spend_7d": 1920851.0,
+      "spend_prior_7d": 2081912.0,
+      "clicks_30d": 622,
+      "clicks_7d": 210,
+      "impressions_30d": 52752,
+      "impressions_7d": 10952,
+      "ctr_30d": 0.0118,
+      "ctr_7d": 0.0192,
+      "ctr_prior_7d": 0.0154,
+      "cpc_30d": 15822.0,
+      "cpc_7d": 9147.0,
+      "cpc_prior_7d": 13177.0,
       "active_days_30d": 30,
-      "avg_daily_spend_30d": 319697.0,
-      "spend_trend_pct": -11.4,
-      "ctr_trend_pct": 20.0,
-      "cpc_trend_pct": -32.9,
+      "avg_daily_spend_30d": 328036.0,
+      "spend_trend_pct": -7.7,
+      "ctr_trend_pct": 24.4,
+      "cpc_trend_pct": -30.6,
       "flags": []
     },
     "RMK - Camera mini": {
@@ -1116,24 +1112,24 @@
       "channel": "DISPLAY_RMK",
       "ctr_low_threshold": 0.005,
       "ctr_critical_threshold": 0.003,
-      "spend_30d": 2036195.0,
-      "spend_7d": 410528.0,
-      "spend_prior_7d": 417890.0,
-      "clicks_30d": 974,
-      "clicks_7d": 197,
-      "impressions_30d": 118616,
-      "impressions_7d": 26296,
-      "ctr_30d": 0.0082,
-      "ctr_7d": 0.0075,
-      "ctr_prior_7d": 0.0072,
-      "cpc_30d": 2091.0,
-      "cpc_7d": 2084.0,
-      "cpc_prior_7d": 1999.0,
+      "spend_30d": 1982831.0,
+      "spend_7d": 386602.0,
+      "spend_prior_7d": 470169.0,
+      "clicks_30d": 961,
+      "clicks_7d": 190,
+      "impressions_30d": 118015,
+      "impressions_7d": 23971,
+      "ctr_30d": 0.0081,
+      "ctr_7d": 0.0079,
+      "ctr_prior_7d": 0.0073,
+      "cpc_30d": 2063.0,
+      "cpc_7d": 2035.0,
+      "cpc_prior_7d": 2062.0,
       "active_days_30d": 30,
-      "avg_daily_spend_30d": 67873.0,
-      "spend_trend_pct": -1.8,
-      "ctr_trend_pct": 4.1,
-      "cpc_trend_pct": 4.2,
+      "avg_daily_spend_30d": 66094.0,
+      "spend_trend_pct": -17.8,
+      "ctr_trend_pct": 8.1,
+      "cpc_trend_pct": -1.3,
       "flags": []
     },
     "8/5/2025 Search - TB Dò Nghe Lén": {
@@ -1141,24 +1137,24 @@
       "channel": "SEARCH",
       "ctr_low_threshold": 0.05,
       "ctr_critical_threshold": 0.02,
-      "spend_30d": 15328129.0,
-      "spend_7d": 2693397.0,
-      "spend_prior_7d": 3321465.0,
-      "clicks_30d": 1275,
-      "clicks_7d": 232,
-      "impressions_30d": 6005,
-      "impressions_7d": 1170,
-      "ctr_30d": 0.2123,
-      "ctr_7d": 0.1983,
-      "ctr_prior_7d": 0.1968,
-      "cpc_30d": 12022.0,
-      "cpc_7d": 11609.0,
-      "cpc_prior_7d": 11654.0,
+      "spend_30d": 15046275.0,
+      "spend_7d": 2719240.0,
+      "spend_prior_7d": 3011694.0,
+      "clicks_30d": 1260,
+      "clicks_7d": 228,
+      "impressions_30d": 6001,
+      "impressions_7d": 1161,
+      "ctr_30d": 0.21,
+      "ctr_7d": 0.1964,
+      "ctr_prior_7d": 0.1929,
+      "cpc_30d": 11941.0,
+      "cpc_7d": 11926.0,
+      "cpc_prior_7d": 11811.0,
       "active_days_30d": 30,
-      "avg_daily_spend_30d": 510938.0,
-      "spend_trend_pct": -18.9,
-      "ctr_trend_pct": 0.7,
-      "cpc_trend_pct": -0.4,
+      "avg_daily_spend_30d": 501543.0,
+      "spend_trend_pct": -9.7,
+      "ctr_trend_pct": 1.8,
+      "cpc_trend_pct": 1.0,
       "flags": []
     },
     "8/5/2025 Search - TB Ghi Âm": {
@@ -1166,24 +1162,24 @@
       "channel": "SEARCH",
       "ctr_low_threshold": 0.05,
       "ctr_critical_threshold": 0.02,
-      "spend_30d": 12488021.0,
-      "spend_7d": 3292397.0,
-      "spend_prior_7d": 2820592.0,
-      "clicks_30d": 1612,
-      "clicks_7d": 383,
-      "impressions_30d": 9154,
-      "impressions_7d": 2135,
-      "ctr_30d": 0.1761,
-      "ctr_7d": 0.1794,
-      "ctr_prior_7d": 0.1774,
-      "cpc_30d": 7747.0,
-      "cpc_7d": 8596.0,
-      "cpc_prior_7d": 7728.0,
+      "spend_30d": 12529327.0,
+      "spend_7d": 3263901.0,
+      "spend_prior_7d": 2923795.0,
+      "clicks_30d": 1613,
+      "clicks_7d": 385,
+      "impressions_30d": 9132,
+      "impressions_7d": 2090,
+      "ctr_30d": 0.1766,
+      "ctr_7d": 0.1842,
+      "ctr_prior_7d": 0.1733,
+      "cpc_30d": 7768.0,
+      "cpc_7d": 8478.0,
+      "cpc_prior_7d": 7797.0,
       "active_days_30d": 30,
-      "avg_daily_spend_30d": 416267.0,
-      "spend_trend_pct": 16.7,
-      "ctr_trend_pct": 1.1,
-      "cpc_trend_pct": 11.2,
+      "avg_daily_spend_30d": 417644.0,
+      "spend_trend_pct": 11.6,
+      "ctr_trend_pct": 6.3,
+      "cpc_trend_pct": 8.7,
       "flags": []
     },
     "8/5/2025 Search - Cam mini": {
@@ -1191,24 +1187,24 @@
       "channel": "SEARCH",
       "ctr_low_threshold": 0.05,
       "ctr_critical_threshold": 0.02,
-      "spend_30d": 6105811.0,
-      "spend_7d": 1241152.0,
-      "spend_prior_7d": 1580010.0,
-      "clicks_30d": 1232,
-      "clicks_7d": 248,
-      "impressions_30d": 10685,
-      "impressions_7d": 2066,
-      "ctr_30d": 0.1153,
-      "ctr_7d": 0.12,
-      "ctr_prior_7d": 0.1205,
-      "cpc_30d": 4956.0,
-      "cpc_7d": 5005.0,
-      "cpc_prior_7d": 4877.0,
+      "spend_30d": 6080012.0,
+      "spend_7d": 1263429.0,
+      "spend_prior_7d": 1600057.0,
+      "clicks_30d": 1211,
+      "clicks_7d": 246,
+      "impressions_30d": 10395,
+      "impressions_7d": 2051,
+      "ctr_30d": 0.1165,
+      "ctr_7d": 0.1199,
+      "ctr_prior_7d": 0.1203,
+      "cpc_30d": 5021.0,
+      "cpc_7d": 5136.0,
+      "cpc_prior_7d": 4954.0,
       "active_days_30d": 30,
-      "avg_daily_spend_30d": 203527.0,
-      "spend_trend_pct": -21.4,
-      "ctr_trend_pct": -0.4,
-      "cpc_trend_pct": 2.6,
+      "avg_daily_spend_30d": 202667.0,
+      "spend_trend_pct": -21.0,
+      "ctr_trend_pct": -0.3,
+      "cpc_trend_pct": 3.7,
       "flags": []
     },
     "8/5/2025 Search - Sim 4G": {
@@ -1216,21 +1212,21 @@
       "channel": "SEARCH",
       "ctr_low_threshold": 0.05,
       "ctr_critical_threshold": 0.02,
-      "spend_30d": 4441275.0,
+      "spend_30d": 4182717.0,
       "spend_7d": 0.0,
-      "spend_prior_7d": 1157510.0,
-      "clicks_30d": 673,
+      "spend_prior_7d": 835494.0,
+      "clicks_30d": 618,
       "clicks_7d": 0,
-      "impressions_30d": 4952,
+      "impressions_30d": 4483,
       "impressions_7d": 0,
-      "ctr_30d": 0.1359,
+      "ctr_30d": 0.1379,
       "ctr_7d": 0,
-      "ctr_prior_7d": 0.1866,
-      "cpc_30d": 6599.0,
+      "ctr_prior_7d": 0.1965,
+      "cpc_30d": 6768.0,
       "cpc_7d": 0,
-      "cpc_prior_7d": 7565.0,
-      "active_days_30d": 21,
-      "avg_daily_spend_30d": 211489.0,
+      "cpc_prior_7d": 7394.0,
+      "active_days_30d": 20,
+      "avg_daily_spend_30d": 209136.0,
       "spend_trend_pct": -100.0,
       "ctr_trend_pct": -100.0,
       "cpc_trend_pct": -100.0,
@@ -1241,24 +1237,24 @@
       "channel": "SEARCH",
       "ctr_low_threshold": 0.05,
       "ctr_critical_threshold": 0.02,
-      "spend_30d": 6007717.0,
-      "spend_7d": 1340132.0,
-      "spend_prior_7d": 1384457.0,
-      "clicks_30d": 248,
-      "clicks_7d": 61,
-      "impressions_30d": 997,
-      "impressions_7d": 240,
-      "ctr_30d": 0.2487,
-      "ctr_7d": 0.2542,
-      "ctr_prior_7d": 0.2346,
-      "cpc_30d": 24225.0,
-      "cpc_7d": 21969.0,
-      "cpc_prior_7d": 22696.0,
+      "spend_30d": 6079935.0,
+      "spend_7d": 1376865.0,
+      "spend_prior_7d": 1363716.0,
+      "clicks_30d": 253,
+      "clicks_7d": 69,
+      "impressions_30d": 1056,
+      "impressions_7d": 277,
+      "ctr_30d": 0.2396,
+      "ctr_7d": 0.2491,
+      "ctr_prior_7d": 0.2134,
+      "cpc_30d": 24031.0,
+      "cpc_7d": 19955.0,
+      "cpc_prior_7d": 25254.0,
       "active_days_30d": 30,
-      "avg_daily_spend_30d": 200257.0,
-      "spend_trend_pct": -3.2,
-      "ctr_trend_pct": 8.3,
-      "cpc_trend_pct": -3.2,
+      "avg_daily_spend_30d": 202664.0,
+      "spend_trend_pct": 1.0,
+      "ctr_trend_pct": 16.7,
+      "cpc_trend_pct": -21.0,
       "flags": []
     },
     "RMK - thiết bị ghi âm #2": {
@@ -1266,24 +1262,24 @@
       "channel": "DISPLAY_RMK",
       "ctr_low_threshold": 0.005,
       "ctr_critical_threshold": 0.003,
-      "spend_30d": 140031.0,
-      "spend_7d": 27254.0,
-      "spend_prior_7d": 35443.0,
-      "clicks_30d": 72,
-      "clicks_7d": 14,
-      "impressions_30d": 12116,
-      "impressions_7d": 2041,
-      "ctr_30d": 0.0059,
-      "ctr_7d": 0.0069,
-      "ctr_prior_7d": 0.0057,
-      "cpc_30d": 1945.0,
-      "cpc_7d": 1947.0,
-      "cpc_prior_7d": 2215.0,
+      "spend_30d": 137673.0,
+      "spend_7d": 29468.0,
+      "spend_prior_7d": 27871.0,
+      "clicks_30d": 71,
+      "clicks_7d": 15,
+      "impressions_30d": 11915,
+      "impressions_7d": 1945,
+      "ctr_30d": 0.006,
+      "ctr_7d": 0.0077,
+      "ctr_prior_7d": 0.0044,
+      "cpc_30d": 1939.0,
+      "cpc_7d": 1965.0,
+      "cpc_prior_7d": 2323.0,
       "active_days_30d": 28,
-      "avg_daily_spend_30d": 5001.0,
-      "spend_trend_pct": -23.1,
-      "ctr_trend_pct": 20.0,
-      "cpc_trend_pct": -12.1,
+      "avg_daily_spend_30d": 4917.0,
+      "spend_trend_pct": 5.7,
+      "ctr_trend_pct": 75.0,
+      "cpc_trend_pct": -15.4,
       "flags": []
     },
     "Search - Doscom Xả Kho": {
@@ -1291,21 +1287,21 @@
       "channel": "SEARCH",
       "ctr_low_threshold": 0.05,
       "ctr_critical_threshold": 0.02,
-      "spend_30d": 2124951.0,
+      "spend_30d": 1800692.0,
       "spend_7d": 0.0,
       "spend_prior_7d": 0.0,
-      "clicks_30d": 173,
+      "clicks_30d": 148,
       "clicks_7d": 0,
-      "impressions_30d": 1849,
+      "impressions_30d": 1631,
       "impressions_7d": 0,
-      "ctr_30d": 0.0936,
+      "ctr_30d": 0.0907,
       "ctr_7d": 0,
       "ctr_prior_7d": 0,
-      "cpc_30d": 12283.0,
+      "cpc_30d": 12167.0,
       "cpc_7d": 0,
       "cpc_prior_7d": 0,
-      "active_days_30d": 6,
-      "avg_daily_spend_30d": 354159.0,
+      "active_days_30d": 5,
+      "avg_daily_spend_30d": 360138.0,
       "spend_trend_pct": 0,
       "ctr_trend_pct": 0,
       "cpc_trend_pct": 0,
@@ -1316,24 +1312,24 @@
       "channel": "SEARCH",
       "ctr_low_threshold": 0.05,
       "ctr_critical_threshold": 0.02,
-      "spend_30d": 1520749.0,
-      "spend_7d": 1052912.0,
-      "spend_prior_7d": 467837.0,
-      "clicks_30d": 438,
-      "clicks_7d": 324,
-      "impressions_30d": 2445,
-      "impressions_7d": 1860,
-      "ctr_30d": 0.1791,
-      "ctr_7d": 0.1742,
-      "ctr_prior_7d": 0.1949,
-      "cpc_30d": 3472.0,
-      "cpc_7d": 3250.0,
-      "cpc_prior_7d": 4104.0,
-      "active_days_30d": 10,
-      "avg_daily_spend_30d": 152075.0,
-      "spend_trend_pct": 125.1,
-      "ctr_trend_pct": -10.6,
-      "cpc_trend_pct": -20.8,
+      "spend_30d": 1649791.0,
+      "spend_7d": 1025517.0,
+      "spend_prior_7d": 624274.0,
+      "clicks_30d": 482,
+      "clicks_7d": 323,
+      "impressions_30d": 2769,
+      "impressions_7d": 1898,
+      "ctr_30d": 0.1741,
+      "ctr_7d": 0.1702,
+      "ctr_prior_7d": 0.1825,
+      "cpc_30d": 3423.0,
+      "cpc_7d": 3175.0,
+      "cpc_prior_7d": 3926.0,
+      "active_days_30d": 11,
+      "avg_daily_spend_30d": 149981.0,
+      "spend_trend_pct": 64.3,
+      "ctr_trend_pct": -6.8,
+      "cpc_trend_pct": -19.1,
       "flags": []
     }
   },
@@ -1343,46 +1339,46 @@
         "campaign": "8/5/2025 Search - TB Dò Nghe Lén",
         "category": "MAY_DO",
         "channel": "SEARCH",
-        "spend_30d": 15328129.0,
-        "clicks_30d": 1275,
-        "ctr_30d": 0.2123,
-        "cpc_30d": 12022.0
+        "spend_30d": 15046275.0,
+        "clicks_30d": 1260,
+        "ctr_30d": 0.21,
+        "cpc_30d": 11941.0
       },
       {
         "campaign": "8/5/2025 Search - TB Ghi Âm",
         "category": "GHI_AM",
         "channel": "SEARCH",
-        "spend_30d": 12488021.0,
-        "clicks_30d": 1612,
-        "ctr_30d": 0.1761,
-        "cpc_30d": 7747.0
+        "spend_30d": 12529327.0,
+        "clicks_30d": 1613,
+        "ctr_30d": 0.1766,
+        "cpc_30d": 7768.0
       },
       {
         "campaign": "RMK - Máy dò - 2024 - nmt",
         "category": "MAY_DO",
         "channel": "DISPLAY_RMK",
-        "spend_30d": 9590905.0,
-        "clicks_30d": 600,
-        "ctr_30d": 0.0117,
-        "cpc_30d": 15985.0
+        "spend_30d": 9841069.0,
+        "clicks_30d": 622,
+        "ctr_30d": 0.0118,
+        "cpc_30d": 15822.0
       },
       {
         "campaign": "8/5/2025 Search - Cam mini",
         "category": "CAMERA_WIFI",
         "channel": "SEARCH",
-        "spend_30d": 6105811.0,
-        "clicks_30d": 1232,
-        "ctr_30d": 0.1153,
-        "cpc_30d": 4956.0
+        "spend_30d": 6080012.0,
+        "clicks_30d": 1211,
+        "ctr_30d": 0.1165,
+        "cpc_30d": 5021.0
       },
       {
         "campaign": "8/5/2025 Search - TB Chống Ghi Âm",
         "category": "CHONG_GHI_AM",
         "channel": "SEARCH",
-        "spend_30d": 6007717.0,
-        "clicks_30d": 248,
-        "ctr_30d": 0.2487,
-        "cpc_30d": 24225.0
+        "spend_30d": 6079935.0,
+        "clicks_30d": 253,
+        "ctr_30d": 0.2396,
+        "cpc_30d": 24031.0
       }
     ],
     "low_ctr_campaigns": [],
@@ -1390,20 +1386,20 @@
     "cpc_spike_campaigns": [],
     "trending_up_spend_7d": [
       {
-        "campaign": "Search - Camera năng lượng mặt trời",
-        "category": "CAMERA_4G",
-        "channel": "SEARCH",
-        "spend_7d": 1052912.0,
-        "spend_prior_7d": 467837.0,
-        "spend_trend_pct": 125.1
-      },
-      {
         "campaign": "RMK - Camera 4G",
         "category": "CAMERA_4G",
         "channel": "DISPLAY_RMK",
-        "spend_7d": 220028.0,
-        "spend_prior_7d": 160858.0,
-        "spend_trend_pct": 36.8
+        "spend_7d": 270823.0,
+        "spend_prior_7d": 113055.0,
+        "spend_trend_pct": 139.5
+      },
+      {
+        "campaign": "Search - Camera năng lượng mặt trời",
+        "category": "CAMERA_4G",
+        "channel": "SEARCH",
+        "spend_7d": 1025517.0,
+        "spend_prior_7d": 624274.0,
+        "spend_trend_pct": 64.3
       }
     ],
     "trending_down_spend_7d": [
@@ -1412,24 +1408,16 @@
         "category": "CAMERA_4G",
         "channel": "SEARCH",
         "spend_7d": 0.0,
-        "spend_prior_7d": 1157510.0,
+        "spend_prior_7d": 835494.0,
         "spend_trend_pct": -100.0
-      },
-      {
-        "campaign": "RMK - thiết bị ghi âm #2",
-        "category": "GHI_AM",
-        "channel": "DISPLAY_RMK",
-        "spend_7d": 27254.0,
-        "spend_prior_7d": 35443.0,
-        "spend_trend_pct": -23.1
       },
       {
         "campaign": "8/5/2025 Search - Cam mini",
         "category": "CAMERA_WIFI",
         "channel": "SEARCH",
-        "spend_7d": 1241152.0,
-        "spend_prior_7d": 1580010.0,
-        "spend_trend_pct": -21.4
+        "spend_7d": 1263429.0,
+        "spend_prior_7d": 1600057.0,
+        "spend_trend_pct": -21.0
       }
     ]
   },
@@ -1439,18 +1427,18 @@
   },
   "search_term_insights": {
     "summary": {
-      "total_unique_terms": 2148,
+      "total_unique_terms": 2044,
       "terms_with_conversions": 47,
-      "conv_rate_terms": 0.022,
-      "total_spend_30d": 21473393.0
+      "conv_rate_terms": 0.023,
+      "total_spend_30d": 21577849.0
     },
     "top_converting_terms": [
       {
         "search_term": "camera mini",
-        "spend_30d": 677016.0,
+        "spend_30d": 708149.0,
         "clicks_30d": 143,
         "conversions_30d": 8.0,
-        "ctr_30d": 0.1179,
+        "ctr_30d": 0.117,
         "match_types": [
           "EXACT"
         ],
@@ -1460,10 +1448,10 @@
       },
       {
         "search_term": "máy ghi âm mini",
-        "spend_30d": 1276037.0,
-        "clicks_30d": 158,
+        "spend_30d": 1362342.0,
+        "clicks_30d": 169,
         "conversions_30d": 7.0,
-        "ctr_30d": 0.1793,
+        "ctr_30d": 0.1841,
         "match_types": [
           "EXACT",
           "NEAR_PHRASE",
@@ -1474,11 +1462,11 @@
         ]
       },
       {
-        "search_term": "camera mini ko dây",
-        "spend_30d": 81109.0,
-        "clicks_30d": 22,
+        "search_term": "may ghi am mini tu xa",
+        "spend_30d": 133366.0,
+        "clicks_30d": 17,
         "conversions_30d": 3.0,
-        "ctr_30d": 0.1341,
+        "ctr_30d": 0.2931,
         "match_types": [
           "NEAR_PHRASE",
           "PHRASE"
@@ -1489,10 +1477,10 @@
       },
       {
         "search_term": "máy ghi âm nhỏ",
-        "spend_30d": 281286.0,
-        "clicks_30d": 40,
+        "spend_30d": 268348.0,
+        "clicks_30d": 38,
         "conversions_30d": 3.0,
-        "ctr_30d": 0.1674,
+        "ctr_30d": 0.1583,
         "match_types": [
           "NEAR_PHRASE",
           "PHRASE"
@@ -1503,11 +1491,11 @@
         ]
       },
       {
-        "search_term": "may ghi am mini tu xa",
-        "spend_30d": 114029.0,
-        "clicks_30d": 16,
+        "search_term": "camera mini ko dây",
+        "spend_30d": 87822.0,
+        "clicks_30d": 23,
         "conversions_30d": 3.0,
-        "ctr_30d": 0.2857,
+        "ctr_30d": 0.1411,
         "match_types": [
           "NEAR_PHRASE",
           "PHRASE"
@@ -1531,23 +1519,10 @@
       },
       {
         "search_term": "doscom",
-        "spend_30d": 3306.0,
-        "clicks_30d": 16,
+        "spend_30d": 3214.0,
+        "clicks_30d": 15,
         "conversions_30d": 2.0,
-        "ctr_30d": 0.4706,
-        "match_types": [
-          "EXACT"
-        ],
-        "statuses": [
-          "ADDED"
-        ]
-      },
-      {
-        "search_term": "máy chống ghi âm",
-        "spend_30d": 324208.0,
-        "clicks_30d": 37,
-        "conversions_30d": 2.0,
-        "ctr_30d": 0.3592,
+        "ctr_30d": 0.4545,
         "match_types": [
           "EXACT"
         ],
@@ -1572,14 +1547,30 @@
       },
       {
         "search_term": "máy ghi âm giấu kín",
-        "spend_30d": 487279.0,
-        "clicks_30d": 62,
+        "spend_30d": 473422.0,
+        "clicks_30d": 60,
         "conversions_30d": 1.01,
-        "ctr_30d": 0.2238,
+        "ctr_30d": 0.223,
         "match_types": [
           "EXACT",
           "NEAR_PHRASE",
           "PHRASE"
+        ],
+        "statuses": [
+          "ADDED",
+          "NONE"
+        ]
+      },
+      {
+        "search_term": "camera 4g",
+        "spend_30d": 199710.0,
+        "clicks_30d": 29,
+        "conversions_30d": 1.0,
+        "ctr_30d": 0.1436,
+        "match_types": [
+          "EXACT",
+          "NEAR_EXACT",
+          "NEAR_PHRASE"
         ],
         "statuses": [
           "ADDED",
@@ -1590,10 +1581,10 @@
     "top_waste_terms": [
       {
         "search_term": "máy dò thiết bị nghe lén",
-        "spend_30d": 505014.0,
-        "clicks_30d": 28,
+        "spend_30d": 499830.0,
+        "clicks_30d": 27,
         "conversions_30d": 0.0,
-        "ctr_30d": 0.2569,
+        "ctr_30d": 0.2596,
         "match_types": [
           "BROAD",
           "NEAR_PHRASE",
@@ -1610,10 +1601,10 @@
       },
       {
         "search_term": "máy ghi âm nghe từ xa",
-        "spend_30d": 362324.0,
-        "clicks_30d": 37,
+        "spend_30d": 360224.0,
+        "clicks_30d": 36,
         "conversions_30d": 0.0,
-        "ctr_30d": 0.2387,
+        "ctr_30d": 0.2368,
         "match_types": [
           "EXACT",
           "NEAR_PHRASE",
@@ -1625,6 +1616,7 @@
         ],
         "campaigns": [
           "8/5/2025 Search - TB Chống Ghi Âm",
+          "8/5/2025 Search - TB Dò Nghe Lén",
           "8/5/2025 Search - TB Ghi Âm"
         ]
       },
@@ -1667,7 +1659,7 @@
         "spend_30d": 228157.0,
         "clicks_30d": 14,
         "conversions_30d": 0.0,
-        "ctr_30d": 0.2414,
+        "ctr_30d": 0.2333,
         "match_types": [
           "NEAR_PHRASE"
         ],
@@ -1722,7 +1714,7 @@
         "spend_30d": 180829.0,
         "clicks_30d": 33,
         "conversions_30d": 0.0,
-        "ctr_30d": 0.1375,
+        "ctr_30d": 0.1352,
         "match_types": [
           "EXACT"
         ],
@@ -1735,11 +1727,27 @@
         ]
       },
       {
-        "search_term": "máy ghi âm giấu kín pin trâu",
-        "spend_30d": 169694.0,
-        "clicks_30d": 17,
+        "search_term": "ii905 fluke",
+        "spend_30d": 165972.0,
+        "clicks_30d": 1,
         "conversions_30d": 0.0,
-        "ctr_30d": 0.4595,
+        "ctr_30d": 0.25,
+        "match_types": [
+          "BROAD"
+        ],
+        "statuses": [
+          "NONE"
+        ],
+        "campaigns": [
+          "8/5/2025 Search - TB Chống Ghi Âm"
+        ]
+      },
+      {
+        "search_term": "máy ghi âm giấu kín pin trâu",
+        "spend_30d": 163952.0,
+        "clicks_30d": 15,
+        "conversions_30d": 0.0,
+        "ctr_30d": 0.4167,
         "match_types": [
           "NEAR_PHRASE",
           "PHRASE"
@@ -1753,27 +1761,11 @@
         ]
       },
       {
-        "search_term": "ii905 fluke",
-        "spend_30d": 165972.0,
-        "clicks_30d": 1,
-        "conversions_30d": 0.0,
-        "ctr_30d": 0.5,
-        "match_types": [
-          "BROAD"
-        ],
-        "statuses": [
-          "NONE"
-        ],
-        "campaigns": [
-          "8/5/2025 Search - TB Chống Ghi Âm"
-        ]
-      },
-      {
         "search_term": "máy dò ghi âm",
-        "spend_30d": 143488.0,
-        "clicks_30d": 5,
+        "spend_30d": 159370.0,
+        "clicks_30d": 6,
         "conversions_30d": 0.0,
-        "ctr_30d": 0.2,
+        "ctr_30d": 0.2222,
         "match_types": [
           "NEAR_PHRASE"
         ],
@@ -1788,10 +1780,10 @@
       },
       {
         "search_term": "máy ghi âm mini kết nối điện thoại",
-        "spend_30d": 135772.0,
-        "clicks_30d": 19,
+        "spend_30d": 138577.0,
+        "clicks_30d": 20,
         "conversions_30d": 0.0,
-        "ctr_30d": 0.2065,
+        "ctr_30d": 0.2128,
         "match_types": [
           "NEAR_PHRASE",
           "PHRASE"
@@ -1806,19 +1798,38 @@
         ]
       },
       {
-        "search_term": "mua máy ghi âm",
-        "spend_30d": 132511.0,
-        "clicks_30d": 13,
+        "search_term": "dò định vị trên xe ô tô",
+        "spend_30d": 130862.0,
+        "clicks_30d": 11,
         "conversions_30d": 0.0,
-        "ctr_30d": 0.2281,
+        "ctr_30d": 0.2115,
         "match_types": [
-          "EXACT"
+          "NEAR_PHRASE",
+          "PHRASE"
         ],
         "statuses": [
-          "ADDED"
+          "NONE"
         ],
         "campaigns": [
-          "8/5/2025 Search - TB Ghi Âm"
+          "8/5/2025 Search - TB Dò Nghe Lén"
+        ]
+      },
+      {
+        "search_term": "máy phát hiện ghi âm nghe lén",
+        "spend_30d": 129398.0,
+        "clicks_30d": 7,
+        "conversions_30d": 0.0,
+        "ctr_30d": 0.3043,
+        "match_types": [
+          "NEAR_PHRASE",
+          "PHRASE"
+        ],
+        "statuses": [
+          "NONE"
+        ],
+        "campaigns": [
+          "8/5/2025 Search - TB Chống Ghi Âm",
+          "8/5/2025 Search - TB Dò Nghe Lén"
         ]
       },
       {
@@ -1836,30 +1847,13 @@
         "campaigns": [
           "8/5/2025 Search - TB Dò Nghe Lén"
         ]
-      },
-      {
-        "search_term": "thiết bị chống ghi âm",
-        "spend_30d": 119463.0,
-        "clicks_30d": 8,
-        "conversions_30d": 0.0,
-        "ctr_30d": 0.1311,
-        "match_types": [
-          "BROAD",
-          "EXACT"
-        ],
-        "statuses": [
-          "ADDED"
-        ],
-        "campaigns": [
-          "8/5/2025 Search - TB Chống Ghi Âm"
-        ]
       }
     ],
     "negative_keyword_gap": [
       {
         "search_term": "máy dò thiết bị nghe lén",
-        "spend_30d": 505014.0,
-        "clicks_30d": 28,
+        "spend_30d": 499830.0,
+        "clicks_30d": 27,
         "conversions_30d": 0.0,
         "match_types": [
           "BROAD",
@@ -1877,8 +1871,8 @@
       },
       {
         "search_term": "máy ghi âm nghe từ xa",
-        "spend_30d": 362324.0,
-        "clicks_30d": 37,
+        "spend_30d": 360224.0,
+        "clicks_30d": 36,
         "conversions_30d": 0.0,
         "match_types": [
           "EXACT",
@@ -1891,6 +1885,7 @@
         ],
         "campaigns": [
           "8/5/2025 Search - TB Chống Ghi Âm",
+          "8/5/2025 Search - TB Dò Nghe Lén",
           "8/5/2025 Search - TB Ghi Âm"
         ]
       },
@@ -1964,23 +1959,6 @@
         ]
       },
       {
-        "search_term": "máy ghi âm giấu kín pin trâu",
-        "spend_30d": 169694.0,
-        "clicks_30d": 17,
-        "conversions_30d": 0.0,
-        "match_types": [
-          "NEAR_PHRASE",
-          "PHRASE"
-        ],
-        "statuses": [
-          "NONE"
-        ],
-        "campaigns": [
-          "8/5/2025 Search - TB Chống Ghi Âm",
-          "8/5/2025 Search - TB Ghi Âm"
-        ]
-      },
-      {
         "search_term": "ii905 fluke",
         "spend_30d": 165972.0,
         "clicks_30d": 1,
@@ -1996,9 +1974,26 @@
         ]
       },
       {
+        "search_term": "máy ghi âm giấu kín pin trâu",
+        "spend_30d": 163952.0,
+        "clicks_30d": 15,
+        "conversions_30d": 0.0,
+        "match_types": [
+          "NEAR_PHRASE",
+          "PHRASE"
+        ],
+        "statuses": [
+          "NONE"
+        ],
+        "campaigns": [
+          "8/5/2025 Search - TB Chống Ghi Âm",
+          "8/5/2025 Search - TB Ghi Âm"
+        ]
+      },
+      {
         "search_term": "máy dò ghi âm",
-        "spend_30d": 143488.0,
-        "clicks_30d": 5,
+        "spend_30d": 159370.0,
+        "clicks_30d": 6,
         "conversions_30d": 0.0,
         "match_types": [
           "NEAR_PHRASE"
@@ -2014,8 +2009,8 @@
       },
       {
         "search_term": "máy ghi âm mini kết nối điện thoại",
-        "spend_30d": 135772.0,
-        "clicks_30d": 19,
+        "spend_30d": 138577.0,
+        "clicks_30d": 20,
         "conversions_30d": 0.0,
         "match_types": [
           "NEAR_PHRASE",
@@ -2028,6 +2023,39 @@
           "8/5/2025 Search - TB Chống Ghi Âm",
           "8/5/2025 Search - TB Ghi Âm",
           "Search - Doscom Xả Kho"
+        ]
+      },
+      {
+        "search_term": "dò định vị trên xe ô tô",
+        "spend_30d": 130862.0,
+        "clicks_30d": 11,
+        "conversions_30d": 0.0,
+        "match_types": [
+          "NEAR_PHRASE",
+          "PHRASE"
+        ],
+        "statuses": [
+          "NONE"
+        ],
+        "campaigns": [
+          "8/5/2025 Search - TB Dò Nghe Lén"
+        ]
+      },
+      {
+        "search_term": "máy phát hiện ghi âm nghe lén",
+        "spend_30d": 129398.0,
+        "clicks_30d": 7,
+        "conversions_30d": 0.0,
+        "match_types": [
+          "NEAR_PHRASE",
+          "PHRASE"
+        ],
+        "statuses": [
+          "NONE"
+        ],
+        "campaigns": [
+          "8/5/2025 Search - TB Chống Ghi Âm",
+          "8/5/2025 Search - TB Dò Nghe Lén"
         ]
       },
       {
@@ -2076,136 +2104,97 @@
         "campaigns": [
           "8/5/2025 Search - TB Ghi Âm"
         ]
-      },
-      {
-        "search_term": "dò định vị trên xe ô tô",
-        "spend_30d": 111880.0,
-        "clicks_30d": 11,
-        "conversions_30d": 0.0,
-        "match_types": [
-          "NEAR_PHRASE",
-          "PHRASE"
-        ],
-        "statuses": [
-          "NONE"
-        ],
-        "campaigns": [
-          "8/5/2025 Search - TB Dò Nghe Lén"
-        ]
-      },
-      {
-        "search_term": "máy dò hồng ngoại phát hiện camera",
-        "spend_30d": 109667.0,
-        "clicks_30d": 5,
-        "conversions_30d": 0.0,
-        "match_types": [
-          "NEAR_PHRASE"
-        ],
-        "statuses": [
-          "NONE"
-        ],
-        "campaigns": [
-          "8/5/2025 Search - TB Dò Nghe Lén"
-        ]
       }
     ],
     "match_type_breakdown": {
-      "NEAR_PHRASE": {
-        "spend_30d": 13066350.0,
-        "clicks_30d": 1549,
-        "conversions_30d": 36.67,
-        "term_count": 1068
-      },
-      "BROAD": {
-        "spend_30d": 3721980.0,
-        "clicks_30d": 514,
-        "conversions_30d": 9.0,
-        "term_count": 606
-      },
-      "PHRASE": {
-        "spend_30d": 12425861.0,
-        "clicks_30d": 1611,
-        "conversions_30d": 39.5,
-        "term_count": 758
-      },
       "EXACT": {
-        "spend_30d": 6219287.0,
-        "clicks_30d": 919,
-        "conversions_30d": 27.0,
+        "spend_30d": 6415488.0,
+        "clicks_30d": 944,
+        "conversions_30d": 26.0,
         "term_count": 57
       },
+      "PHRASE": {
+        "spend_30d": 12524899.0,
+        "clicks_30d": 1616,
+        "conversions_30d": 39.5,
+        "term_count": 760
+      },
+      "NEAR_PHRASE": {
+        "spend_30d": 13189301.0,
+        "clicks_30d": 1541,
+        "conversions_30d": 36.67,
+        "term_count": 1023
+      },
       "NEAR_EXACT": {
-        "spend_30d": 293846.0,
-        "clicks_30d": 44,
-        "conversions_30d": 1.5,
-        "term_count": 9
+        "spend_30d": 246985.0,
+        "clicks_30d": 35,
+        "conversions_30d": 1.0,
+        "term_count": 8
+      },
+      "BROAD": {
+        "spend_30d": 3508752.0,
+        "clicks_30d": 479,
+        "conversions_30d": 9.0,
+        "term_count": 515
       }
     }
   },
   "placement_insights": {
     "summary": {
-      "total_unique_placements": 5680,
-      "total_spend_30d": 13920780.0
+      "total_unique_placements": 5689,
+      "total_spend_30d": 14112082.0
     },
     "network_breakdown": {
       "CONTENT": {
-        "spend_30d": 13920770.0,
-        "clicks_30d": 2722,
-        "impressions_30d": 173516,
-        "ctr_30d": 0.0157,
-        "cpc_30d": 5114.0,
+        "spend_30d": 14112074.0,
+        "clicks_30d": 2721,
+        "impressions_30d": 174378,
+        "ctr_30d": 0.0156,
+        "cpc_30d": 5186.0,
         "campaign_count": 5
       },
       "SEARCH": {
-        "spend_30d": 48016653.0,
-        "clicks_30d": 5651,
-        "impressions_30d": 36087,
-        "ctr_30d": 0.1566,
-        "cpc_30d": 8497.0,
+        "spend_30d": 47368749.0,
+        "clicks_30d": 5585,
+        "impressions_30d": 35467,
+        "ctr_30d": 0.1575,
+        "cpc_30d": 8481.0,
         "campaign_count": 7
       }
     },
     "placement_type_breakdown": {
       "WEBSITE": {
-        "spend_30d": 13920780.0,
-        "clicks_30d": 2722,
-        "impressions_30d": 157935,
-        "ctr_30d": 0.0172,
-        "placement_count": 5680
+        "spend_30d": 14112082.0,
+        "clicks_30d": 2721,
+        "impressions_30d": 159325,
+        "ctr_30d": 0.0171,
+        "placement_count": 5689
       }
     },
     "top_waste_placements": [],
     "low_ctr_placements": [
       {
         "placement": "dantri.com.vn",
-        "spend_30d": 98594.0,
-        "clicks_30d": 24,
-        "impressions_30d": 14049,
-        "ctr_30d": 0.0017,
+        "spend_30d": 103382.0,
+        "clicks_30d": 26,
+        "impressions_30d": 14681,
+        "ctr_30d": 0.0018,
         "placement_type": "WEBSITE"
       },
       {
         "placement": "dantri.com.vn/the-gioi.htm",
         "spend_30d": 49971.0,
         "clicks_30d": 7,
-        "impressions_30d": 1873,
-        "ctr_30d": 0.0037,
+        "impressions_30d": 1963,
+        "ctr_30d": 0.0036,
         "placement_type": "WEBSITE"
       },
       {
         "placement": "xskt.com.vn",
         "spend_30d": 29956.0,
         "clicks_30d": 15,
-        "impressions_30d": 3309,
-        "ctr_30d": 0.0045,
-        "placement_type": "WEBSITE"
-      },
-      {
-        "placement": "xskt.com.vn/xsmn",
-        "spend_30d": 11935.0,
-        "clicks_30d": 10,
-        "impressions_30d": 2375,
-        "ctr_30d": 0.0042,
+        "impressions_30d": 3246,
+        "ctr_30d": 0.0046,
         "placement_type": "WEBSITE"
       },
       {
@@ -2220,23 +2209,23 @@
         "placement": "coccoc.com/webhp",
         "spend_30d": 4338.0,
         "clicks_30d": 1,
-        "impressions_30d": 587,
+        "impressions_30d": 575,
         "ctr_30d": 0.0017,
         "placement_type": "WEBSITE"
       },
       {
         "placement": "vietnamnet.vn",
-        "spend_30d": 4294.0,
-        "clicks_30d": 2,
-        "impressions_30d": 1544,
-        "ctr_30d": 0.0013,
+        "spend_30d": 2240.0,
+        "clicks_30d": 1,
+        "impressions_30d": 1551,
+        "ctr_30d": 0.0006,
         "placement_type": "WEBSITE"
       },
       {
         "placement": "xskt.com.vn/soi-cau/mien-bac-xsmb",
         "spend_30d": 302.0,
         "clicks_30d": 1,
-        "impressions_30d": 1484,
+        "impressions_30d": 1454,
         "ctr_30d": 0.0007,
         "placement_type": "WEBSITE"
       }
@@ -2252,9 +2241,9 @@
       },
       {
         "placement": "car52.laifeed.com/brand/3502",
-        "spend_30d": 442148.0,
-        "clicks_30d": 66,
-        "ctr_30d": 0.088,
+        "spend_30d": 475904.0,
+        "clicks_30d": 71,
+        "ctr_30d": 0.0937,
         "placement_type": "WEBSITE",
         "ad_network_type": "CONTENT"
       },
@@ -2292,17 +2281,17 @@
       },
       {
         "placement": "car40.laifeed.com/brand/3409",
-        "spend_30d": 269440.0,
-        "clicks_30d": 36,
-        "ctr_30d": 0.0686,
+        "spend_30d": 266330.0,
+        "clicks_30d": 34,
+        "ctr_30d": 0.0673,
         "placement_type": "WEBSITE",
         "ad_network_type": "CONTENT"
       },
       {
         "placement": "contents.lsmagazineimg.com/ls-vendor-19/cdo-activity/general-resources/lockscreen/detail-page/20261020/index-1792481301.html",
-        "spend_30d": 264700.0,
-        "clicks_30d": 25,
-        "ctr_30d": 0.1689,
+        "spend_30d": 254135.0,
+        "clicks_30d": 22,
+        "ctr_30d": 0.1583,
         "placement_type": "WEBSITE",
         "ad_network_type": "CONTENT"
       },
@@ -2327,21 +2316,21 @@
   "ad_insights": {
     "summary": {
       "total_ads": 82,
-      "total_spend_30d": 61936507.0
+      "total_spend_30d": 61479906.0
     },
     "format_breakdown": {
       "DISPLAY_BANNER": {
-        "spend_30d": 6238550.0,
-        "clicks_30d": 829,
-        "impressions_30d": 80776,
+        "spend_30d": 6469138.0,
+        "clicks_30d": 850,
+        "impressions_30d": 82764,
         "ctr_30d": 0.0103,
         "ad_count": 19
       },
       "OTHER": {
-        "spend_30d": 55697957.0,
-        "clicks_30d": 7543,
-        "impressions_30d": 285805,
-        "ctr_30d": 0.0264,
+        "spend_30d": 55010768.0,
+        "clicks_30d": 7455,
+        "impressions_30d": 284223,
+        "ctr_30d": 0.0262,
         "ad_count": 63
       }
     },
@@ -2352,9 +2341,9 @@
         "ad_group_name": "Ad group 1",
         "ad_name": "160X600.jpg",
         "ad_format": "DISPLAY_BANNER",
-        "spend_30d": 1113285.0,
-        "clicks_30d": 16,
-        "ctr_30d": 0.0146
+        "spend_30d": 1113013.0,
+        "clicks_30d": 15,
+        "ctr_30d": 0.0138
       },
       {
         "ad_id": "815071331176",
@@ -2364,7 +2353,7 @@
         "ad_format": "DISPLAY_BANNER",
         "spend_30d": 1054195.0,
         "clicks_30d": 67,
-        "ctr_30d": 0.0103
+        "ctr_30d": 0.0104
       },
       {
         "ad_id": "832229224291",
@@ -2372,8 +2361,8 @@
         "ad_group_name": "Ad group 1",
         "ad_name": "banner-300x250.png",
         "ad_format": "DISPLAY_BANNER",
-        "spend_30d": 840985.0,
-        "clicks_30d": 108,
+        "spend_30d": 947841.0,
+        "clicks_30d": 123,
         "ctr_30d": 0.0194
       },
       {
@@ -2382,8 +2371,8 @@
         "ad_group_name": "Ad group 1",
         "ad_name": "banner-320x100.png",
         "ad_format": "DISPLAY_BANNER",
-        "spend_30d": 825031.0,
-        "clicks_30d": 63,
+        "spend_30d": 924780.0,
+        "clicks_30d": 72,
         "ctr_30d": 0.0152
       },
       {
@@ -2394,7 +2383,7 @@
         "ad_format": "DISPLAY_BANNER",
         "spend_30d": 622530.0,
         "clicks_30d": 32,
-        "ctr_30d": 0.0151
+        "ctr_30d": 0.0153
       },
       {
         "ad_id": "752128818624",
@@ -2402,9 +2391,9 @@
         "ad_group_name": "Ad group 1",
         "ad_name": "300x250.gif",
         "ad_format": "DISPLAY_BANNER",
-        "spend_30d": 551716.0,
-        "clicks_30d": 269,
-        "ctr_30d": 0.0073
+        "spend_30d": 545581.0,
+        "clicks_30d": 265,
+        "ctr_30d": 0.0072
       },
       {
         "ad_id": "815167759565",
@@ -2414,7 +2403,7 @@
         "ad_format": "DISPLAY_BANNER",
         "spend_30d": 435349.0,
         "clicks_30d": 29,
-        "ctr_30d": 0.0076
+        "ctr_30d": 0.0077
       },
       {
         "ad_id": "752128818627",
@@ -2422,9 +2411,9 @@
         "ad_group_name": "Ad group 1",
         "ad_name": "300x600.gif",
         "ad_format": "DISPLAY_BANNER",
-        "spend_30d": 305369.0,
+        "spend_30d": 308424.0,
         "clicks_30d": 149,
-        "ctr_30d": 0.0194
+        "ctr_30d": 0.0188
       },
       {
         "ad_id": "832229224294",
@@ -2432,8 +2421,8 @@
         "ad_group_name": "Ad group 1",
         "ad_name": "banner-320x50.png",
         "ad_format": "DISPLAY_BANNER",
-        "spend_30d": 189683.0,
-        "clicks_30d": 14,
+        "spend_30d": 218523.0,
+        "clicks_30d": 16,
         "ctr_30d": 0.0062
       },
       {
@@ -2444,7 +2433,7 @@
         "ad_format": "DISPLAY_BANNER",
         "spend_30d": 146854.0,
         "clicks_30d": 12,
-        "ctr_30d": 0.0196
+        "ctr_30d": 0.0171
       }
     ],
     "worst_performing_banners": [],
