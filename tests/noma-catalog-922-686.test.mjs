@@ -10,11 +10,11 @@ import { getFormat } from "../functions/lib/ad-formats.js";
 // cảnh báo an toàn phải đi vào prompt và vào câu bắt buộc của bộ kiểm bài.
 
 test("giá trong catalog khớp PRICING landing 922 / 686", () => {
-  // 03/12/2026: 922 lên 238.000đ -> 2 chai 476.000đ, 911+922 457.000đ, 686+922 637.000đ.
-  assert.match(PRODUCTS["Noma 922"].priceRange, /238\.000đ \/ chai/);
-  assert.match(PRODUCTS["Noma 922"].priceRange, /476\.000đ/);
-  assert.match(PRODUCTS["Noma 922"].priceRange, /457\.000đ/);
-  assert.match(PRODUCTS["Noma 686"].priceRange, /637\.000đ/);
+  // 14/12/2026: 922 lên 239.000đ -> 2 chai 478.000đ, 911+922 458.000đ, 686+922 638.000đ.
+  assert.match(PRODUCTS["Noma 922"].priceRange, /239\.000đ \/ chai/);
+  assert.match(PRODUCTS["Noma 922"].priceRange, /478\.000đ/);
+  assert.match(PRODUCTS["Noma 922"].priceRange, /458\.000đ/);
+  assert.match(PRODUCTS["Noma 686"].priceRange, /638\.000đ/);
   assert.match(PRODUCTS["Noma 686"].priceRange, /399\.000đ \/ bộ 2 chai/);
   assert.match(PRODUCTS["Noma 686"].priceRange, /618\.000đ/);
   assert.match(PRODUCTS["Noma 686"].priceRange, /598\.000đ/);
