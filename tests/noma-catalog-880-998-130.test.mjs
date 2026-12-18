@@ -39,12 +39,12 @@ test("giá khớp PRICING của landing đang chạy", () => {
   assert.match(PRODUCTS["Noma 998"].priceRange, /119\.000đ \/ chai 500ml/);
   assert.match(PRODUCTS["Noma 998"].priceRange, /4 chai 476\.000đ/);
   assert.match(PRODUCTS["Noma 130"].priceRange, /179\.000đ \/ chai/);
-  // Luật quà mới 24/09/2026: gói 2 chai 358.000đ (dưới 400k) tặng NOMA 110, bỏ "mua 2 tặng 1".
+  // Luật quà 19/12/2026: mọi gói từ 2 chai tặng 1 chai NOMA 230.
   assert.match(PRODUCTS["Noma 130"].priceRange, /2 chai 358\.000đ/);
-  assert.match(PRODUCTS["Noma 130"].priceRange, /NOMA 110/);
+  assert.match(PRODUCTS["Noma 130"].priceRange, /NOMA 230/);
   assert.doesNotMatch(PRODUCTS["Noma 130"].priceRange, /mua 2 tặng 1/i);
-  assert.match(PRODUCTS["Noma 880"].priceRange, /NOMA 955/);
-  assert.match(PRODUCTS["Noma 998"].priceRange, /gói 4 chai tặng 1 chai NOMA 955/);
+  assert.match(PRODUCTS["Noma 880"].priceRange, /tặng 1 chai NOMA 230/);
+  assert.match(PRODUCTS["Noma 998"].priceRange, /mọi gói từ 2 chai tặng 1 chai NOMA 230/);
 });
 
 test("giữ nguyên luật Brand Core: cấm từ tuyệt đối và claim xuất xứ Mỹ", () => {

@@ -15,7 +15,7 @@ test("giá trong catalog khớp PRICING landing 955 / 620", () => {
     assert.ok(p955.includes(gia), gia);
   }
   const p620 = PRODUCTS["Noma 620"].priceRange;
-  for (const gia of ["179.000đ / bộ", "358.000đ", "398.000đ", "NOMA 110"]) {
+  for (const gia of ["179.000đ / bộ", "358.000đ", "398.000đ", "NOMA 230"]) {
     assert.ok(p620.includes(gia), gia);
   }
 });
