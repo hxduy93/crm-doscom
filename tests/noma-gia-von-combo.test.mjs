@@ -10,9 +10,9 @@ const ext = JSON.parse(readFileSync(new URL("../data/cost-source/skus-extended.j
 const py = readFileSync(new URL("../scripts/fetch_pancake_revenue.py", import.meta.url), "utf8");
 
 const BANG_GIA = {
-  "Noma 350": [21883, 119000], "Noma 998": [28565, 119000], "Noma 110": [23751, 169000],
+  "Noma 350": [21883, 119000], "Noma 998": [28656, 119000], "Noma 110": [23751, 169000],
   "Noma 230": [18751, 99000], "Noma 120": [20627, 149000], "Noma 680": [18751, 99000],
-  "Noma 130": [21876, 179000], "Noma 880": [89040, 399000], "Noma 686": [67200, 390000],
+  "Noma 130": [21876, 179000], "Noma 880": [89040, 399000], "Noma 686": [67203, 390000],
   "Noma 911": [43129, 219000], "Noma 250": [23851, 99000], "Noma 310": [36197, 199000],
   "Noma 922": [38989, 219000], "Noma 620": [33989, 179000], "Noma 890": [42117, 249000],
   "Noma 955": [35096, 200000], "Noma 692": [29705, 209000],

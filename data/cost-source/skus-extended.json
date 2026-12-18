@@ -5,15 +5,15 @@
   "price_overrides_vnd": {
     "_note": "Giá nhập VNĐ cho 56 SP đang tracked. Source: markdown user 2026-05-27 cột 'Giá nhập (VNĐ)'.",
     "D1": 438663,
-    "D1 Pro": 588065,
+    "D1 Pro": 443574,
     "D2": 368027,
     "D3": 5638911,
     "D4": 1042674,
     "D8 Pro": 1820552,
-    "DR1": 373120,
+    "DR1": 430426,
     "DR4 Plus": 467527,
     "DV1 Pro": 673907,
-    "DA8.1": 331021,
+    "DA8.1": 311848,
     "DA8.1 Pro": 408686,
     "Noma 911": 43129,
     "Noma 922": 38989,
@@ -22,35 +22,35 @@
     "DT3": 216212,
     "DT4": 258644,
     "DT5": 266103,
-    "DV1": 634193,
+    "DV1": 643774,
     "DV1 mini": 350064,
     "DV2": 310813,
     "DV4": 635687,
     "Sim ĐV": 108171,
     "Pin DT2": 3091,
-    "DR4": 385855,
-    "DR4 Pro": 498598,
+    "DR4": 386325,
+    "DR4 Pro": 577266,
     "DR7 16GB": 734020,
-    "DR8": 452589,
-    "DR9": 444224,
+    "DR8": 523425,
+    "DR9": 513635,
     "DI1 Pro": 1483185,
     "DA1 PRO": 816234,
-    "DA1 ZoomX6": 803253,
-    "DA1 Wifi": 427230,
+    "DA1 ZoomX6": 859996,
+    "DA1 Wifi": 653874,
     "DA2.4": 859914,
     "DA3.1": 335055,
     "DA3.2": 347266,
     "DA3.3": 293304,
     "DA3 Pro 4G": 766136,
     "DA5": 564449,
-    "DA5.1": 422646,
+    "DA5.1": 653874,
     "DA6": 922653,
-    "DA6 Pro": 1258460,
+    "DA6 Pro": 1382084,
     "DA6.1 4G": 548278,
     "DA6.2": 1218634,
     "Winki A100": 189000,
     "Winki B86": 189000,
-    "Thẻ 64GB": 195738,
+    "Thẻ 64GB": 308106,
     "Thẻ 128GB": 229735,
     "Sim Vstarcam": 20449,
     "Sim trắng": 28846,
@@ -61,18 +61,19 @@
     "A002 300ml": 21867,
     "A002 500ml": 29238,
     "Noma 350": 21883,
-    "Noma 998": 28565,
+    "Noma 998": 28656,
     "Noma 110": 23751,
     "Noma 230": 18751,
     "Noma 120": 20627,
     "Noma 680": 18751,
     "Noma 130": 21876,
     "Noma 880": 89040,
-    "Noma 686": 67200,
+    "Noma 686": 67203,
     "Noma 620": 33989,
     "Noma 890": 42117,
     "Noma 955": 35096,
-    "Noma 692": 29705
+    "Noma 692": 29705,
+    "_note_2026_12_18": "18/12/2026: cập nhật 15 mã theo đơn giá vốn file kế toán THEO DÕI ĐƠN T11/2026 (cột Đơn giá vốn có VAT). Bỏ qua D-013/D-014/D-015 (file ghi 0)."
   },
   "sale_price_overrides_vnd": {
     "_note": "Giá BÁN VNĐ — ghi đè xlsx Kho tổng khi xlsx cũ hơn giá bán thực tế. gia_ban_vnd KHÔNG dùng tính doanh thu (doanh thu lấy từ giá trị đơn thật), nhưng ĐƯỢC dùng ở fbAdsHelpers.js: pOrder = giá bán × 0,9 − giá nhập → ngưỡng CVR hoà vốn cho agent FB Ads. Khi đẩy xlsx mới đã đúng giá → xóa entry tương ứng để xlsx win lại.",
@@ -136,7 +137,7 @@
     {
       "label": "DV1",
       "cost_key": "dv1",
-      "gia_nhap_vnd": 634193,
+      "gia_nhap_vnd": 643774,
       "google_cat": "DINHVI",
       "pancake_names": [
         "Định vị DV1",
@@ -195,7 +196,7 @@
     {
       "label": "DR4",
       "cost_key": "dr4",
-      "gia_nhap_vnd": 385855,
+      "gia_nhap_vnd": 386325,
       "google_cat": "GHIAM",
       "pancake_names": [
         "Máy ghi âm DR4",
@@ -205,7 +206,7 @@
     {
       "label": "DR4 Pro",
       "cost_key": "dr4 pro",
-      "gia_nhap_vnd": 498598,
+      "gia_nhap_vnd": 577266,
       "google_cat": "GHIAM",
       "pancake_names": [
         "Máy ghi âm DR4 pro",
@@ -225,7 +226,7 @@
     {
       "label": "DR8",
       "cost_key": "dr8",
-      "gia_nhap_vnd": 452589,
+      "gia_nhap_vnd": 523425,
       "google_cat": "GHIAM",
       "pancake_names": [
         "Máy ghi âm DR8",
@@ -235,7 +236,7 @@
     {
       "label": "DR9",
       "cost_key": "dr9",
-      "gia_nhap_vnd": 444224,
+      "gia_nhap_vnd": 513635,
       "google_cat": "GHIAM",
       "pancake_names": [
         "Máy ghi âm DR9",
@@ -266,7 +267,7 @@
     {
       "label": "DA1 ZoomX6",
       "cost_key": "da1 zoomx6",
-      "gia_nhap_vnd": 803253,
+      "gia_nhap_vnd": 859996,
       "google_cat": "OTHER_CAM",
       "pancake_names": [
         "DA1 zoomx6 - CB75D",
@@ -277,7 +278,7 @@
     {
       "label": "DA1 Wifi",
       "cost_key": "da1 wifi",
-      "gia_nhap_vnd": 427230,
+      "gia_nhap_vnd": 653874,
       "google_cat": "OTHER_CAM",
       "pancake_names": [
         "DA1 Pro Wifi - CB70W"
@@ -346,7 +347,7 @@
     {
       "label": "DA5.1",
       "cost_key": "da5.1",
-      "gia_nhap_vnd": 422646,
+      "gia_nhap_vnd": 653874,
       "google_cat": "OTHER_CAM",
       "pancake_names": [
         "DA5.1 Camera 4G - CB77",
@@ -366,7 +367,7 @@
     {
       "label": "DA6 Pro",
       "cost_key": "da6 pro",
-      "gia_nhap_vnd": 1258460,
+      "gia_nhap_vnd": 1382084,
       "google_cat": "OTHER_CAM",
       "pancake_names": [
         "Camera DA6 pro",
@@ -414,7 +415,7 @@
     {
       "label": "Thẻ 64GB",
       "cost_key": "thẻ nhớ 64g",
-      "gia_nhap_vnd": 195738,
+      "gia_nhap_vnd": 308106,
       "google_cat": "OTHER_SIM",
       "pancake_names": [
         "Thẻ 64GB"
@@ -516,7 +517,7 @@
     {
       "label": "Noma 998",
       "cost_key": "a001",
-      "gia_nhap_vnd": 28565,
+      "gia_nhap_vnd": 28656,
       "google_cat": "NOMA",
       "pancake_names": [
         "NOMA 998"
@@ -580,7 +581,7 @@
     {
       "label": "Noma 686",
       "cost_key": "noma 686",
-      "gia_nhap_vnd": 67200,
+      "gia_nhap_vnd": 67203,
       "google_cat": "NOMA",
       "pancake_names": [
         "NOMA 686"
