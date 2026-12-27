@@ -59,13 +59,13 @@
   .nav-item.active .ni{background:rgba(255,255,255,.18);color:#fff}
   /* Mục con Dashboard — màu TÍM (khác mục to xanh dương); chỉ hiện khi rail mở rộng */
   .nav-subs{display:flex;flex-direction:column;gap:2px;margin:1px 0 5px 21px;padding-left:13px;border-left:2px solid color-mix(in srgb,var(--violet) 38%,var(--border));max-height:0;opacity:0;overflow:hidden;transition:var(--t)}
-  .sidebar:hover .nav-subs.open{max-height:320px;opacity:1}
+  .sidebar:hover .nav-subs.open{max-height:360px;opacity:1}
   .nav-sub{display:flex;align-items:center;gap:9px;text-align:left;background:none;border:0;font-family:var(--font);font-weight:800;font-size:12.6px;color:var(--violet);padding:7px 10px;border-radius:9px;cursor:pointer;white-space:nowrap;transition:var(--t)}
   .nav-sub::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex:none;opacity:.65}
   .nav-sub:hover{background:color-mix(in srgb,var(--violet) 12%,transparent)}
   .nav-sub.active{background:color-mix(in srgb,var(--violet) 16%,transparent);color:#6D28D9}
   html{scroll-behavior:smooth}
-  #sec-overview,#sec-staff,#sec-daily,#sec-prodtrend,#sec-profit,#noma-mod{scroll-margin-top:84px}
+  #sec-overview,#sec-staff,#sec-daily,#sec-prodtrend,#sec-profit,#noma-mod,#sec-seo{scroll-margin-top:84px}
   .sidebar-foot{margin-top:auto;padding:12px;border-radius:12px;background:var(--muted);font-size:11.5px;color:var(--text-2);line-height:1.5;white-space:nowrap;overflow:hidden;opacity:0;transition:var(--t)}
   .sidebar:hover .sidebar-foot{opacity:1}
   .sidebar-foot b{color:var(--text);font-weight:800}
@@ -211,6 +211,21 @@
 
   footer{margin-top:24px;font-size:11.5px;color:var(--text-2);font-weight:600;text-align:center}
   .skl{opacity:.45}
+  /* ===== Báo cáo SEO ===== */
+  .seo-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+  .seo-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:18px}
+  .seo-2 h4{font-size:13px;font-weight:800;margin:0 0 4px}
+  .seo-2 table{table-layout:fixed}
+  .seo-2 th,.seo-2 td{padding:8px 6px}
+  .seo-2 th.num,.seo-2 td.num{width:74px}
+  .seo-2 td:first-child{overflow:hidden;text-overflow:ellipsis}
+  .seo-2 a{color:inherit;text-decoration:none}
+  .seo-2 a:hover{color:var(--primary);text-decoration:underline}
+  .seo-note{font-size:11.5px;color:var(--text-2);font-weight:600}
+  .seo-up{color:var(--success);font-weight:800}
+  .seo-down{color:var(--danger);font-weight:800}
+  @media (max-width:1080px){.seo-kpis{grid-template-columns:repeat(2,1fr)}.seo-2{grid-template-columns:minmax(0,1fr)}}
+  @media (max-width:560px){.seo-2 .seo-cuon{overflow-x:auto}.seo-2 table{min-width:560px}#sec-seo .mod-h{flex-wrap:wrap}}
   /* ===== Agent FB Ads ===== */
   .ag-modes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
   .ag-mode{border:1px solid var(--border);background:var(--surface);color:var(--text-2);font-family:var(--font);font-weight:700;font-size:12.5px;padding:8px 14px;border-radius:11px;cursor:pointer;transition:var(--t)}
@@ -254,6 +269,7 @@
       <button class="nav-sub" data-scroll="sec-prodtrend">Đăng ký &amp; CPL theo SP</button>
       <button class="nav-sub" data-scroll="sec-profit">Lợi nhuận</button>
       <button class="nav-sub" data-scroll="noma-mod">Đơn đăng ký landing</button>
+      <button class="nav-sub" data-scroll="sec-seo">Báo cáo SEO</button>
     </div>
     <button class="nav-item" data-view="agent-fb"><span class="ni"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M9 2h6M8 13h.01M16 13h.01M9 17h6"/></svg></span><span class="lb">Agent Facebook Ads</span></button>
     <button class="nav-item" data-view="agent-gg"><span class="ni"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 14l4-4 3 3 5-6"/></svg></span><span class="lb">Agent Google Ads</span></button>
@@ -432,6 +448,12 @@
       <section class="mod wide" style="margin-bottom:16px" id="noma-mod">
         <div class="mod-h"><div class="t"><i style="background:#0EA5E9"></i><h3>Đơn đăng ký landing sản phẩm</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden><b>Đơn đăng ký</b> = lượt điền form thành công trên landing (lead), chưa phải đơn chốt POS · <b>DT đăng ký</b> = doanh thu dự kiến theo giá combo · <b>Tỉ trọng</b> = phần của dòng đó trên tổng đơn cả bảng · Đơn trùng (cùng SĐT + cùng phương án trong ngày) chỉ tính <b>một</b>.</span></span></div><span class="s" id="dk-range">…</span></div>
         <div class="mod-b" id="dk-body" style="overflow-x:auto"><div class="skl">Đang tải đơn đăng ký…</div></div>
+      </section>
+
+      <section class="mod wide" style="margin-bottom:16px" id="sec-seo">
+        <div class="mod-h"><div class="t"><i style="background:#14B8A6"></i><h3>Báo cáo SEO (Google tìm kiếm tự nhiên)</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden><b>Nguồn:</b> Google Search Console, đọc trực tiếp, làm mới mỗi 3 giờ. Không gồm quảng cáo Google Ads.<br><b>So sánh</b> với kỳ liền trước có cùng số ngày. Ngày Google chưa chốt số thì không tính vào cả hai kỳ.<br><b>CTR</b> = lượt nhấp ÷ lượt hiển thị · <b>Vị trí</b> = thứ hạng trung bình, số càng nhỏ càng tốt.<br><b>Từ khoá:</b> Google giấu tên các từ khoá ít người tìm, nên cộng bảng từ khoá sẽ thấp hơn tổng lượt nhấp.</span></span></div>
+          <div class="seg" id="seo-site"><button type="button" class="on" data-site="doscom" aria-pressed="true">doscom.vn</button><button type="button" data-site="noma" aria-pressed="false">noma.vn</button></div></div>
+        <div class="mod-b" id="seo-body"><div class="skl">Đang tải báo cáo SEO…</div></div>
       </section>
 
       <section class="slots">
@@ -1517,6 +1539,8 @@
     renderProfit();
     // đơn đăng ký của mọi landing sản phẩm (911 · 680 · 350 · 230) — một bảng chung
     loadDangKy(range.start, range.end);
+    // báo cáo SEO (Google Search Console)
+    loadSeo();
   }
 
   // Ma trận Chi phí & Doanh thu theo BRAND × NHÂN SỰ — đúng LUẬT tính dữ liệu:
@@ -2716,6 +2740,87 @@
     if(key==='noma911'){ NOMA_LEADS=N; fillStaffLeads(NOMA_LEADS); }
     renderDangKy();
   }
+
+  // ===== BÁO CÁO SEO — /api/seo/report (Google Search Console) =====
+  var SEO_SITE='doscom', SEO_LUOT=0;
+  function seoEsc(s){ return escHtmlR(s).replace(/"/g,'&quot;'); }
+  function seoSo(n,le){ return n==null?'—':n.toLocaleString('vi-VN',{minimumFractionDigits:le,maximumFractionDigits:le}); }
+  // Mũi tên theo chiều số; MÀU theo tốt/xấu (vị trí giảm số = tốt lên).
+  function seoLech(d,donVi,le,nguoc){
+    if(d==null) return '<span class="seo-note">kỳ trước không có số</span>';
+    if(Math.abs(d)<Math.pow(10,-le)/2) return '<span class="seo-note">không đổi</span>';
+    return '<span class="'+((d>0)!==!!nguoc?'seo-up':'seo-down')+'">'+(d>0?'▲ ':'▼ ')+seoSo(Math.abs(d),le)+donVi+'</span>';
+  }
+  function seoThe(ten,val,lech,truoc){
+    return '<div style="background:var(--surface-2);border:1px solid var(--border);border-radius:13px;padding:13px"><div class="seo-note" style="font-size:12px">'+ten+'</div>'+
+      '<div class="tnum" style="font-size:21px;font-weight:800;margin:3px 0">'+val+'</div><div style="font-size:12px">'+lech+' <span class="seo-note">'+truoc+'</span></div></div>';
+  }
+  function seoTrang(u){
+    var ten=u; try{ var x=new URL(u); ten=decodeURIComponent(x.pathname)+x.search; if(ten==='/') ten='/ (trang chủ)'; }catch(e){}
+    return '<a href="'+(/^https?:/.test(u)?seoEsc(u):'#')+'" target="_blank" rel="noopener" title="'+seoEsc(u)+'">'+seoEsc(ten)+'</a>';
+  }
+  function seoChu(q){ return '<span title="'+seoEsc(q)+'">'+seoEsc(q)+'</span>'; }
+  function seoHieu(n){ return n?'<span class="'+(n>0?'seo-up':'seo-down')+'">'+(n>0?'+':'−')+num(Math.abs(n))+'</span>':'<span class="seo-note">0</span>'; }
+  function seoBang(ten,moTa,cot,rows,o){
+    return '<div><h4>'+ten+'</h4><div class="seo-note">'+moTa+'</div>'+(rows.length?
+      '<div class="seo-cuon"><table><thead><tr>'+cot.map(function(c,i){ return '<th'+(i?' class="num"':'')+'>'+c+'</th>'; }).join('')+'</tr></thead><tbody>'+
+      rows.map(function(r){ return '<tr>'+o(r).map(function(v,i){ return '<td'+(i?' class="num tnum"':'')+'>'+v+'</td>'; }).join('')+'</tr>'; }).join('')+'</tbody></table></div>'
+      :'<div class="seo-note" style="padding:14px 0">Không có mục nào trong kỳ này.</div>')+'</div>';
+  }
+  function renderSeo(S){
+    var body=document.getElementById('seo-body');
+    if(S.empty){ body.innerHTML='<div class="seo-note" style="padding:12px 0">Google chưa chốt số cho khoảng ngày này (thường chậm 1–3 ngày). Chọn kỳ dài hơn, ví dụ 7 hoặc 30 ngày.</div>'; return; }
+    var t=S.total, p=S.total_previous, co=p.impressions>0;
+    var pct=function(a,b){ return b?(a-b)/b*100:null; };
+    var nhin=function(r){ return [num(r.clicks),seoHieu(r.clicks-r.prev_clicks),num(r.impressions),seoSo(r.ctr==null?null:r.ctr*100,1)+'%',seoSo(r.position,1)]; };
+    var cot=['Nhấp','± kỳ trước','Hiển thị','CTR','Vị trí'];
+    var dong=function(r){ return [seoTrang(r.key),num(r.clicks),num(r.prev_clicks),seoHieu(r.diff)]; };
+    body.innerHTML=
+      '<div class="seo-note" style="margin-bottom:10px">Kỳ <b>'+S.range.from+' → '+S.range.to+'</b> ('+S.range.days+' ngày), so với '+S.previous.from+' → '+S.previous.to+
+        (S.range.trimmed?' · số mới nhất Google đã chốt là ngày '+S.range.to:'')+'</div>'+
+      '<div class="seo-kpis">'+
+        seoThe('Lượt nhấp',num(t.clicks),seoLech(pct(t.clicks,p.clicks),'%',1),co?'trước: '+num(p.clicks):'')+
+        seoThe('Lượt hiển thị',num(t.impressions),seoLech(pct(t.impressions,p.impressions),'%',1),co?'trước: '+num(p.impressions):'')+
+        seoThe('CTR',seoSo(t.ctr==null?null:t.ctr*100,2)+'%',seoLech(co?(t.ctr-p.ctr)*100:null,' điểm %',2),co?'trước: '+seoSo(p.ctr*100,2)+'%':'')+
+        seoThe('Vị trí trung bình',seoSo(t.position,1),seoLech(co?t.position-p.position:null,' bậc',1,true),co?'trước: '+seoSo(p.position,1):'')+
+      '</div>'+
+      '<div class="seo-2"><div><h4>Lượt nhấp theo ngày</h4><svg id="seoClick" viewBox="0 0 960 300" width="100%" style="display:block;overflow:visible"></svg></div>'+
+      '<div><h4>Lượt hiển thị theo ngày</h4><svg id="seoImp" viewBox="0 0 960 300" width="100%" style="display:block;overflow:visible"></svg></div></div>'+
+      '<div class="seo-2">'+
+        seoBang('Trang nhiều lượt nhấp nhất','10 trang đứng đầu',['Trang'].concat(cot),S.top_pages,function(r){ return [seoTrang(r.key)].concat(nhin(r)); })+
+        seoBang('Từ khoá nhiều lượt nhấp nhất','Google chỉ cho biết tên từ khoá của '+seoSo(t.clicks?S.named_query_clicks/t.clicks*100:0,0)+'% lượt nhấp',['Từ khoá'].concat(cot),S.top_queries,function(r){ return [seoChu(r.key)].concat(nhin(r)); })+
+      '</div><div class="seo-2">'+
+        seoBang('Trang tăng mạnh','Tăng lượt nhấp nhiều nhất so với kỳ trước',['Trang','Kỳ này','Kỳ trước','±'],S.movers.up,dong)+
+        seoBang('Trang giảm mạnh','Giảm lượt nhấp nhiều nhất so với kỳ trước',['Trang','Kỳ này','Kỳ trước','±'],S.movers.down,dong)+
+      '</div><div class="seo-2" style="grid-template-columns:minmax(0,1fr)">'+
+        seoBang('Từ khoá nên ưu tiên','Đang ở vị trí 4–20 và có nhiều lượt hiển thị nhất, nhích vài bậc là thêm lượt nhấp',['Từ khoá','Hiển thị','Nhấp','CTR','Vị trí'],S.opportunities,function(r){ return [seoChu(r.key),num(r.impressions),num(r.clicks),seoSo(r.ctr*100,1)+'%',seoSo(r.position,1)]; })+
+      '</div>';
+    // Hai biểu đồ riêng, không chung trục: hiển thị lớn hơn nhấp ~40 lần.
+    var days=S.by_date.map(function(x){ return x.date; });
+    drawLineChart('seoClick','',days,[{label:'Lượt nhấp',color:'#3257E6',vals:S.by_date.map(function(x){ return x.clicks; })}],num);
+    drawLineChart('seoImp','',days,[{label:'Lượt hiển thị',color:'#14B8A6',vals:S.by_date.map(function(x){ return x.impressions; })}],num);
+  }
+  function loadSeo(){
+    var body=document.getElementById('seo-body'); if(!body) return;
+    var luot=++SEO_LUOT;   // đổi web/ngày liên tục: chỉ vẽ kết quả của lượt mới nhất
+    body.innerHTML='<div class="skl">Đang tải báo cáo SEO…</div>';
+    var loi=function(ly){ if(luot===SEO_LUOT) body.innerHTML='<div style="font-size:12.5px;color:#B45309;font-weight:700;padding:12px 0">⚠ Không đọc được báo cáo SEO: '+seoEsc(ly)+'</div>'; };
+    fetch('/api/seo/report?site='+SEO_SITE+'&from='+range.start+'&to='+range.end,{cache:'no-store',redirect:'manual'})
+      .then(function(r){
+        if(r.type==='opaqueredirect'){ if(!dkTaiLaiKhiHetPhien()) loi('phiên đăng nhập hết hạn, tải lại trang (F5).'); return; }
+        return r.json().then(function(j){
+          if(luot!==SEO_LUOT) return;
+          if(j&&j.ok) renderSeo(j.data); else loi((j&&j.error)||('máy chủ trả mã '+r.status));
+        });
+      })
+      .catch(function(e){ loi(String((e&&e.message)||e).slice(0,120)); });
+  }
+  document.getElementById('seo-site').addEventListener('click',function(e){
+    var b=e.target.closest('[data-site]'); if(!b||b.getAttribute('data-site')===SEO_SITE) return;
+    SEO_SITE=b.getAttribute('data-site');
+    Array.prototype.forEach.call(this.children,function(x){ x.classList.toggle('on',x===b); x.setAttribute('aria-pressed',String(x===b)); });
+    if(D) loadSeo();
+  });
 
   // ===== AGENT PHÂN TÍCH FB ADS — gọi /api/agent-fb-ai (Claude Haiku) =====
   (function(){
