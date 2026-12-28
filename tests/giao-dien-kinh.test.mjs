@@ -19,10 +19,12 @@ test("khung chứa hộp thoại fixed không được có backdrop-filter/trans
   }
 });
 
-test("mọi lối tắt trên dock đều trỏ vào mục có thật ở menu trái", () => {
-  const muc = [...js.slice(js.indexOf("var MUC="), js.indexOf("var dock=")).matchAll(/\['([a-z-]+)','#/g)].map((m) => m[1]);
+test("thanh giữa là mục lục bảng của trang, không phải menu chuyển trang thứ hai", () => {
+  const khuc = js.slice(js.indexOf("var MUC="), js.indexOf("// 6) Theo dõi"));
+  const muc = [...khuc.slice(0, khuc.indexOf("var MAU=")).matchAll(/\['([a-z-]+)','/g)].map((m) => m[1]);
   assert.ok(muc.length >= 5);
-  for (const v of muc) assert.ok(html.includes(`class="nav-item" data-view="${v}"`) || html.includes(`class="nav-item active" data-view="${v}"`), v);
+  for (const id of muc) assert.ok(html.includes(`id="${id}"`), `bảng ${id} không còn trên Dashboard`);
+  assert.doesNotMatch(khuc, /goc\.click\(\)|\.nav-item\[data-view/);
 });
 
 test("người bật giảm chuyển động thì tắt hết hiệu ứng", () => {
