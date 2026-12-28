@@ -24,7 +24,7 @@ test("đã gỡ hết đoạn chú thích dài nằm giữa trang", () => {
 test("nội dung chú thích KHÔNG bị cắt bớt khi thu gọn", () => {
   const all = stars.join("\n");
   // vài mốc quyết định quan trọng — mất là mất luôn lý do đằng sau con số
-  ["QUYẾT 31/07/2026", "Phụ phí agency = 15% chi phí FB Ads", "CHƯA trừ VAT 10%",
+  ["QUYẾT 31/07/2026", "CHƯA trừ VAT 10%",
    "chạy hộ team content", "lãi gộp"].forEach((k) => {
     assert.ok(all.includes(k), "mất nội dung: " + k);
   });

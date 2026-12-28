@@ -65,7 +65,7 @@
   .nav-sub:hover{background:color-mix(in srgb,var(--violet) 12%,transparent)}
   .nav-sub.active{background:color-mix(in srgb,var(--violet) 16%,transparent);color:#6D28D9}
   html{scroll-behavior:smooth}
-  #sec-overview,#sec-staff,#sec-daily,#sec-prodtrend,#sec-profit,#noma-mod,#sec-seo{scroll-margin-top:84px}
+  #sec-overview,#sec-staff,#sec-daily,#sec-prodtrend,#noma-mod,#sec-seo{scroll-margin-top:84px}
   .sidebar-foot{margin-top:auto;padding:12px;border-radius:12px;background:var(--muted);font-size:11.5px;color:var(--text-2);line-height:1.5;white-space:nowrap;overflow:hidden;opacity:0;transition:var(--t)}
   .sidebar:hover .sidebar-foot{opacity:1}
   .sidebar-foot b{color:var(--text);font-weight:800}
@@ -267,7 +267,6 @@
       <button class="nav-sub" data-scroll="sec-brand-cost">Chi phí theo brand</button>
       <button class="nav-sub" data-scroll="sec-daily">Doanh số ngày</button>
       <button class="nav-sub" data-scroll="sec-prodtrend">Đăng ký &amp; CPL theo SP</button>
-      <button class="nav-sub" data-scroll="sec-profit">Lợi nhuận</button>
       <button class="nav-sub" data-scroll="noma-mod">Đơn đăng ký landing</button>
       <button class="nav-sub" data-scroll="sec-seo">Báo cáo SEO</button>
     </div>
@@ -358,7 +357,7 @@
       </section>
 
       <section class="mod wide tbl-dense" style="margin-bottom:16px" id="sec-staff">
-        <div class="mod-h"><div class="t"><i style="background:#8B5CF6"></i><h3>Chi phí &amp; doanh thu theo nhân sự</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden>Website/Hotline = gộp Website + Zalo + Hotline (kênh Google) · DT &amp; Giá vốn gồm mọi trạng thái (kể cả hoàn/huỷ, khớp Pancake) · LN tạm tính = DT − Chi phí QC − Giá vốn (chưa trừ VAT &amp; phụ phí agency) · <b>LN sau hoàn = DT sau hoàn − Chi phí QC − GV sau hoàn</b> · CIR = Chi phí QC ÷ Doanh thu, thấp = tốt · <b>Sau hoàn</b> = đã trừ đơn ĐANG HOÀN + ĐÃ HOÀN trên Pancake POS (đơn huỷ vẫn tính) · Lead = đăng ký từ landing trên Cloudflare: NOMA 911 (nm911d/911tpn) + Máy dò D1 (d1cb/d1tpn) + Ghi âm DR1 (dr1lad/dr1tpn)<br>* Cột LN ở bảng này cố ý dùng <b>công thức đơn thuần DT − Chi phí QC − Giá vốn</b> (QUYẾT 31/07/2026) — <b>CHƯA trừ VAT 10% và phụ phí agency</b>, nên nó là <b>lãi gộp</b> để so hiệu quả giữa các nhân sự, KHÔNG phải lãi cuối. Lãi cuối xem ở <b>Bảng lợi nhuận theo tháng</b> bên dưới; hai bảng lệch nhau là bình thường, tháng 7/2026 lệch ~159tr (VAT ~120tr + phụ phí agency ~80tr, bù lại khác cơ sở doanh thu ~41tr).<br>* Dấu <b>*</b> cạnh Chi phí QC = có tiền quảng cáo <b>đã bị LOẠI</b> khỏi cột này: campaign không gán được sản phẩm bằng <b>cả tên lẫn link landing</b> → là bài tương tác chạy hộ team content, không phải chi phí bán hàng (QUYẾT 31/07/2026). Rê chuột vào ô để xem đã loại bao nhiêu.</span></span></div></div>
+        <div class="mod-h"><div class="t"><i style="background:#8B5CF6"></i><h3>Chi phí &amp; doanh thu theo nhân sự</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden>Website/Hotline = gộp Website + Zalo + Hotline (kênh Google) · DT &amp; Giá vốn gồm mọi trạng thái (kể cả hoàn/huỷ, khớp Pancake) · LN tạm tính = DT − Chi phí QC − Giá vốn (chưa trừ VAT &amp; phụ phí agency) · <b>LN sau hoàn = DT sau hoàn − Chi phí QC − GV sau hoàn</b> · CIR = Chi phí QC ÷ Doanh thu, thấp = tốt · <b>Sau hoàn</b> = đã trừ đơn ĐANG HOÀN + ĐÃ HOÀN trên Pancake POS (đơn huỷ vẫn tính) · Lead = đăng ký từ landing trên Cloudflare: NOMA 911 (nm911d/911tpn) + Máy dò D1 (d1cb/d1tpn) + Ghi âm DR1 (dr1lad/dr1tpn)<br>* Cột LN ở bảng này cố ý dùng <b>công thức đơn thuần DT − Chi phí QC − Giá vốn</b> (QUYẾT 31/07/2026) — <b>CHƯA trừ VAT 10% và phụ phí agency</b>, nên nó là <b>lãi gộp</b> để so hiệu quả giữa các nhân sự, KHÔNG phải lãi cuối.<br>* Dấu <b>*</b> cạnh Chi phí QC = có tiền quảng cáo <b>đã bị LOẠI</b> khỏi cột này: campaign không gán được sản phẩm bằng <b>cả tên lẫn link landing</b> → là bài tương tác chạy hộ team content, không phải chi phí bán hàng (QUYẾT 31/07/2026). Rê chuột vào ô để xem đã loại bao nhiêu.</span></span></div></div>
         <div class="mod-b" style="overflow-x:auto">
           <table>
             <thead><tr><th>Nhân sự / Nguồn</th><th class="num">Chi phí QC</th><th class="num">Doanh thu</th><th class="num col-net" title="Doanh thu đã trừ đơn đang hoàn + đã hoàn trên Pancake POS">DT sau hoàn</th><th class="num">Giá vốn</th><th class="num col-net" title="Giá vốn ĐÃ LOẠI hàng của đơn đang hoàn + đã hoàn — hàng quay về kho nên không tính là đã bán. Đây mới là số dùng trong cột LN sau hoàn (cột Giá vốn bên trái là số gộp).">GV sau hoàn</th><th class="num" title="CIR = Chi phí QC ÷ Doanh thu (thấp = tốt). Tính trên doanh thu gộp để khớp bảng brand × nhân sự — rê chuột vào ô để xem CIR sau hoàn.">CIR</th><th class="num" title="Tổng đăng ký từ mọi landing trên Cloudflare (NOMA 911 + Máy dò D1 + Ghi âm DR1), theo đúng khoảng ngày đang lọc">Lead</th><th class="num">Đơn</th><th class="num" title="Lợi nhuận TẠM TÍNH — chưa trừ VAT 10% và phụ phí agency">Lợi nhuận tạm tính (DT−CP−GV)</th><th class="num col-net" title="DT sau hoàn − Chi phí QC − Giá vốn sau hoàn (hàng hoàn về kho nên không tính giá vốn)">LN sau hoàn</th><th class="num col-net" id="th-ln-uoc" title="Lấy tỉ lệ hoàn ĐÃ CHỐT của tháng trước áp vào doanh thu và giá vốn của kỳ này. Đơn tháng này chưa hoàn xong nên cột LN sau hoàn còn lạc quan — cột này ước tính khi hoàn đã ngấm đủ.">LN ước tính</th></tr></thead>
@@ -415,16 +414,6 @@
             <svg id="cplChart" viewBox="0 0 960 300" width="100%" style="display:block;overflow:visible"></svg>
             <div class="chart-leg" id="cplLeg" style="justify-content:center;margin-top:6px"></div>
           </div>
-        </div>
-      </section>
-
-      <section class="mod wide" style="margin-bottom:16px" id="sec-profit">
-        <div class="mod-h"><div class="t"><i style="background:#16A34A"></i><h3>Bảng lợi nhuận theo tháng (chưa VAT)</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden><b>Đã trừ đơn hoàn</b> · LN trước VAT = DT sau hoàn − Chi phí QC − Giá vốn sau hoàn − Phụ phí agency<br>* <b>Bảng này là lợi nhuận SAU HOÀN</b> (QUYẾT 31/07/2026): doanh thu &amp; giá vốn đã loại đơn <b>đang hoàn + đã hoàn</b> trên Pancake POS — hàng hoàn quay về kho nên không tính giá vốn. Đơn <b>huỷ</b> vẫn tính, cùng gốc với các bảng khác.<br>* Doanh thu lấy theo <b>giá trị đơn thật khách trả</b>, không cộng từng dòng sản phẩm — cộng theo dòng lấy giá niêm yết nên cao hơn thực tế (tháng 7/2026 lệch 41,3tr ≈ 3,6%) vì chiết khấu cấp đơn không phản ánh vào dòng. Nhờ vậy doanh thu ở đây <b>khớp đúng cột "DT sau hoàn"</b> của bảng theo nhân sự. <b>LN trước VAT = DT sau hoàn − Chi phí QC (FB+Google) − Giá vốn sau hoàn (số lượng × giá nhập kho) − Phụ phí agency</b> (QUYẾT 31/07/2026).<br>* <b>Chưa trừ VAT phải nộp và thuế TNDN</b> — VAT đầu ra trừ đầu vào phụ thuộc hoá đơn thực tế nên không tính ước lượng ở đây. Cũng chưa trừ lương, vận chuyển, phí COD, kho bãi. Muốn ra lãi ròng thì lấy số này trừ tiếp các khoản đó.<br>* Vì vậy doanh thu ở bảng này <b>thấp hơn</b> KPI "Doanh thu" ở đầu trang và bảng theo nhân sự — hai chỗ đó cố ý để gộp cho khớp "doanh số" Pancake. Rê chuột vào ô doanh thu để xem số gộp và % bị hoàn.<br>* <b>Phụ phí agency = 15% chi phí FB Ads</b> — VAT 8% + phí dịch vụ 7%, cả hai cộng thẳng trên chi phí gốc (không lũy kế), đúng cách agency đối soát top-up. <b>Chỉ FB Ads chịu phí này; Google Ads chi trực tiếp nên không tính</b> — nên cột Chi phí QC (gồm cả Google) luôn lớn hơn phần sinh ra phụ phí.</span></span></div></div>
-        <div class="mod-b" style="overflow-x:auto">
-          <table>
-            <thead><tr><th>Tháng</th><th class="num col-net" title="Đã trừ đơn đang hoàn + đã hoàn. Rê chuột vào từng ô để xem doanh thu gộp khớp Pancake và % bị hoàn.">Doanh thu sau hoàn</th><th class="num">Chi phí QC</th><th class="num" title="Agency nạp tiền QC hộ và thu VAT 8% + phí dịch vụ 7%, cộng thẳng trên chi phí gốc (không lũy kế). Chỉ áp cho FB Ads.">Phụ phí agency</th><th class="num col-net" title="Không tính giá vốn hàng đã hoàn về kho">Giá vốn sau hoàn</th><th class="num col-net" title="Lợi nhuận TRƯỚC VAT — chưa trừ VAT phải nộp và thuế TNDN">Lợi nhuận trước VAT</th><th class="num" title="Lợi nhuận trước VAT ÷ Doanh thu sau hoàn">Biên LN</th></tr></thead>
-            <tbody id="profit-rows"></tbody>
-          </table>
         </div>
       </section>
 
@@ -1275,15 +1264,6 @@
     {key:'HOTLINE',label:'Hotline',ad:null,color:'#E08600'},
     {key:'FB_PAGE',label:'Page Facebook',ad:null,color:'#F472B6'}
   ];
-  // ===== PHỤ PHÍ AGENCY (thêm 2026-07-31) =====
-  // Agency nạp tiền quảng cáo hộ rồi thu VAT 8% + phí dịch vụ 7%. Hai phí này CỘNG THẲNG
-  // trên chi phí gốc, KHÔNG lũy kế — đối chiếu file top-up của agency:
-  //   9.222.521 × 1,15 = 10.605.899  (nếu lũy kế ×1,08×1,07 sẽ ra 10.657.545 → lệch, sai)
-  //   Tiền khách chuyển ÷ 1,15 = ngân sách QC dùng được (30.000.000 ÷ 1,15 = 26.086.957)
-  // PHẠM VI (chủ dự án CHỐT 2026-07-31): chỉ FB Ads chịu phí này. Google Ads chi trực tiếp,
-  // KHÔNG tính phí agency → google:0. Đây là quyết định, không phải giá trị tạm.
-  var AGENCY_FEE={vat:0.08, service:0.07, fb:0.15, google:0};
-  function agencyFee(fbSpend,ggSpend){ return (Number(fbSpend)||0)*(AGENCY_FEE.fb||0)+(Number(ggSpend)||0)*(AGENCY_FEE.google||0); }
   var D=null, MIN='', MAX='', range={start:'',end:''};
 
   function inR(d){ return d>=range.start && d<=range.end; }
@@ -1525,8 +1505,6 @@
     drawDayChart();
     // biểu đồ đăng ký + CPL theo ngày, từng sản phẩm
     drawProductCharts();
-    // lợi nhuận tháng
-    renderProfit();
     // đơn đăng ký của mọi landing sản phẩm (911 · 680 · 350 · 230) — một bảng chung
     loadDangKy(range.start, range.end);
     // báo cáo SEO (Google Search Console)
@@ -1759,65 +1737,6 @@
       '<td class="num tnum" style="border-left:2px solid var(--border)">'+vnd(tot.dc)+'</td><td class="num tnum">'+vnd(tot.dr)+'</td>'+cirCell(tot.dc,tot.dr)+
       '<td class="num tnum col-net">'+vnd(tot.drN)+'</td>'+lnCell(tot.drN-tot.dc-tot.dgN)+'</tr>';
     el.innerHTML=html;
-  }
-
-  function monthName(m){ var p=m.split('-'); return 'Th'+p[1]+'/'+p[0]; }
-  function renderProfit(){
-    // QUYẾT 2026-07-31 (chủ dự án): bảng này phải là LỢI NHUẬN SAU HOÀN.
-    // Nên KHÔNG dùng revenue.products (gộp mọi trạng thái) nữa mà đi qua products_by_status
-    // để loại đơn ĐANG HOÀN + ĐÃ HOÀN khỏi cả doanh thu lẫn giá vốn (hàng hoàn về kho).
-    // Vẫn cộng song song bản gộp (mrevG/mcogsG) — chỉ để hiện tooltip đối chiếu Pancake,
-    // KHÔNG dùng vào công thức lợi nhuận.
-    // DOANH THU = GIÁ TRỊ ĐƠN THẬT (order_revenue_by_status_by_date) — QUYẾT 2026-07-31.
-    // KHÔNG cộng từng dòng sản phẩm nữa: cộng theo dòng lấy giá niêm yết nên cao hơn số khách
-    // thật trả (tháng 7/2026 lệch 41,3tr ≈ 3,6%) vì chiết khấu cấp đơn không phản ánh vào dòng.
-    // GIÁ VỐN thì vẫn phải đi per-SP vì giá nhập gắn theo từng sản phẩm.
-    // Cả hai đều loại đơn ĐANG HOÀN + ĐÃ HOÀN; đơn HUỶ vẫn tính.
-    var ordRev=(D.revenue||{}).order_revenue_by_status_by_date||{};
-    var pbs=(D.revenue||{}).products_by_status||{}, pc=D.product_costs||{};
-    // Tách FB / Google vì phụ phí agency chỉ áp cho tiền nạp qua agency (FB).
-    var mrev={},mcogs={},mrevG={},mfb={},mgg={};
-    for(var st in ordRev){ var isRet=!!EXCL_RET[st], bd=ordRev[st]||{};
-      for(var d in bd){ if(inR(d)){ var m=d.slice(0,7),rv=Number(bd[d])||0;
-        mrevG[m]=(mrevG[m]||0)+rv; if(!isRet) mrev[m]=(mrev[m]||0)+rv; } }
-    }
-    for(var st2 in pbs){ if(EXCL_RET[st2]) continue;   // hàng hoàn về kho → không tính giá vốn
-      var prods=pbs[st2];
-      for(var p in prods){ var cost=(pc[p]||{}).gia_nhap_vnd||0, ud=prods[p].units_by_date||{};
-        for(var d2 in ud){ if(inR(d2)){ var m2=d2.slice(0,7); mcogs[m2]=(mcogs[m2]||0)+((Number(ud[d2])||0)*cost); } }
-      }
-    }
-    (D.accounts||[]).forEach(function(a){ (a.daily||[]).forEach(function(x){ if(inR(x.date)){ var m=x.date.slice(0,7); mfb[m]=(mfb[m]||0)+(Number(x.spend)||0); } }); });
-    // Trừ chi tiêu campaign Thái theo từng tháng — cùng lý do như fbSpend(): accounts[]
-    // là số thô của Facebook, gồm cả tiền chạy Thái. Không trừ thì bảng lợi nhuận tháng
-    // gánh chi phí Thái trong khi doanh thu Thái không nằm ở đây -> lợi nhuận hụt giả.
-    (D.campaigns||[]).forEach(function(c){ if(c.market!=='th') return;
-      (c.daily||[]).forEach(function(x){ if(inR(x.date)){ var mt=x.date.slice(0,7); mfb[mt]=Math.max(0,(mfb[mt]||0)-(Number(x.spend)||0)); } }); });
-    var ga=(D.google_ads||{}).by_category||{}; for(var k in ga){ var b=ga[k].by_date||{}; for(var d3 in b){ if(inR(d3)){ var m3=d3.slice(0,7); mgg[m3]=(mgg[m3]||0)+(Number(b[d3])||0); } } }
-    // Lấy tháng từ bản GỘP: tháng chỉ có đơn hoàn vẫn phải hiện (doanh thu sau hoàn = 0),
-    // nếu lấy từ mrev thì tháng đó biến mất khỏi bảng.
-    var months=Object.keys(mrevG).sort();
-    var TR=0,TA=0,TF=0,TC=0,TP=0,TRG=0;
-    // QUYẾT 2026-07-31: LN TRƯỚC VAT = DT sau hoàn − chi phí QC − giá vốn sau hoàn − phụ phí agency.
-    // KHÔNG trừ VAT vì chủ dự án không xác định được số VAT thực phải nộp; hiển thị VAT ước tính
-    // 10% rồi trừ vào sẽ tạo cảm giác chính xác giả. Muốn có lãi sau thuế thì lấy số này trừ tiếp
-    // VAT thực nộp + thuế TNDN ở ngoài.
-    var rows=months.map(function(m){ var r=mrev[m]||0,fb=mfb[m]||0,gg=mgg[m]||0,ad=fb+gg,fee=agencyFee(fb,gg),cogs=mcogs[m]||0,pf=r-ad-fee-cogs,mg=r>0?pf/r*100:0;
-      var rG=mrevG[m]||0, retPc=rG>0?((rG-r)/rG*100):0;
-      TR+=r;TA+=ad;TF+=fee;TC+=cogs;TP+=pf;TRG+=rG;
-      return '<tr><td style="font-weight:800">'+monthName(m)+'</td>'+
-        '<td class="num tnum" title="Doanh thu gộp (khớp Pancake) '+vnd(rG)+' − đơn đang hoàn + đã hoàn '+vnd(rG-r)+' = '+retPc.toFixed(1).replace('.',',')+'% bị hoàn">'+vnd(r)+'</td>'+
-        '<td class="num tnum">'+vnd(ad)+'</td>'+
-        '<td class="num tnum" title="VAT 8% '+vnd(fb*AGENCY_FEE.vat)+' + phí dịch vụ 7% '+vnd(fb*AGENCY_FEE.service)+' trên chi phí FB '+vnd(fb)+'">'+(fee>0?vnd(fee):'—')+'</td>'+
-        '<td class="num tnum">'+vnd(cogs)+'</td>'+
-        '<td class="num tnum" style="font-weight:800;color:'+(pf>=0?'#16A34A':'#E5484D')+'">'+vnd(pf)+'</td>'+
-        '<td class="num" style="font-weight:800;color:'+(mg>=0?'#16A34A':'#E5484D')+'">'+mg.toFixed(0)+'%</td></tr>';
-    }).join('');
-    var tm=TR>0?TP/TR*100:0, tRetPc=TRG>0?((TRG-TR)/TRG*100):0;
-    rows+='<tr class="tot"><td>Tổng</td>'+
-      '<td class="num tnum" title="Doanh thu gộp (khớp Pancake) '+vnd(TRG)+' − đơn đang hoàn + đã hoàn '+vnd(TRG-TR)+' = '+tRetPc.toFixed(1).replace('.',',')+'% bị hoàn">'+vnd(TR)+'</td>'+
-      '<td class="num tnum">'+vnd(TA)+'</td><td class="num tnum">'+vnd(TF)+'</td><td class="num tnum">'+vnd(TC)+'</td><td class="num tnum" style="color:'+(TP>=0?'#16A34A':'#E5484D')+'">'+vnd(TP)+'</td><td class="num" style="color:'+(tm>=0?'#16A34A':'#E5484D')+'">'+tm.toFixed(0)+'%</td></tr>';
-    document.getElementById('profit-rows').innerHTML=rows||'<tr><td colspan="7" style="color:var(--text-2)">Không có dữ liệu trong kỳ.</td></tr>';
   }
 
   function drawDonut(total,segs,center){

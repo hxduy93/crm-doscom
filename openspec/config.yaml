@@ -63,6 +63,9 @@ context: |
     bị tính 0đ). KHÔNG cộng `transfer_money` (cùng khoản với prepaid), KHÔNG fallback total_price.
     Hàm gốc: order_revenue() trong scripts/fetch_pancake_revenue.py; test tests/doanh-so-tra-truoc.test.mjs.
   - Doanh thu & giá vốn theo nhân sự/nguồn = GỘP mọi trạng thái (gồm returning/returned/canceled) để khớp "doanh số" Pancake POS; đồng bộ với KPI Doanh thu tổng (pkRevenue vốn đã gộp). Cột ĐƠN cũng đếm mọi trạng thái → hai cột cùng gốc. (QUYẾT 2026-07-15, đảo lại quy tắc afterReturns cũ theo yêu cầu chủ dự án.)
+  - BẢNG LỢI NHUẬN THEO THÁNG ĐÃ BỎ khỏi Dashboard (QUYẾT 2026-12-28, chủ dự án). Các luật về bảng đó
+    bên dưới chỉ còn để tra cứu nếu dựng lại; phụ phí agency = 15% chi phí FB (VAT 8% + dịch vụ 7%,
+    cộng thẳng, không lũy kế), Google 0%. Code cũ: commit 15fb5dec.
   - HAI MỨC LỢI NHUẬN, CỐ Ý KHÁC NHAU (QUYẾT 2026-07-31) — ĐỪNG "sửa" cho bằng nhau:
     · Bảng THEO NHÂN SỰ: LN = Doanh thu − Chi phí QC − Giá vốn. CÔNG THỨC ĐƠN THUẦN, KHÔNG trừ
       VAT 10%, KHÔNG trừ phụ phí agency. Mục đích: so hiệu quả giữa các nhân sự → lãi gộp.
