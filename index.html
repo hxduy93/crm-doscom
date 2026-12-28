@@ -262,24 +262,24 @@ try{var n=localStorage.getItem('crm_nen');if(n==='toi'||n==='sang'){var h=docume
      Ba nền, nút góc phải xoay vòng: am (kính ấm, mặc định) → toi → sang.
      KHÔNG đặt backdrop-filter/transform lâu dài lên .main, .view, .mod: hộp thoại
      position:fixed nằm bên trong sẽ bị nhốt vào khung đó. */
-  :root{--ease:cubic-bezier(.22,1,.36,1);--vien:rgba(255,255,255,.75);--khung:rgba(255,255,255,.62);--dac:#fff;--thanh:rgba(255,255,255,.72);--line:var(--border);--bg-1:var(--surface)}
+  :root{--ease:cubic-bezier(.22,1,.36,1);--vien:rgba(255,255,255,.75);--khung:rgba(255,255,255,.62);--dac:#fff;--thanh:#fff;--line:var(--border);--bg-1:var(--surface)}
   [data-theme="light"]{--surface:rgba(255,255,255,.82);--surface-2:rgba(255,255,255,.55);--tuong:#dfe4ee}
   [data-theme="dark"]{--primary:#8FB2FF;--primary-700:#3257E6;--secondary:#A9C3FF;--violet:#B79CFF;--accent:#F6A13A;
     --success:#5FD68E;--danger:#FF8A8A;--warn:#FFB454;--warning:#FFB454;--green:#5FD68E;
     --surface:rgba(255,255,255,.075);--surface-2:rgba(255,255,255,.055);--muted:rgba(255,255,255,.11);--border:rgba(255,255,255,.13);
-    --text:#fff;--text-2:#D2CBC4;--vien:rgba(255,255,255,.2);--shadow-sm:none;--shadow:none;--shadow-lg:0 18px 40px -22px rgba(0,0,0,.6);
-    --khung:rgba(62,54,48,.80);--thanh:rgba(52,45,40,.80);--dac:#443c36;--bg:#6d655e;--tuong:#8b847d;color-scheme:dark}
-  [data-theme="dark"][data-nen="toi"]{--text-2:#B4B3C2;--khung:rgba(27,26,35,.88);--thanh:rgba(24,23,31,.84);--dac:#2a2935;--bg:#121118;--tuong:#16151d;
+    --text:#fff;--text-2:#CBC3BB;--vien:rgba(255,255,255,.2);--shadow-sm:none;--shadow:none;--shadow-lg:0 18px 40px -22px rgba(0,0,0,.6);
+    --khung:rgba(50,43,38,.93);--thanh:#2a2420;--dac:#3a322c;--bg:#3b342f;--tuong:#4a433d;color-scheme:dark}
+  [data-theme="dark"][data-nen="toi"]{--text-2:#B4B3C2;--khung:rgba(18,17,24,.94);--thanh:#0f0e15;--dac:#2a2935;--bg:#121118;--tuong:#16151d;
     --surface:rgba(255,255,255,.055);--surface-2:rgba(255,255,255,.04);--muted:rgba(255,255,255,.09);--border:rgba(255,255,255,.1);--vien:rgba(255,255,255,.12)}
 
   html,body{height:100%;overflow:hidden}
   body{background:var(--tuong);transition:none}
   /* Nền nhoè vẽ sẵn bằng gradient: khỏi tải ảnh, khỏi tốn GPU làm mờ */
   .tuong{position:fixed;inset:0;z-index:-1;background:
-    radial-gradient(28vw 46vh at 1% 62%,#5f8f2f 0,rgba(95,143,47,.55) 42%,transparent 74%),
-    radial-gradient(30vw 34vh at 26% 104%,#8a4f22 0,transparent 72%),
-    radial-gradient(60vw 70vh at 100% 40%,#c9c5c0 0,transparent 72%),
-    radial-gradient(50vw 50vh at 42% -6%,#a9a29b 0,transparent 75%),#7c746c}
+    radial-gradient(28vw 46vh at 1% 62%,#3f6320 0,rgba(63,99,32,.55) 42%,transparent 74%),
+    radial-gradient(30vw 34vh at 26% 104%,#5e3515 0,transparent 72%),
+    radial-gradient(60vw 70vh at 100% 40%,#7d766f 0,transparent 72%),
+    radial-gradient(50vw 50vh at 42% -6%,#6b645d 0,transparent 75%),#4a433d}
   [data-nen="toi"] .tuong{background:
     radial-gradient(28vw 46vh at 1% 62%,#1d2b17 0,transparent 74%),
     radial-gradient(50vw 60vh at 100% 30%,#2a2838 0,transparent 72%),#131219}
@@ -293,8 +293,8 @@ try{var n=localStorage.getItem('crm_nen');if(n==='toi'||n==='sang'){var h=docume
     box-shadow:0 30px 70px -34px rgba(0,0,0,.55);scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
   .content{padding:6px 26px 116px;max-width:none;width:100%}
   .content>.view{max-width:1640px;margin:0 auto}
-  .topbar{border-bottom:0;padding:16px 26px 12px;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .3s}
-  .main.cuon .topbar{background:var(--thanh);backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3)}
+  .topbar{backdrop-filter:none!important;border-bottom:0;padding:16px 26px 12px;background:transparent;transition:background .3s}
+  .main.cuon .topbar{background:var(--thanh);}
   #view-dashboard section{scroll-margin-top:92px!important}
   .leg-row{gap:14px}
   .topbar h1{font-size:22px;letter-spacing:-.6px;min-height:1.4em}
@@ -302,17 +302,19 @@ try{var n=localStorage.getItem('crm_nen');if(n==='toi'||n==='sang'){var h=docume
   .dang-go::after{content:"";display:inline-block;width:2px;height:.95em;margin-left:3px;vertical-align:-.1em;background:currentColor;opacity:.7}
 
   /* Thanh menu: viên thuốc nổi, rê chuột thì phủ lên trên chứ không đẩy nội dung */
-  .sidebar{position:relative;top:auto;flex:none;height:100%;width:64px;padding:12px 9px;border-radius:26px;border:1px solid var(--vien);background:var(--thanh);
-    backdrop-filter:blur(26px) saturate(1.3);-webkit-backdrop-filter:blur(26px) saturate(1.3);scrollbar-width:none;
-    transition:width .42s var(--ease),margin-right .42s var(--ease),box-shadow .42s var(--ease)}
-  .sidebar:hover,.sidebar:has(:focus-visible){width:244px;margin-right:-180px;box-shadow:24px 0 60px -26px rgba(0,0,0,.6)}
+  .sidebar{position:relative;top:auto;flex:none;height:100%;--thu:180px;width:244px;margin-right:-180px;padding:12px 9px;border:0;background:var(--thanh);scrollbar-width:none;
+    contain:layout paint;clip-path:inset(0 var(--thu) 0 0 round 26px);transition:clip-path .5s var(--ease)}
+  .sidebar:hover,.sidebar:has(:focus-visible){width:244px;box-shadow:none;clip-path:inset(0 0 0 0 round 26px)}
+  .brand .bt,.nav-label,.nav-item .lb,.sidebar-foot{transition:opacity .35s var(--ease)}
   .sidebar:has(:focus-visible) .brand .bt,.sidebar:has(:focus-visible) .nav-label,.sidebar:has(:focus-visible) .nav-item .lb,.sidebar:has(:focus-visible) .sidebar-foot{opacity:1}
   .sidebar:has(:focus-visible) .nav-subs.open{max-height:360px;opacity:1}
   .brand{padding:0 1px 8px}
   .nav-item{padding:5px;border-radius:14px;flex:none;color:var(--text)}
   .nav-item .ni{background:transparent;color:inherit;transition:transform .35s var(--ease),background .25s}
   .nav-item:hover .ni{transform:scale(1.12)}
-  .nav-item.active{background:var(--muted);color:var(--text);box-shadow:inset 0 0 0 1px var(--vien)}
+  .nav-item{transition:background .25s,color .25s}
+  .nav-item.active{background:none;color:var(--text);box-shadow:none}
+  .sidebar:hover .nav-item.active{background:var(--muted)}
   .nav-item.active .ni{background:rgba(255,255,255,.2);color:inherit}
   [data-theme="light"] .nav-item.active .ni{background:var(--primary);color:#fff}
   .nav-label{padding:7px 10px 1px;font-size:9.5px}
@@ -325,7 +327,8 @@ try{var n=localStorage.getItem('crm_nen');if(n==='toi'||n==='sang'){var h=docume
   .mod:hover{border-color:var(--vien)}
   .mod{transition:border-color .3s}
   .kpi{border:0;padding:18px 20px;transition:transform .45s var(--ease),box-shadow .45s var(--ease);--chu:#fff;--chu2:rgba(255,255,255,.86);color:var(--chu)}
-  .kpi:hover{transform:translateY(-5px) scale(1.012);box-shadow:0 24px 44px -22px rgba(0,0,0,.6)}
+  .kpi{will-change:transform}
+  .kpi:hover{transform:translateY(-4px);box-shadow:0 24px 44px -22px rgba(0,0,0,.6)}
   .kpi .label,.kpi .foot{color:var(--chu2)}
   .kpi .val{font-size:27px;letter-spacing:-.8px}
   .kpi .ktile{background:rgba(255,255,255,.2)!important;color:var(--chu)}
@@ -374,15 +377,15 @@ try{var n=localStorage.getItem('crm_nen');if(n==='toi'||n==='sang'){var h=docume
 
   /* Dock */
   .dock{position:fixed;left:50%;bottom:22px;z-index:20;transform:translateX(-50%);display:flex;align-items:flex-end;gap:9px;padding:9px 12px;border-radius:26px;
-    border:1px solid var(--vien);background:var(--thanh);backdrop-filter:blur(24px) saturate(1.4);-webkit-backdrop-filter:blur(24px) saturate(1.4);
+    border:1px solid var(--vien);background:var(--thanh);
     box-shadow:0 18px 44px -18px rgba(0,0,0,.6);transition:transform .55s var(--ease)}
   .dock.nep{transform:translate(-50%,calc(100% + 8px))}
   /* Mép thò lên khi dock nép xuống: rê chuột/chạm vào là dock trồi lên */
   .dock::before{content:"";position:absolute;left:0;right:0;top:-16px;height:20px}
   .dock::after{content:"";position:absolute;left:50%;top:-11px;width:64px;height:5px;margin-left:-32px;border-radius:9px;background:var(--text);opacity:0;transition:opacity .3s}
   .dock.nep::after{opacity:.45}
-  .dock button{--to:1;position:relative;width:42px;height:42px;border:0;padding:0;border-radius:50%;display:grid;place-items:center;color:#fff;cursor:pointer;flex:none;
-    transform:scale(var(--to));transform-origin:50% 100%;transition:transform .22s var(--ease);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -8px rgba(0,0,0,.6)}
+  .dock button{position:relative;width:42px;height:42px;border:0;padding:0;border-radius:50%;display:grid;place-items:center;color:#fff;cursor:pointer;flex:none;
+    will-change:transform;transform-origin:50% 100%;transition:transform .18s ease-out;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -8px rgba(0,0,0,.6)}
   .dock button svg{width:20px;height:20px}
   .dock button.active::after{content:"";position:absolute;left:50%;bottom:-6px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--text)}
   .dock button:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}
@@ -391,7 +394,7 @@ try{var n=localStorage.getItem('crm_nen');if(n==='toi'||n==='sang'){var h=docume
   .dock button:hover span,.dock button:focus-visible span{opacity:1;transform:translate(-50%,0)}
 
   @media (max-width:760px){
-    .app{padding:8px;gap:8px}.sidebar{width:52px;padding:9px 4px;border-radius:20px}.sidebar:hover,.sidebar:has(:focus-visible){margin-right:-192px}
+    .app{padding:8px;gap:8px}.sidebar{--thu:192px;margin-right:-192px;padding:9px 4px}
     .main{border-radius:20px}.topbar{padding:12px 14px 10px;position:relative}.content{padding:4px 12px 100px}
     .dock{gap:6px;padding:7px 9px;bottom:12px}.dock button{width:34px;height:34px}.dock button svg{width:16px;height:16px}
   }
@@ -403,32 +406,35 @@ try{var n=localStorage.getItem('crm_nen');if(n==='toi'||n==='sang'){var h=docume
     .main{animation:hienKhung .7s var(--ease) backwards}
     .dock{animation:truotLen .9s .35s var(--ease) backwards}
     .dock button{animation:nayLen .6s calc(.5s + var(--i)*55ms) var(--ease) backwards}
-    .view.active>*{animation:noiLen .7s var(--ease) backwards}
-    .view.active>:nth-child(2){animation-delay:.07s}.view.active>:nth-child(3){animation-delay:.14s}.view.active>:nth-child(n+4){animation-delay:.21s}
-    .kpis .kpi{animation:noiMo .75s var(--ease) backwards}
-    .kpis .kpi:nth-child(2){animation-delay:.09s}.kpis .kpi:nth-child(3){animation-delay:.18s}.kpis .kpi:nth-child(4){animation-delay:.27s}
-    .content .fill{animation:dayNgang 1s .15s var(--ease) backwards;transform-origin:0 50%}
-    #donut circle{animation:veVong 1.1s .15s var(--ease) backwards}
-    /* Cả nhóm chạy MỘT hoạt ảnh: để từng chấm/cột tự chạy (hơn nghìn cái) thì cuộn bị khựng */
-    .cot{animation:dayDoc .85s .1s var(--ease) backwards;transform-box:fill-box;transform-origin:50% 100%}
-    .nhan-cot{animation:hien .4s .75s backwards}
-    .duong{animation:veDuong 1.5s .1s cubic-bezier(.5,0,.2,1) backwards}
-    .cham,.vung{animation:hien .6s 1.1s backwards}
+    /* Chỉ những khối nằm ở màn hình đầu mới trồi lên khi mở trang; khối dưới do .cho lo */
+    .view.active>:nth-child(-n+4){animation:noiLen .85s var(--ease) backwards}
+    .view.active>:nth-child(2){animation-delay:.06s}.view.active>:nth-child(3){animation-delay:.12s}.view.active>:nth-child(4){animation-delay:.18s}
+    #view-dashboard.active>#sec-overview{animation:none}
+    .kpis .kpi{animation:noiMo .9s var(--ease) backwards}
+    .kpis .kpi:nth-child(2){animation-delay:.08s}.kpis .kpi:nth-child(3){animation-delay:.16s}.kpis .kpi:nth-child(4){animation-delay:.24s}
+    #src-bars .fill,section:not(.xong) .fill{animation:dayNgang 1.1s .15s var(--ease) backwards;transform-origin:0 50%}
+    /* Biểu đồ: mở mặt nạ cả tấm MỘT lần, không vẽ lại từng nét/cột. Hai tên giống nhau
+       để JS đổi qua lại, đổi tên là hoạt ảnh chạy lại từ đầu. */
+    svg.ve1,#seoClick,#seoImp{animation:moNgang 1.3s .1s cubic-bezier(.45,0,.15,1) backwards}
+    svg.ve2{animation:moNgang2 1.3s .1s cubic-bezier(.45,0,.15,1) backwards}
+    #donut.ve1{animation:xoay 1s .1s var(--ease) backwards}#donut.ve2{animation:xoay2 1s .1s var(--ease) backwards}
+    .cho-khoi{opacity:0;transform:translateY(26px)}
+    .hien-khoi{transition:opacity .8s var(--ease),transform .8s var(--ease)}
     /* Khối dưới màn hình đợi cuộn tới mới hiện; mọi hoạt ảnh bên trong đứng chờ theo */
-    .cho,.cho *{animation-play-state:paused!important}
+    .cho *,.dang-tai .content *{animation-play-state:paused!important}
     ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
   }
   @keyframes truotTrai{from{opacity:0;transform:translateX(-30px)}}
   @keyframes hienKhung{from{opacity:0;transform:scale(.982)}}
   @keyframes truotLen{from{opacity:0;transform:translate(-50%,70px)}}
   @keyframes nayLen{from{opacity:0;transform:translateY(22px) scale(.5)}}
-  @keyframes noiLen{from{opacity:0;transform:translateY(22px) scale(.988)}}
-  @keyframes noiMo{from{opacity:0;transform:translateY(20px) scale(.95);filter:blur(8px)}}
+  @keyframes noiLen{from{opacity:0;transform:translateY(24px)}}
+  @keyframes noiMo{from{opacity:0;transform:translateY(24px) scale(.96)}}
   @keyframes dayNgang{from{transform:scaleX(0)}}
-  @keyframes dayDoc{from{transform:scaleY(0)}}
-  @keyframes veVong{from{stroke-dasharray:0 403}}
-  @keyframes veDuong{from{stroke-dasharray:1 1;stroke-dashoffset:1}to{stroke-dasharray:1 1;stroke-dashoffset:0}}
-  @keyframes hien{from{opacity:0}}
+  @keyframes moNgang{from{clip-path:inset(-20px 100% -20px -20px)}to{clip-path:inset(-20px)}}
+  @keyframes moNgang2{from{clip-path:inset(-20px 100% -20px -20px)}to{clip-path:inset(-20px)}}
+  @keyframes xoay{from{opacity:0;transform:rotate(-70deg) scale(.86)}}
+  @keyframes xoay2{from{opacity:0;transform:rotate(-70deg) scale(.86)}}
   @media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
   @media print{html,body,.app,.main{height:auto;overflow:visible}.dock,.sidebar,.tuong{display:none}.view.active *{animation:none!important}}
 </style>
@@ -4509,10 +4515,26 @@ try{var n=localStorage.getItem('crm_nen');if(n==='toi'||n==='sang'){var h=docume
 
   // 4) Khối nằm dưới màn hình: đợi cuộn tới mới chạy
   if(!IT && 'IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.remove('cho'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -6% 0px'});
-    tua('#view-dashboard>section').forEach(function(s){ if(s.getBoundingClientRect().top>innerHeight){ s.classList.add('cho'); io.observe(s); } });
+    var hienKhoi=function(s){ s.classList.add('hien-khoi'); s.classList.remove('cho','cho-khoi'); setTimeout(function(){ s.classList.remove('hien-khoi'); s.classList.add('xong'); },1600); };
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ io.unobserve(e.target); hienKhoi(e.target); } }); });
+    tua('#view-dashboard>section').forEach(function(s){ if(s.getBoundingClientRect().top>innerHeight){ s.classList.add('cho','cho-khoi'); io.observe(s); } else setTimeout(function(){ s.classList.add('xong'); },4000); });
     // Lỡ trình duyệt không báo (tab nền, in ấn) thì sau 1 lần in vẫn hiện đủ
-    window.addEventListener('beforeprint',function(){ tua('.cho').forEach(function(s){ s.classList.remove('cho'); }); });
+    window.addEventListener('beforeprint',function(){ tua('.cho').forEach(function(s){ s.classList.remove('cho','cho-khoi'); }); });
+  }
+
+  // Biểu đồ vẽ lại (đổi bộ lọc) → chạy lại hoạt ảnh; xong thì gỡ để lúc quay về trang không chạy thừa
+  if(!IT) ['donut','dayChart','regChart','cplChart'].forEach(function(id){
+    var s=document.getElementById(id), lan=0; if(!s) return;
+    var chay=function(){ s.classList.remove('ve1','ve2'); s.classList.add(++lan%2?'ve1':'ve2'); };
+    new MutationObserver(chay).observe(s,{childList:true}); if(s.childNodes.length) chay();
+    s.addEventListener('animationend',function(e){ if(e.target===s) s.classList.remove('ve1','ve2'); });
+  });
+  // Lúc mở trang trình duyệt bận đọc số liệu: đợi có số rồi mới cho chạy, khỏi giật
+  if(!IT){
+    html.classList.add('dang-tai');
+    var kS=document.getElementById('k-spend'), tha=function(){ if(!html.classList.contains('dang-tai')) return; canh.disconnect(); requestAnimationFrame(function(){ requestAnimationFrame(function(){ html.classList.remove('dang-tai'); }); }); };
+    var canh=new MutationObserver(tha); canh.observe(kS,{childList:true,characterData:true,subtree:true});
+    if(kS.textContent!=='—') tha(); setTimeout(tha,2500);
   }
 
   // 5) Dock: lối tắt bấm hộ đúng mục ở menu trái, nên không có đường chuyển trang thứ hai
@@ -4528,9 +4550,12 @@ try{var n=localStorage.getItem('crm_nen');if(n==='toi'||n==='sang'){var h=docume
   });
   document.body.appendChild(dock);
   if(!IT && matchMedia('(hover:hover)').matches){
-    dock.addEventListener('mousemove',function(e){ Array.prototype.forEach.call(dock.children,function(b){
-      var tam=dock.getBoundingClientRect().left+b.offsetLeft+b.offsetWidth/2, d=Math.abs(e.clientX-tam); b.style.setProperty('--to',(1+.38*Math.max(0,1-d/105)).toFixed(3)); }); });
-    dock.addEventListener('mouseleave',function(){ Array.prototype.forEach.call(dock.children,function(b){ b.style.setProperty('--to',1); }); });
+    // Đo vị trí một lần lúc chuột vào, mỗi khung hình chỉ đổi transform
+    var nutD=Array.prototype.slice.call(dock.children), tam=[], cx=0, cho1=0;
+    dock.addEventListener('mouseenter',function(){ var l=dock.getBoundingClientRect().left; tam=nutD.map(function(b){ return l+b.offsetLeft+b.offsetWidth/2; }); });
+    dock.addEventListener('mousemove',function(e){ cx=e.clientX; if(cho1) return; cho1=requestAnimationFrame(function(){ cho1=0;
+      nutD.forEach(function(b,i){ var d=Math.abs(cx-tam[i]), k=Math.max(0,1-d/110); b.style.transform=k?'scale('+(1+.36*k*k*(3-2*k)).toFixed(3)+')':''; }); }); });
+    dock.addEventListener('mouseleave',function(){ cancelAnimationFrame(cho1); cho1=0; nutD.forEach(function(b){ b.style.transform=''; }); });
   }
   // Dock nép xuống khi đang cuộn đọc bảng hoặc đang ở trang công cụ, để không che nút
   var view='dashboard', yCu=0, xuong=false, tren=false;
