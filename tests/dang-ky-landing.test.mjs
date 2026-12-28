@@ -170,3 +170,13 @@ test("'Gói khác' không tính vào tỉ lệ combo", () => {
   assert.equal(dkLaCombo("le-880"), false);
   assert.equal(dkLaCombo("khac"), false);
 });
+
+// 28/12/2026 (chủ dự án): bỏ box "Lead theo landing & nhân sự" và bảng chia 2 nhân sự.
+test("đã bỏ box lead theo landing và bảng tỉ trọng nhân sự, vẫn báo lỗi từng sản phẩm", () => {
+  assert.doesNotMatch(html, /lead-landing|renderLeadLanding|DK_STAFF|dkDongSanPham/);
+  const loi = html.match(/function dkBaoLoi\(\)\{[\s\S]*?\n  \}/)[0];
+  const ra = new Function("DK_LIST", "DK_DATA", "dkLyDo", loi + "; return dkBaoLoi();")(
+    [{ key: "a", ten: "SP A" }, { key: "b", ten: "SP B" }, { key: "c", ten: "SP C" }],
+    { a: { summary: {} }, b: { __failed: true }, c: { __loading: true } }, () => "lý do");
+  assert.match(ra, /SP B/); assert.doesNotMatch(ra, /SP A|SP C/);
+});

@@ -428,16 +428,6 @@
         </div>
       </section>
 
-      <section class="mod wide" style="margin-bottom:16px" id="lead-landing-mod">
-        <div class="mod-h"><div class="t"><i style="background:#0EA5E9"></i><h3>Lead theo landing &amp; nhân sự</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden>Mọi landing đang chạy trên Cloudflare · lead = lượt điền form thành công · theo đúng khoảng ngày đang lọc</span></span></div></div>
-        <div class="mod-b" style="overflow-x:auto">
-          <table>
-            <thead><tr><th>Nhân sự</th><th>Landing</th><th>Sản phẩm</th><th class="num">Lead</th><th class="num">Tỉ trọng</th></tr></thead>
-            <tbody id="lead-landing-rows"><tr><td colspan="5" style="color:var(--text-2);padding:18px">Đang tải…</td></tr></tbody>
-          </table>
-        </div>
-      </section>
-
       <!-- MỘT bảng chung cho đơn đăng ký của MỌI landing sản phẩm
            (911 · 680 · 350 · 230 · 120 — thêm 120 ngày 14/08/2026).
            Trước 05/08/2026 tách làm hai module (911 riêng, ba cái kia riêng) — cùng một
@@ -446,12 +436,12 @@
            đúng dòng sản phẩm đó. Thêm landing mới chỉ cần thêm một dòng vào DK_LIST —
            đường gọi dựng từ `sp.key` nên không phải sửa chỗ nào khác. -->
       <section class="mod wide" style="margin-bottom:16px" id="noma-mod">
-        <div class="mod-h"><div class="t"><i style="background:#0EA5E9"></i><h3>Đơn đăng ký landing sản phẩm</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden><b>Đơn đăng ký</b> = lượt điền form thành công trên landing (lead), chưa phải đơn chốt POS · <b>DT đăng ký</b> = doanh thu dự kiến theo giá combo · <b>Tỉ trọng</b> = phần của dòng đó trên tổng đơn cả bảng · Đơn trùng (cùng SĐT + cùng phương án trong ngày) chỉ tính <b>một</b>.</span></span></div><span class="s" id="dk-range">…</span></div>
+        <div class="mod-h"><div class="t"><i style="background:#0EA5E9"></i><h3>Đơn đăng ký landing sản phẩm</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden><b>Đơn đăng ký</b> = lượt điền form thành công trên landing (lead), chưa phải đơn chốt POS · <b>DT đăng ký</b> = doanh thu dự kiến theo giá combo · Đơn trùng (cùng SĐT + cùng phương án trong ngày) chỉ tính <b>một</b>.</span></span></div><span class="s" id="dk-range">…</span></div>
         <div class="mod-b" id="dk-body" style="overflow-x:auto"><div class="skl">Đang tải đơn đăng ký…</div></div>
       </section>
 
       <section class="mod wide" style="margin-bottom:16px" id="sec-seo">
-        <div class="mod-h"><div class="t"><i style="background:#14B8A6"></i><h3>Báo cáo SEO (Google tìm kiếm tự nhiên)</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden><b>Nguồn:</b> Google Search Console, đọc trực tiếp, làm mới mỗi 3 giờ. Không gồm quảng cáo Google Ads.<br><b>So sánh</b> với kỳ liền trước có cùng số ngày. Ngày Google chưa chốt số thì không tính vào cả hai kỳ.<br><b>CTR</b> = lượt nhấp ÷ lượt hiển thị · <b>Vị trí</b> = thứ hạng trung bình, số càng nhỏ càng tốt.<br><b>Từ khoá:</b> Google giấu tên các từ khoá ít người tìm, nên cộng bảng từ khoá sẽ thấp hơn tổng lượt nhấp.</span></span></div>
+        <div class="mod-h"><div class="t"><i style="background:#14B8A6"></i><h3>Báo cáo SEO (Google tìm kiếm tự nhiên)</h3><span class="note" tabindex="0" role="button" aria-label="Chú thích">*<span class="note-src" hidden><b>Nguồn:</b> Google Search Console, đọc trực tiếp, làm mới mỗi 3 giờ. Không gồm quảng cáo Google Ads.<br><b>So sánh:</b> lọc theo tuần thì so với tuần liền trước, theo tháng thì so với tháng liền trước, còn lại so với kỳ liền trước cùng số ngày. Tuần/tháng đang chạy dở thì so đúng phần đã qua (thứ 2–4 với thứ 2–4, ngày 1–20 với ngày 1–20). Ngày Google chưa chốt số thì không tính.<br><b>CTR</b> = lượt nhấp ÷ lượt hiển thị · <b>Vị trí</b> = thứ hạng trung bình, số càng nhỏ càng tốt.<br><b>Từ khoá:</b> Google giấu tên các từ khoá ít người tìm, nên cộng bảng từ khoá sẽ thấp hơn tổng lượt nhấp.</span></span></div>
           <div class="seg" id="seo-site"><button type="button" class="on" data-site="doscom" aria-pressed="true">doscom.vn</button><button type="button" data-site="noma" aria-pressed="false">noma.vn</button></div></div>
         <div class="mod-b" id="seo-body"><div class="skl">Đang tải báo cáo SEO…</div></div>
       </section>
@@ -2426,68 +2416,8 @@
       t.textContent=failed?'—':num(tot);
       t.style.color=failed?'var(--text-2)':'var(--text)';
     }
-    renderLeadLanding();
   }
 
-  // ===== Bảng "Lead theo landing & nhân sự" — gộp 2 nguồn =====
-  // NOMA 911: /api/noma911/stats chỉ trả tổng theo staff, KHÔNG kèm đường dẫn
-  //   landing. Nhưng NOMA là 1 nhân sự ↔ 1 landing nên suy ra được (bảng dưới).
-  // D1 / DR1: /api/landing-leads trả sẵn by_landing[] có đủ landing+staff+product.
-  var STAFF_META={ duy:{label:'Duy',color:'#3257E6'}, pn:{label:'Phương Nam',color:'#8B5CF6'} };
-  var NOMA_LANDING={ duy:'noma.io.vn/nm911d', pn:'noma.io.vn/911tpn' };
-  // Landing của project khác nằm trên domain riêng — map để hiện đủ tên miền.
-  function landingDomain(path){
-    var p=String(path||'');
-    if(/^\/d1/.test(p)) return 'doscom.click'+p;
-    if(/^\/dr1/.test(p)) return 'senso.io.vn'+p;
-    return p.replace(/^\//,'');
-  }
-
-  function renderLeadLanding(){
-    var el=document.getElementById('lead-landing-rows'); if(!el) return;
-    var nomaOk=NOMA_LEADS && !NOMA_LEADS.__failed && NOMA_LEADS.by_staff;
-    var otherOk=OTHER_LEADS && !OTHER_LEADS.__failed;
-    if(!nomaOk && !otherOk){
-      el.innerHTML='<tr><td colspan="5" style="color:var(--text-2);padding:18px">Chưa tải được dữ liệu lead.</td></tr>';
-      return;
-    }
-    var items=[];
-    if(nomaOk) (NOMA_LEADS.by_staff||[]).forEach(function(r){
-      if(!NOMA_LANDING[r.staff]) return;
-      items.push({staff:r.staff, landing:NOMA_LANDING[r.staff], product:'NOMA 911', leads:Number(r.orders)||0});
-    });
-    if(otherOk) (OTHER_LEADS.by_landing||[]).forEach(function(r){
-      items.push({staff:r.staff, landing:landingDomain(r.landing),
-                  product:r.product||'—', leads:Number(r.leads)||0});
-    });
-    if(!items.length){
-      el.innerHTML='<tr><td colspan="5" style="color:var(--text-2);padding:18px">Chưa có lead nào trong khoảng này.</td></tr>';
-      return;
-    }
-    var grand=items.reduce(function(t,x){return t+x.leads;},0)||1;
-    var html='';
-    // Nhóm theo nhân sự, trong nhóm xếp lead giảm dần.
-    ['duy','pn'].forEach(function(sk){
-      var rows=items.filter(function(x){return x.staff===sk;}).sort(function(a,b){return b.leads-a.leads;});
-      if(!rows.length) return;
-      var sub=rows.reduce(function(t,x){return t+x.leads;},0);
-      var m=STAFF_META[sk]||{label:sk,color:'#888'};
-      rows.forEach(function(x,i){
-        html+='<tr>'+
-          (i===0?'<td rowspan="'+rows.length+'" style="vertical-align:top"><span class="who"><i style="background:'+m.color+'"></i>'+m.label+'</span><div style="font-size:11.5px;color:var(--text-2);font-weight:700;margin-top:3px">'+num(sub)+' lead</div></td>':'')+
-          '<td style="font-size:12.5px">'+x.landing+'</td>'+
-          '<td style="font-size:12.5px;color:var(--text-2);font-weight:700">'+x.product+'</td>'+
-          '<td class="num tnum" style="font-weight:800">'+num(x.leads)+'</td>'+
-          '<td class="num tnum" style="color:var(--text-2)">'+(x.leads/grand*100).toFixed(1)+'%</td></tr>';
-      });
-    });
-    var tot=items.reduce(function(t,x){return t+x.leads;},0);
-    html+='<tr class="tot"><td colspan="3">Tổng '+items.length+' landing</td><td class="num tnum">'+num(tot)+'</td><td class="num">100%</td></tr>';
-    if(!otherOk){
-      html+='<tr><td colspan="5" style="font-size:11.5px;color:#8a5a00;padding:8px 8px 2px">⚠ Chưa tải được lead của landing Máy dò D1 / Ghi âm DR1 — bảng đang thiếu 2 sản phẩm này.</td></tr>';
-    }
-    el.innerHTML=html;
-  }
   function noKpi(label,val,color,tip){ return '<div title="'+(tip||'').replace(/"/g,'&quot;')+'" style="background:var(--surface-2);border:1px solid var(--border);border-radius:13px;padding:13px'+(tip?';cursor:help':'')+'"><div style="font-size:12px;color:var(--text-2);font-weight:700">'+label+(tip?' <span style="opacity:.5">ⓘ</span>':'')+'</div><div style="font-size:19px;font-weight:800;margin-top:4px;color:'+color+'">'+val+'</div></div>'; }
 
   /* ===== ĐƠN ĐĂNG KÝ LANDING SẢN PHẨM — MỘT BẢNG CHUNG (911 · 680 · 350 · 230) ===
@@ -2526,7 +2456,6 @@
       link:{ duy:'noma880.io.vn/n880d', pn:'noma880.io.vn/n880tpn' } }
   ];
   var DK_DATA={};   // key -> response | {__loading:true} | {__failed:true}
-  var DK_STAFF=[{k:'duy',ten:'Duy'},{k:'pn',ten:'Phương Nam'}];
   // Mã combo quy ước: 'le-…' = mua lẻ, còn lại là combo (dùng chung cho cả 4 landing).
   // 'khac' (landing pos:true — sale ghi SP khác vào nguồn) KHÔNG phải combo của landing:
   // tính vào là tỉ lệ combo 880 đội từ 1,7% lên 3,3% (26/10/2026).
@@ -2558,41 +2487,17 @@
     return 'chưa rõ nguyên nhân.';
   }
 
-  // Một sản phẩm = 2 dòng (Duy / Phương Nam), ô sản phẩm rowspan gộp số tổng của nó.
-  function dkDongSanPham(sp,N,tongDon){
-    var ten='<span class="who"><i style="background:'+sp.mau+'"></i>'+sp.ten+'</span>'+
-      '<div style="font-size:11.5px;color:var(--text-2);font-weight:600;margin-top:2px">'+sp.mo+'</div>';
-    if(!N || N.__loading)
-      return '<tr><td style="vertical-align:top">'+ten+'</td><td colspan="5" style="color:var(--text-2);font-weight:600">Đang tải…</td></tr>';
-    if((N.__failed || !N.summary) && sp.pos)
-      return '<tr><td style="vertical-align:top">'+ten+'</td><td colspan="5" style="font-size:12.5px;color:#B45309;font-weight:700;line-height:1.6">⚠ Snapshot Pancake chưa có mục <code>landing_pos_orders.'+sp.key+'</code> — chờ lượt cập nhật dữ liệu kế tiếp (9h/15h). <span style="font-weight:600;color:var(--text-2)">Đây là thiếu dữ liệu, không phải “0 đơn”.</span></td></tr>';
-    if(N.__failed || !N.summary)
-      return '<tr><td style="vertical-align:top">'+ten+'</td><td colspan="5" style="font-size:12.5px;color:#B45309;font-weight:700;line-height:1.6">⚠ Không đọc được <code>/api/'+sp.key+'/stats</code> — '+dkLyDo(N)+' <span style="font-weight:600;color:var(--text-2)">Đơn vẫn có thể đang về D1, đây là lỗi đọc chứ không phải “0 đơn”.</span></td></tr>';
-
-    var s=N.summary, a=N.actual||{}, byS={};
-    (N.by_staff||[]).forEach(function(r){ byS[r.staff]=r; });
-    var tomTat='<div style="font-size:11.5px;color:var(--text-2);font-weight:700;margin-top:6px;line-height:1.75">'+
-      num(s.orders)+' đơn · '+num(s.unique_customers)+' khách<br>'+vnd(s.revenue)+
-      '<br><span title="Đơn đã giao thành công, đối chiếu POS Pancake">Đã giao '+num(a.orders_delivered||0)+' · '+(a.conversion_rate||0)+'%</span>'+
-      (sp.pos?'<br><span title="Đơn POS nguồn DUY - '+sp.ten+' / PHƯƠNG NAM - '+sp.ten+' (mọi trạng thái, kể cả huỷ — khớp doanh số Pancake). Doanh thu = tiền COD.">đơn POS · DT = doanh số COD</span>':'')+
-      '</div>';
-
-    return DK_STAFF.map(function(ns,i){
-      var r=byS[ns.k]||{orders:0,revenue:0};
-      var pct=tongDon?(r.orders/tongDon*100):0;
-      return '<tr>'+
-        (i===0?'<td rowspan="'+DK_STAFF.length+'" style="vertical-align:top">'+ten+tomTat+'</td>':'')+
-        '<td style="font-size:12.5px">'+sp.link[ns.k]+'</td>'+
-        '<td style="font-size:12.5px;color:var(--text-2);font-weight:700">'+ns.ten+'</td>'+
-        '<td class="num tnum" style="font-weight:800">'+num(r.orders)+'</td>'+
-        '<td class="num tnum">'+vnd(r.revenue)+'</td>'+
-        '<td class="num tnum" style="color:var(--text-2)">'+pct.toFixed(1).replace('.',',')+'%</td>'+
-        '</tr>';
+  // Sản phẩm không đọc được số → báo rõ từng cái, KHÔNG để nhầm thành "0 đơn".
+  function dkBaoLoi(){
+    return DK_LIST.map(function(sp){
+      var N=DK_DATA[sp.key]; if(!N || N.__loading || (!N.__failed && N.summary)) return '';
+      return '<div style="font-size:12.5px;color:#B45309;font-weight:700;line-height:1.6;margin-top:9px">⚠ '+sp.ten+': '+(sp.pos?
+        'snapshot Pancake chưa có mục <code>landing_pos_orders.'+sp.key+'</code> — chờ lượt cập nhật dữ liệu kế tiếp (9h/15h).':
+        'không đọc được <code>/api/'+sp.key+'/stats</code> — '+dkLyDo(N)+' <span style="font-weight:600;color:var(--text-2)">Đơn vẫn có thể đang về D1, đây là lỗi đọc số chứ không phải không có đơn.</span>')+'</div>';
     }).join('');
   }
 
-  // Chi tiết theo phương án (combo) của từng sản phẩm — ĐẶT TRÊN bảng tổng vì đây là
-  // thứ quyết định giá bán, còn bảng dưới chỉ chia đơn theo nhân sự.
+  // Chi tiết theo phương án (combo) của từng sản phẩm — thứ quyết định giá bán.
   //
   // Cột "% đơn SP" = đơn của phương án đó / TỔNG ĐƠN CỦA CHÍNH SẢN PHẨM ĐÓ.
   // Cố ý KHÔNG lấy mẫu số là tổng đơn cả bảng: câu hỏi cần trả lời là "trong những
@@ -2604,14 +2509,15 @@
       var N=DK_DATA[sp.key];
       if(!N || !N.summary) return '';
       var combos=(N.by_combo||[]).slice().sort(function(x,y){return y.orders-x.orders;});
-      if(!combos.length) return '';
       var tongSP=N.summary.orders||0;                       // mẫu số = tổng đơn của SP này
       var mx=Math.max.apply(null,combos.map(function(c){return c.orders;}))||1;
       var comboDon=combos.reduce(function(t,c){ return t+(dkLaCombo(c.combo)?(c.orders||0):0); },0);
       var dau='<div style="font-weight:800;font-size:12.5px;margin-bottom:9px">'+
         '<span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:'+sp.mau+';margin-right:7px;vertical-align:middle"></span>'+sp.ten+
-        '<span style="font-weight:700;color:var(--text-2);margin-left:8px">'+num(tongSP)+' đơn · combo '+
-          (tongSP?(comboDon/tongSP*100):0).toFixed(1).replace('.',',')+'%</span></div>';
+        '<span style="font-weight:700;color:var(--text-2);margin-left:8px">'+num(tongSP)+' đơn · '+vnd(N.summary.revenue)+' · combo '+
+          (tongSP?(comboDon/tongSP*100):0).toFixed(1).replace('.',',')+'%'+
+          ' · <span title="Đơn đã giao thành công, đối chiếu POS Pancake">đã giao '+num((N.actual||{}).orders_delivered||0)+'</span></span></div>';
+      if(!combos.length) return '<div class="dk-cb" style="margin-top:15px">'+dau+'</div>';
       var hd='<div class="hd"><span class="nm">Phương án</span><span class="sl">Đơn · DT đăng ký</span><span class="pc">% đơn SP</span></div>';
       return '<div class="dk-cb" style="margin-top:15px">'+dau+hd+'<div class="bars">'+
         combos.map(function(c){
@@ -2647,14 +2553,10 @@
       '</div>';
 
 
-    var rows=DK_LIST.map(function(sp){ return dkDongSanPham(sp, DK_DATA[sp.key], t.don); }).join('');
-    var tongRow='<tr class="tot"><td>Tổng '+t.ok+'/'+DK_LIST.length+' sản phẩm</td><td colspan="2" style="color:var(--text-2);font-weight:700">'+(t.ok*DK_STAFF.length)+' landing đọc được</td>'+
-      '<td class="num tnum">'+num(t.don)+'</td><td class="num tnum">'+vnd(t.dt)+'</td><td class="num">100%</td></tr>';
-    var canhBao=t.loi? '<div style="font-size:11.5px;color:#8a5a00;font-weight:700;margin-top:9px">⚠ '+t.loi+' sản phẩm không đọc được số — dòng Tổng đang THIẾU phần của các sản phẩm đó.</div>' : '';
+    var canhBao=t.loi? dkBaoLoi()+'<div style="font-size:11.5px;color:#8a5a00;font-weight:700;margin-top:9px">⚠ '+t.loi+' sản phẩm không đọc được số — các ô tổng ở trên đang THIẾU phần của sản phẩm đó.</div>' : '';
+    var dangTai=t.dangTai? '<div class="seo-note" style="margin-top:9px">Đang tải '+t.dangTai+' sản phẩm…</div>' : '';
 
-    body.innerHTML=kpi+dkChiTietCombo()+
-      '<table><thead><tr><th>Sản phẩm</th><th>Landing (nguồn)</th><th>Nhân sự</th><th class="num">Đơn ĐK</th><th class="num">DT đăng ký</th><th class="num">Tỉ trọng</th></tr></thead><tbody>'+
-      rows+tongRow+'</tbody></table>'+canhBao;
+    body.innerHTML=kpi+dkChiTietCombo()+dangTai+canhBao;
   }
 
   // Landing pos:true → dựng response CÙNG HÌNH DẠNG /api/<sp>/stats từ đơn POS trong
@@ -2703,14 +2605,9 @@
         .catch(function(e){ dkNhan(sp.key, {__failed:true,__ly:'net',__ma:String((e&&e.message)||e).slice(0,80)}); });
     });
 
-    // Lead landing khác (Máy dò D1, Ghi âm DR1) — nguồn riêng, chỉ dùng cho cột Lead
-    // của bảng "theo nhân sự" và bảng "Lead theo landing", không vào bảng đơn đăng ký.
-    //
-    // market=vn BẮT BUỘC: landing D1 bản Thái (noma955.click) ghi vào CÙNG bảng
-    // landing_leads với product='D1TH', staff='th'. Không lọc thì dòng /d1th tuy không
-    // được vẽ ra (vòng lặp chỉ chạy 'duy'/'pn') nhưng VẪN cộng vào `grand`, `tot` và
-    // `items.length` của renderLeadLanding -> dòng tổng lớn hơn tổng các dòng nhìn thấy
-    // và cột % lệch vì mẫu số phồng. Số Thái xem ở menu "Thị trường Thái Lan".
+    // Lead landing khác (Máy dò D1, Ghi âm DR1) — chỉ dùng cho cột Lead của bảng
+    // "theo nhân sự". market=vn BẮT BUỘC: landing bản Thái ghi vào CÙNG bảng landing_leads.
+    // Số Thái xem ở menu "Thị trường Thái Lan".
     fetch('/api/landing-leads?market=vn&from='+from+'&to='+to,{cache:'no-store'})
       .then(function(r){return r.ok?r.json():null;})
       .then(function(L){ OTHER_LEADS=(L&&L.ok)?L:{__failed:true}; fillStaffLeads(NOMA_LEADS||{__failed:true}); })
@@ -2755,6 +2652,11 @@
     return '<div style="background:var(--surface-2);border:1px solid var(--border);border-radius:13px;padding:13px"><div class="seo-note" style="font-size:12px">'+ten+'</div>'+
       '<div class="tnum" style="font-size:21px;font-weight:800;margin:3px 0">'+val+'</div><div style="font-size:12px">'+lech+' <span class="seo-note">'+truoc+'</span></div></div>';
   }
+  // Bộ lọc tuần → so tuần liền trước; tháng → tháng liền trước; còn lại → kỳ liền trước.
+  function seoSoVoi(){
+    var v=document.getElementById('preset-select').value;
+    return /-week$/.test(v)?'week':/-month$/.test(v)?'month':'period';
+  }
   function seoTrang(u){
     var ten=u; try{ var x=new URL(u); ten=decodeURIComponent(x.pathname)+x.search; if(ten==='/') ten='/ (trang chủ)'; }catch(e){}
     return '<a href="'+(/^https?:/.test(u)?seoEsc(u):'#')+'" target="_blank" rel="noopener" title="'+seoEsc(u)+'">'+seoEsc(ten)+'</a>';
@@ -2769,14 +2671,14 @@
   }
   function renderSeo(S){
     var body=document.getElementById('seo-body');
-    if(S.empty){ body.innerHTML='<div class="seo-note" style="padding:12px 0">Google chưa chốt số cho khoảng ngày này (thường chậm 1–3 ngày). Chọn kỳ dài hơn, ví dụ 7 hoặc 30 ngày.</div>'; return; }
+    if(S.empty){ body.innerHTML='<div class="seo-note" style="padding:12px 0">Google chưa chốt số cho khoảng ngày này (thường chậm 1–3 ngày). Đầu tuần hoặc đầu tháng thường gặp: chọn Tuần trước, Tháng trước hoặc 7 ngày.</div>'; return; }
     var t=S.total, p=S.total_previous, co=p.impressions>0;
     var pct=function(a,b){ return b?(a-b)/b*100:null; };
     var nhin=function(r){ return [num(r.clicks),seoHieu(r.clicks-r.prev_clicks),num(r.impressions),seoSo(r.ctr==null?null:r.ctr*100,1)+'%',seoSo(r.position,1)]; };
     var cot=['Nhấp','± kỳ trước','Hiển thị','CTR','Vị trí'];
     var dong=function(r){ return [seoTrang(r.key),num(r.clicks),num(r.prev_clicks),seoHieu(r.diff)]; };
     body.innerHTML=
-      '<div class="seo-note" style="margin-bottom:10px">Kỳ <b>'+S.range.from+' → '+S.range.to+'</b> ('+S.range.days+' ngày), so với '+S.previous.from+' → '+S.previous.to+
+      '<div class="seo-note" style="margin-bottom:10px">Kỳ <b>'+S.range.from+' → '+S.range.to+'</b> ('+S.range.days+' ngày), so với '+({week:'tuần trước ',month:'tháng trước '}[S.compare]||'kỳ trước ')+S.previous.from+' → '+S.previous.to+
         (S.range.trimmed?' · số mới nhất Google đã chốt là ngày '+S.range.to:'')+'</div>'+
       '<div class="seo-kpis">'+
         seoThe('Lượt nhấp',num(t.clicks),seoLech(pct(t.clicks,p.clicks),'%',1),co?'trước: '+num(p.clicks):'')+
@@ -2805,7 +2707,7 @@
     var luot=++SEO_LUOT;   // đổi web/ngày liên tục: chỉ vẽ kết quả của lượt mới nhất
     body.innerHTML='<div class="skl">Đang tải báo cáo SEO…</div>';
     var loi=function(ly){ if(luot===SEO_LUOT) body.innerHTML='<div style="font-size:12.5px;color:#B45309;font-weight:700;padding:12px 0">⚠ Không đọc được báo cáo SEO: '+seoEsc(ly)+'</div>'; };
-    fetch('/api/seo/report?site='+SEO_SITE+'&from='+range.start+'&to='+range.end,{cache:'no-store',redirect:'manual'})
+    fetch('/api/seo/report?site='+SEO_SITE+'&from='+range.start+'&to='+range.end+'&compare='+seoSoVoi(),{cache:'no-store',redirect:'manual'})
       .then(function(r){
         if(r.type==='opaqueredirect'){ if(!dkTaiLaiKhiHetPhien()) loi('phiên đăng nhập hết hạn, tải lại trang (F5).'); return; }
         return r.json().then(function(j){

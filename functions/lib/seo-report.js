@@ -6,7 +6,7 @@
 //    các từ khoá hiếm (đo 12/2026: chỉ ~40% lượt nhấp có tên từ khoá) nên cộng kiểu đó hụt nặng.
 //  - CTR = tổng nhấp / tổng hiển thị; vị trí = trung bình CÓ TRỌNG SỐ theo hiển thị.
 //    KHÔNG lấy trung bình cộng của từng ngày.
-//  - Ngày Google chưa chốt số bị bỏ khỏi CẢ kỳ này, và kỳ trước được cắt cho bằng số ngày —
+//  - Ngày Google chưa chốt số bị bỏ khỏi CẢ kỳ này, và kỳ trước được cắt tương ứng —
 //    nếu không, kỳ nào chứa hôm nay cũng ra "giảm" giả.
 
 export const SITES = {
@@ -34,8 +34,24 @@ export function countDays(from, to) {
   return Math.round((Date.parse(to + "T00:00:00Z") - Date.parse(from + "T00:00:00Z")) / 86400000) + 1;
 }
 
-// Kỳ liền trước, cùng số ngày.
-export function previousPeriod(from, to) {
+// Cùng ngày ở tháng trước; tháng trước ngắn hơn thì lấy ngày cuối tháng đó.
+function monthBefore(ymd) {
+  const [y, m, d] = ymd.split("-").map(Number);
+  const last = new Date(Date.UTC(y, m - 1, 0)); // ngày cuối tháng trước
+  return addDays(last.toISOString().slice(0, 8) + "01", Math.min(d, last.getUTCDate()) - 1);
+}
+
+// Kỳ để so sánh. compare:
+//  - "week":  lùi đúng 7 ngày (thứ nào so thứ nấy).
+//  - "month": cùng các ngày ở tháng trước; kỳ kết thúc đúng cuối tháng thì so trọn tháng trước
+//             (tháng 11 đủ 30 ngày so tháng 10 đủ 31 ngày).
+//  - khác:    kỳ liền trước, cùng số ngày.
+export function previousPeriod(from, to, compare = "period") {
+  if (compare === "week") return { from: addDays(from, -7), to: addDays(to, -7) };
+  if (compare === "month") {
+    const monthEnd = addDays(to, 1).endsWith("-01");
+    return { from: monthBefore(from), to: monthEnd ? addDays(to.slice(0, 8) + "01", -1) : monthBefore(to) };
+  }
   return { from: addDays(from, -countDays(from, to)), to: addDays(from, -1) };
 }
 

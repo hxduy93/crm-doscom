@@ -1,4 +1,4 @@
-// GET /api/seo/report?site=doscom|noma&from=YYYY-MM-DD&to=YYYY-MM-DD
+// GET /api/seo/report?site=doscom|noma&from=YYYY-MM-DD&to=YYYY-MM-DD&compare=period|week|month
 // Báo cáo SEO đọc TRỰC TIẾP Google Search Console (chỉ đọc), cache KV 3 giờ.
 // Dùng lại service account của GEO Monitor (GOOGLE_INDEXING_SA_JSON).
 // Trả { ok, data } — data.empty = true khi kỳ chọn chưa có ngày nào Google chốt số.
@@ -9,7 +9,7 @@ import {
   totals, topRows, movers, opportunities,
 } from "../../lib/seo-report.js";
 
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 const CACHE_TTL = 3 * 3600;
 const MAX_DAYS = 240; // GSC giữ 16 tháng; kỳ này + kỳ trước phải nằm gọn trong đó
 
@@ -39,11 +39,12 @@ async function query(token, property, from, to, dimensions) {
 export async function onRequestGet({ request, env }) {
   const p = new URL(request.url).searchParams;
   const site = p.get("site") || "doscom", from = p.get("from"), to = p.get("to");
+  const compare = ["week", "month"].includes(p.get("compare")) ? p.get("compare") : "period";
   if (!Object.hasOwn(SITES, site)) return json({ ok: false, error: "site phải là doscom hoặc noma" }, 400);
   if (!isDate(from) || !isDate(to) || from > to) return json({ ok: false, error: "from/to không hợp lệ" }, 400);
   if (countDays(from, to) > MAX_DAYS) return json({ ok: false, error: `Kỳ tối đa ${MAX_DAYS} ngày` }, 400);
 
-  const cacheKey = `seo-report:${CACHE_VERSION}:${site}:${from}:${to}`;
+  const cacheKey = `seo-report:${CACHE_VERSION}:${site}:${from}:${to}:${compare}`;
   if (env.INVENTORY) {
     const hit = await env.INVENTORY.get(cacheKey, "json").catch(() => null);
     if (hit) return json({ ok: true, cached: true, data: hit });
@@ -54,17 +55,17 @@ export async function onRequestGet({ request, env }) {
 
   try {
     const property = propertyOf(site, env);
-    const base = { site, site_label: SITES[site].label, fetched_at: new Date().toISOString() };
+    const base = { site, site_label: SITES[site].label, compare, fetched_at: new Date().toISOString() };
 
-    // Một lần gọi theo ngày phủ cả hai kỳ. Cắt đuôi chưa chốt chỉ làm kỳ trước NGẮN lại,
+    // Một lần gọi theo ngày phủ cả hai kỳ. Cắt đuôi chưa chốt không bao giờ làm kỳ trước bắt đầu SỚM hơn,
     // nên khoảng này luôn đủ rộng.
-    const daily = await query(token, property, previousPeriod(from, to).from, to, ["date"]);
+    const daily = await query(token, property, previousPeriod(from, to, compare).from, to, ["date"]);
     const end = lastCompleteDay(daily.rows, from, to, daily.firstIncomplete);
     let data;
     if (!end) {
       data = { ...base, empty: true };
     } else {
-      const prev = previousPeriod(from, end);
+      const prev = previousPeriod(from, end, compare);
       const inside = (a, b) => daily.rows.filter((r) => r.keys[0] >= a && r.keys[0] <= b);
       const [pages, pagesPrev, queries, queriesPrev] = await Promise.all([
         query(token, property, from, end, ["page"]),

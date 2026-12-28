@@ -82,3 +82,25 @@ test("tham số sai → 400; Google lỗi → 502 và KHÔNG ghi cache", async (
   assert.equal(r.body.ok, false);
   assert.equal(puts, 0);
 });
+
+// 28/12/2026 (chủ dự án): lọc theo tuần thì so tuần trước, theo tháng thì so tháng trước.
+test("compare=week: tuần dở so đúng các thứ của tuần trước", () => {
+  assert.deepEqual(L.previousPeriod("2026-12-21", "2026-12-23", "week"), { from: "2026-12-14", to: "2026-12-16" });
+});
+
+test("compare=month: tháng dở so cùng ngày, trọn tháng so trọn tháng, tháng ngắn không tràn", () => {
+  const m = (a, b) => L.previousPeriod(a, b, "month");
+  assert.deepEqual(m("2026-12-01", "2026-12-25"), { from: "2026-11-01", to: "2026-11-25" });
+  assert.deepEqual(m("2026-11-01", "2026-11-30"), { from: "2026-10-01", to: "2026-10-31" });
+  assert.deepEqual(m("2026-12-01", "2026-12-31"), { from: "2026-11-01", to: "2026-11-30" });
+  assert.deepEqual(m("2027-03-01", "2027-03-30"), { from: "2027-02-01", to: "2027-02-28" });
+  assert.deepEqual(m("2027-01-01", "2027-01-10"), { from: "2026-12-01", to: "2026-12-10" });
+});
+
+test("endpoint: tháng này bị cắt đuôi chưa chốt thì tháng trước cũng dừng ở cùng ngày", async () => {
+  const { body, calls } = await goi("site=doscom&from=2026-12-01&to=2026-12-28&compare=month");
+  assert.equal(body.data.compare, "month");
+  assert.deepEqual(body.data.previous, { from: "2026-11-01", to: "2026-11-25" });
+  assert.equal(body.data.total.clicks, body.data.total_previous.clicks);
+  assert.equal(calls[0].startDate, "2026-11-01");
+});
