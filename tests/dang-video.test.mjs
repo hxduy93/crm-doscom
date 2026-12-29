@@ -132,3 +132,9 @@ test("trang nối đủ vào CRM, danh sách sản phẩm khớp catalog", () =>
   const khoi = html.slice(html.indexOf("const SP = {"), html.indexOf("const S = {"));
   assert.deepEqual([...khoi.matchAll(/"([^"]+)"/g)].map((m) => m[1]).sort(), Object.keys(PRODUCTS).sort());
 });
+
+test("menu: 4 mục đã gỡ không quay lại, các mục Thái khác còn nguyên", () => {
+  const idx = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  for (const v of ["thailand", "brandcore-fix", "roas-tool", "sync-us"]) assert.ok(!idx.includes(`class="nav-item" data-view="${v}"`), v);
+  for (const v of ["thai-social", "thai-repost", "dang-video"]) assert.ok(idx.includes(`data-view="${v}"`), v);
+});
