@@ -90,8 +90,11 @@ test("giá vốn mỗi đơn lấy từ ĐƠN PANCAKE, không suy từ landing",
 
 test("rút số liệu sản phẩm từ dashboard-data thật", () => {
   const D = JSON.parse(readFileSync(new URL("../data/dashboard-data.json", import.meta.url), "utf8"));
-  const s = soLieuSanPham(D, { nguon: ["DUY - NOMA 230", "PHƯƠNG NAM - NOMA 230"], nhan: "Noma 230" },
-    "2026-09-01", "2026-09-30");
+  // Lấy 90 ngày gần nhất của snapshot. Trước đây ghim tháng 9/2026: chi phí quảng cáo chỉ
+  // giữ ~90 ngày nên tới 29/12/2026 test tự đỏ và chặn mọi lần deploy.
+  const den = D.generated_at.slice(0, 10);
+  const tu = new Date(Date.parse(den) - 89 * 86400000).toISOString().slice(0, 10);
+  const s = soLieuSanPham(D, { nguon: ["DUY - NOMA 230", "PHƯƠNG NAM - NOMA 230"], nhan: "Noma 230" }, tu, den);
   assert.ok(s.donChot > 0, "phải đọc được đơn chốt của nguồn NOMA 230");
   assert.ok(s.aov > 50000 && s.aov < 500000, "AOV nằm trong khoảng hợp lý");
   assert.ok(s.giao > 0.5 && s.giao <= 1, "tỉ lệ giao phải trong 50-100%");

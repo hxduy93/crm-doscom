@@ -6,6 +6,7 @@
 //  - styles (tùy chọn): mảng mã DẠNG BÀI muốn dùng (xem lib/ad-formats.js).
 //    Bỏ trống → tự chọn theo seed + rotate.
 //  - count  (tùy chọn, mặc định 3): số variant.
+//  - no_price (tùy chọn): true = không đưa giá cho AI, bài dính giá bán bị trả lại viết lại.
 //  - seed / rotate: điểm neo xoay vòng dạng bài. Endpoint DETERMINISTIC — cùng
 //    (product, seed, rotate, count) luôn ra cùng bộ dạng. Muốn ra bài khác thì
 //    NGƯỜI GỌI đổi seed/rotate, server không tự random (giữ luật "cùng input →
@@ -102,7 +103,7 @@ export async function onRequestPost(context) {
   }
 
   const { product: productKey, format, formatLabel, cta, notes, promotion,
-          styles, count, seed, rotate, link, continueRotation } = body;
+          styles, count, seed, rotate, link, continueRotation, no_price: noPrice } = body;
 
   // Link đích: thay thẳng vào chỗ {{URL}} để bài trả về dùng được ngay.
   // Không truyền link thì giữ nguyên placeholder (client tự thay sau).
@@ -154,7 +155,7 @@ export async function onRequestPost(context) {
   }
 
   const userPrompt = buildUserPrompt({
-    slotBase, recent,
+    slotBase, recent, camGia: noPrice === true,
     product, format, formatLabel, cta, notes, promotion, formats: chosenFormats,
     // Cùng seed/rotate với việc chọn dạng bài → kiểu headline cũng xoay theo video,
     // vẫn deterministic (chạy lại lô cũ ra đúng bộ headline cũ).
@@ -170,6 +171,7 @@ export async function onRequestPost(context) {
 
   const ketQua = await vietVoiDuPhong({
     env, systemPrompt, userPrompt, productKey, product, soBai: chosenFormats.length,
+    camGia: noPrice === true,
   });
   if (!ketQua.ok) {
     return jsonResponse({ error: ketQua.error, attempts: ketQua.attempts }, 502);

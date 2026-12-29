@@ -27,6 +27,12 @@ const CUM_CAM_NOMA = [
   { re: /tin dùng/i, msg: "“tin dùng” chưa có bằng chứng" },
 ];
 
+// Giá bán dưới mọi cách viết: 219.000đ, 219k, 1,4 triệu, "giá chỉ…". Chỉ kiểm khi người gọi
+// bật camGia (menu Đăng video fanpage). Trang Tạo Ads chưa bật vì khuyến mãi người dùng
+// nhập có thể chứa số tiền ("giảm 50.000đ").
+export const GIA_BAN =
+  /\d{1,3}([.,]\d{3})+\s*(đ|₫|vnđ|vnd|đồng)|(^|[^\p{L}\d])\d{2,4}\s?k(?![\p{L}\d])|\d\s*(triệu|tr)(?![\p{L}])|giá\s+(chỉ|bán|từ|còn|sale|ưu đãi)/iu;
+
 /** Tên ngắn nhận diện SP trong bài: "Noma 911" → "911", "DA8.1" → "DA8.1". */
 function tenNgan(productKey) {
   const parts = String(productKey).split(/\s+/);
@@ -53,8 +59,9 @@ export function ganFooter(text, footer) {
  * @param {object} o
  * @param {string} o.productKey  mã SP trong catalog ("Noma 911")
  * @param {object} o.product     entry catalog (để biết SP có bảo hành không)
+ * @param {boolean} [o.camGia]   true = bài dính giá bán là rớt
  */
-export function kiemTraBai(v, { productKey, product }) {
+export function kiemTraBai(v, { productKey, product, camGia = false }) {
   const loi = [];
   const headline = String(v.headline || "").trim();
   const desc = String(v.description || "").trim();
@@ -94,6 +101,7 @@ export function kiemTraBai(v, { productKey, product }) {
   const text = `${headline}\n${body}\n${desc}`;
   const cam = [...CUM_CAM, ...(product && product.brand === "NOMA" ? CUM_CAM_NOMA : [])];
   for (const c of cam) if (c.re.test(text)) loi.push(`dính ${c.msg}`);
+  if (camGia && GIA_BAN.test(text)) loi.push("có ghi giá bán, phải bỏ hẳn mọi số tiền");
 
   // Câu bắt buộc riêng của SP (an toàn / giới hạn).
   for (const b of (CONG_THUC_SAN_PHAM[productKey]?.batBuoc || [])) {

@@ -270,7 +270,7 @@ ${f.skeleton}${f.guard ? `\n⚠ Rủi ro riêng của dạng này: ${f.guard}` :
  * @param {object[]} opts.formats      - danh sách DẠNG BÀI (từ lib/ad-formats.js),
  *                                       mỗi dạng ra 1 variant
  */
-export function buildUserPrompt({ product, format, formatLabel, cta, notes, promotion, formats,
+export function buildUserPrompt({ product, format, formatLabel, cta, notes, promotion, formats, camGia = false,
                                  seed = "", rotate = 0, slotBase = null, recent = [] }) {
   const chosen = (Array.isArray(formats) && formats.length ? formats : [])
     .map((f) => (typeof f === "string" ? getFormat(f) : f))
@@ -393,7 +393,7 @@ ${footerFor(brand.key)}`;
 
   return `SẢN PHẨM: ${product.fullName}
 DANH MỤC: ${product.category}
-TẦM GIÁ: ${product.priceRange}${brandSection}
+${camGia ? "GIÁ: KHÔNG được ghi giá bán hay bất kỳ số tiền nào trong tiêu đề, bài viết, mô tả." : `TẦM GIÁ: ${product.priceRange}`}${brandSection}
 
 ĐIỂM KHÁC BIỆT (USP):
 ${product.usps.map((u, i) => `${i + 1}. ${u}`).join("\n")}

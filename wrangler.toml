@@ -30,6 +30,8 @@ binding = "AI"
 #   - FB_PAGE_READ_TOKEN (TUỲ CHỌN — token ĐỌC bài gốc trên fanpage Việt cho menu "Dịch bài
 #                         sang Thái". Không đặt thì mượn FB_ACCESS_TOKEN; token phải thuộc
 #                         người quản trị chính fanpage đó, nếu không Graph trả "không có quyền")
+#   - FB_POST_TOKEN      (token người dùng có pages_manage_posts, cho menu "Đăng video fanpage".
+#                         Không đặt thì mượn FB_MESSAGING_TOKEN rồi FB_ACCESS_TOKEN)
 # Ảnh bài fanpage Thái (đều CÓ MẶC ĐỊNH, không đặt vẫn chạy):
 #   - THAI_IMAGE_QUALITY  low | medium (mặc định) | high — high nét hơn, đắt ~4 lần
 #   - THAI_IMAGE_SIZE     mặc định 1024x1024

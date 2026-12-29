@@ -59,8 +59,8 @@ Viết lại TOÀN BỘ JSON: sửa đúng các lỗi trên, giữ nguyên mọi
  *   partial?:boolean, attempts:object[], error?:string}>}
  */
 export async function vietVoiDuPhong({ env, systemPrompt, userPrompt, productKey, product, soBai,
-                                       providers = PROVIDERS, chain }) {
-  const ctx = { productKey, product };
+                                       providers = PROVIDERS, chain, camGia = false }) {
+  const ctx = { productKey, product, camGia };
   const thuTu = chain || chuoiDuPhong(env);
   const attempts = [];
   let tot = null; // bộ có nhiều bài đạt nhất: { provider, model, variants }

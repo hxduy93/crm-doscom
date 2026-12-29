@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đăng video fanpage · CRM Doscom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
+<style>
+  :root{
+    --bg:#F5F7FB; --surface:#FFFFFF; --surface-2:#EEF2FA; --line:#E1E7F2;
+    --text:#111A2E; --text-2:#55607B; --primary:#3257E6;
+    --good:#0F7B4F; --good-soft:#E3F5EC; --bad:#C0342F; --bad-soft:#FBEAE9;
+    --warn:#9A5B00; --warn-soft:#FBF0DE;
+    --font:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.6;
+       padding:20px 16px 56px;font-variant-numeric:tabular-nums}
+  .wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+  h1{margin:0;font-size:24px;font-weight:900}
+  h2{margin:0;font-size:16px;font-weight:900}
+  p{margin:0;max-width:92ch}
+  .sub{color:var(--text-2);font-size:14px}
+  .muted{color:var(--text-2);font-size:12.5px;font-weight:700}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+  .grid2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;align-items:start}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+  .row.top{align-items:center;justify-content:space-between}
+  label.f{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:800;color:var(--text-2)}
+  .grow{flex:1;min-width:220px}
+  select,input:not([type=checkbox]):not([type=file]),textarea{font:700 14px var(--font);color:var(--text);background:var(--surface-2);
+       border:1px solid var(--line);border-radius:9px;padding:7px 9px;max-width:100%}
+  textarea{width:100%;resize:vertical;font-weight:600;line-height:1.5}
+  .btn{font:800 13.5px var(--font);color:#fff;background:var(--primary);border:0;border-radius:9px;padding:9px 16px;cursor:pointer;display:inline-block}
+  .btn:disabled{opacity:.5;cursor:not-allowed}
+  .btn.ghost{color:var(--text-2);background:transparent;border:1px solid var(--line);padding:6px 11px}
+  .btn input{position:absolute;opacity:0;width:1px;height:1px}
+  .seg{display:inline-flex;flex-wrap:wrap;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:3px}
+  .seg button{font:800 13px var(--font);color:var(--text-2);background:transparent;border:0;border-radius:8px;padding:6px 12px;cursor:pointer}
+  .seg button[aria-pressed="true"]{background:var(--surface);color:var(--primary);box-shadow:0 1px 3px rgba(17,26,46,.12)}
+  button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,.btn:focus-within{outline:2px solid var(--primary);outline-offset:2px}
+  .list{border:1px solid var(--line);border-radius:12px;max-height:360px;overflow:auto}
+  .it{display:flex;align-items:center;gap:10px;padding:7px 10px;border-bottom:1px solid var(--line);font-weight:700;font-size:13.5px}
+  .it:last-child{border-bottom:0}
+  .it .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .empty{padding:22px;text-align:center;color:var(--text-2);font-weight:700;font-size:13.5px}
+  .chk{display:flex;gap:8px;align-items:center;font-size:13.5px;font-weight:700}
+  .msg{background:var(--warn-soft);border-left:3px solid var(--warn);border-radius:0 10px 10px 0;padding:11px 13px;font-size:13.5px;font-weight:700}
+  .msg.err{background:var(--bad-soft);border-color:var(--bad)} .msg.ok{background:var(--good-soft);border-color:var(--good)}
+  .bai{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+  .bai .dau{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+  .bai .dau .n{flex:1;min-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .st{font-size:12.5px;font-weight:800;color:var(--text-2)} .st:empty{display:none}
+  .st.ok{color:var(--good)} .st.err{color:var(--bad)} .st.warn{color:var(--warn)}
+  #ds{display:flex;flex-direction:column;gap:10px}
+  @media (max-width:900px){ .grid2{grid-template-columns:1fr} .it{flex-wrap:wrap} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Đăng video fanpage</h1>
+    <p class="sub">Chọn sản phẩm, chọn folder video, chọn page, hẹn giờ. Content tự viết, bạn duyệt rồi mới gửi. Facebook giữ lịch và tự đăng đúng giờ.</p>
+  </div>
+  <div id="msg" role="status" aria-live="polite"></div>
+
+  <div class="panel">
+    <h2>1. Sản phẩm và content</h2>
+    <div class="row">
+      <label class="f">Sản phẩm <select id="sp"><option value="">Chọn sản phẩm</option></select></label>
+      <label class="f grow">Link đặt hàng <input id="link" type="url" placeholder="Để trống: mời khách nhắn tin cho page"></label>
+      <label class="f grow">Khuyến mãi <input id="km" type="text" placeholder="Không bắt buộc, không ghi số tiền"></label>
+    </div>
+    <label class="f" id="tuviet" hidden>Content dùng chung cho cả lô <textarea id="chung" rows="8"></textarea></label>
+  </div>
+
+  <div class="grid2">
+    <div class="panel">
+      <div class="row top"><h2>2. Video (<span id="nv">0</span>)</h2>
+        <div class="row">
+          <label class="btn">Chọn cả folder<input type="file" id="folder" webkitdirectory multiple></label>
+          <label class="btn ghost">Chọn từng file<input type="file" id="files" accept="video/*" multiple></label>
+          <button type="button" class="btn ghost" id="xoa">Xoá hết</button>
+        </div>
+      </div>
+      <div class="list" id="dsv"></div>
+    </div>
+    <div class="panel">
+      <div class="row top"><h2>3. Fanpage (<span id="np">0</span>)</h2><button type="button" class="btn ghost" id="moipage">Chọn / bỏ tất cả</button></div>
+      <div class="list" id="dsp"><div class="empty">Đang tải…</div></div>
+      <label class="f">Cách chia
+        <select id="chia"><option value="tatca">Mỗi video lên tất cả page đã chọn</option><option value="deu">Chia đều, mỗi video chỉ lên một page</option></select>
+      </label>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="row top"><h2>4. Thời gian đăng</h2>
+      <div class="seg" id="cach"><button type="button" data-c="ngaunhien" aria-pressed="true">Ngẫu nhiên</button><button type="button" data-c="tung" aria-pressed="false">Hẹn giờ từng video</button></div>
+    </div>
+    <div id="k-ngaunhien">
+      <div class="row">
+        <label class="f">Từ ngày <input type="date" id="tuNgay"></label>
+        <label class="f">Đến ngày <input type="date" id="denNgay"></label>
+        <label class="f">Từ giờ <input type="time" id="tuGio" value="08:00"></label>
+        <label class="f">Đến giờ <input type="time" id="denGio" value="22:00"></label>
+        <label class="f">Cách nhau ít nhất (phút) <input type="number" id="gap" value="60" min="0" max="720"></label>
+      </div>
+      <p class="muted" style="margin-top:8px">Mỗi video lên một lần trên mỗi page, chia đều cho các ngày.</p>
+    </div>
+    <div id="k-tung" hidden>
+      <div class="row" style="margin-bottom:10px">
+        <label class="f">Video đầu tiên <input type="datetime-local" id="dau"></label>
+        <label class="f">Cách nhau (phút) <input type="number" id="buoc" value="120" min="0"></label>
+        <button type="button" class="btn ghost" id="dien">Điền giờ cho tất cả</button>
+      </div>
+      <div class="list" id="dsg"></div>
+    </div>
+    <p class="muted">Giờ Việt Nam. Facebook nhận hẹn từ 30 phút tới 29 ngày kể từ bây giờ.</p>
+    <div class="row" style="align-items:center"><button type="button" class="btn" id="tao">Xếp lịch và viết content</button><span class="muted" id="tt"></span></div>
+  </div>
+
+  <div class="panel" id="duyet" hidden>
+    <div class="row top"><h2>5. Duyệt (<span id="nb">0</span> bài)</h2><button type="button" class="btn" id="chot">Gửi lên Facebook</button></div>
+    <p class="muted">Giữ tab này mở tới khi gửi xong. Bài đã gửi thì xem, sửa hoặc huỷ trong Meta Business Suite, mục Lịch.</p>
+    <div id="ds"></div>
+  </div>
+</div>
+
+<script type="module">
+import { lapLich, loiGio, vnToEpoch, epochToVn, boLinkTrong } from "./js/dang-video.js";
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const now = () => Math.floor(Date.now() / 1000);
+const SP = {
+  NOMA: ["Noma 911","Noma 922","Noma 350","Noma 230","Noma 250","Noma 680","Noma 686","Noma 620","Noma 955","Noma 880","Noma 120","Noma 130","Noma 998"],
+  Doscom: ["D1","DR1","DA8.1","DA1 Pro"],
+};
+const S = { videos: [], pages: [], quyen: false, gio: {}, cach: "ngaunhien", bai: [], cfg: null, luot: 0, ban: false };
+
+function bao(text, kind = "err") {
+  $("msg").innerHTML = text ? `<div class="msg ${kind}">${esc(text)}</div>` : "";
+  if (text) $("msg").scrollIntoView({ block: "nearest" });
+}
+async function goi(url, opt) {
+  const r = await fetch(url, { redirect: "manual", ...opt });
+  if (r.type === "opaqueredirect") throw new Error("Phiên đăng nhập CRM đã hết hạn. Tải lại trang rồi làm lại.");
+  const d = await r.json().catch(() => null);
+  if (!d || !r.ok || d.ok === false) throw new Error((d && d.error) || `Lỗi máy chủ (${r.status})`);
+  return d;
+}
+const goiJson = (url, body) => goi(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+
+// ---- 1. Sản phẩm ----
+$("sp").insertAdjacentHTML("beforeend", Object.entries(SP).map(([g, ds]) =>
+  `<optgroup label="${g}">${ds.map((x) => `<option>${x}</option>`).join("")}</optgroup>`).join("") + `<option value="*">Tự nhập content</option>`);
+const kho = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)) || {}; localStorage.setItem(k, JSON.stringify(v)); } catch { return {}; } };
+$("sp").onchange = () => {
+  $("tuviet").hidden = $("sp").value !== "*";
+  $("link").value = kho("dvf_link")[$("sp").value] || "";
+};
+$("link").onchange = () => { if ($("sp").value) kho("dvf_link", { ...kho("dvf_link"), [$("sp").value]: $("link").value.trim() }); };
+
+// ---- 2. Video ----
+const LA_VIDEO = /\.(mp4|mov|m4v|webm|avi|mkv)$/i;
+function themVideo(list) {
+  let bo = 0;
+  for (const f of list) {
+    if (!LA_VIDEO.test(f.name)) { bo++; continue; }
+    const name = f.webkitRelativePath || f.name, key = `${name}|${f.size}`;
+    if (!S.videos.some((v) => v.key === key)) S.videos.push({ key, name, file: f });
+  }
+  S.videos.sort((a, b) => a.name.localeCompare(b.name, "vi", { numeric: true }));
+  bao(bo ? `Bỏ qua ${bo} file không phải video.` : "", "");
+  veVideo();
+}
+function veVideo() {
+  $("nv").textContent = S.videos.length;
+  $("dsv").innerHTML = S.videos.map((v, i) => `<div class="it"><span class="muted">${i + 1}</span><span class="n" title="${esc(v.name)}">${esc(v.name)}</span>
+    <span class="muted">${(v.file.size / 1048576).toFixed(1)} MB</span><button type="button" class="btn ghost" data-bo="${i}">Bỏ</button></div>`).join("")
+    || `<div class="empty">Bấm “Chọn cả folder” để lấy toàn bộ video trong folder, kể cả folder con.</div>`;
+  $("dsg").innerHTML = S.videos.map((v, i) => `<div class="it"><span class="muted">${i + 1}</span><span class="n" title="${esc(v.name)}">${esc(v.name)}</span>
+    <input type="datetime-local" data-gio="${i}" aria-label="Giờ đăng ${esc(v.name)}" value="${S.gio[v.key] ? epochToVn(S.gio[v.key]) : ""}"></div>`).join("")
+    || `<div class="empty">Chọn video ở mục 2 trước.</div>`;
+}
+for (const id of ["folder", "files"]) $(id).onchange = (e) => { themVideo(e.target.files); e.target.value = ""; };
+$("xoa").onclick = () => { S.videos = []; veVideo(); };
+$("dsv").onclick = (e) => { const i = e.target.dataset.bo; if (i !== undefined) { S.videos.splice(+i, 1); veVideo(); } };
+$("dsg").onchange = (e) => { S.gio[S.videos[+e.target.dataset.gio].key] = vnToEpoch(e.target.value); };
+$("dien").onclick = () => {
+  const d = vnToEpoch($("dau").value);
+  if (!d) return bao("Chọn giờ cho video đầu tiên.");
+  S.videos.forEach((v, i) => { S.gio[v.key] = d + i * Math.max(0, +$("buoc").value || 0) * 60; });
+  bao(""); veVideo();
+};
+
+// ---- 3. Page ----
+const oPage = () => [...document.querySelectorAll("[data-page]")];
+const demPage = () => { $("np").textContent = oPage().filter((x) => x.checked).length; };
+$("dsp").onchange = demPage;
+$("moipage").onclick = () => { const o = oPage(), bat = !o.every((x) => x.checked); o.forEach((x) => { x.checked = bat; }); demPage(); };
+async function taiPage() {
+  try {
+    const d = await goi("/api/fanpage-video/pages");
+    S.pages = d.pages; S.quyen = d.can_post;
+    // Hai page có thể trùng tên ("Noma Việt Nam") nên luôn kèm ID để phân biệt.
+    $("dsp").innerHTML = d.pages.map((p) => `<label class="it"><input type="checkbox" data-page="${p.id}"><span class="n">${esc(p.name)}</span><span class="muted">${p.id}</span></label>`).join("")
+      || `<div class="empty">Token không quản trị page nào.</div>`;
+    if (!d.can_post) bao("Chưa gửi được bài: token Facebook của CRM thiếu quyền pages_manage_posts. Bạn vẫn xếp lịch và viết content thử được.", "");
+  } catch (e) { $("dsp").innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+}
+
+// ---- 4. Thời gian ----
+$("cach").onclick = (e) => {
+  if (!e.target.dataset.c) return;
+  S.cach = e.target.dataset.c;
+  document.querySelectorAll("#cach button").forEach((b) => b.setAttribute("aria-pressed", String(b === e.target)));
+  $("k-ngaunhien").hidden = S.cach !== "ngaunhien"; $("k-tung").hidden = S.cach !== "tung";
+};
+$("tuNgay").value = epochToVn(now()).slice(0, 10);
+$("denNgay").value = epochToVn(now() + 6 * 86400).slice(0, 10);
+
+function khoaNut(ban) { S.ban = ban; $("tao").disabled = $("chot").disabled = ban; document.querySelectorAll("#ds .btn").forEach((b) => { b.disabled = ban; }); }
+
+$("tao").onclick = async () => {
+  bao("");
+  const sp = $("sp").value, link = $("link").value.trim();
+  if (!sp) return bao("Chọn sản phẩm.");
+  if (sp === "*" && !$("chung").value.trim()) return bao("Nhập content dùng chung.");
+  if (link && !/^https?:\/\/\S+$/i.test(link)) return bao("Link đặt hàng phải bắt đầu bằng http.");
+  if (S.bai.some((b) => b.tt === "xong") && S.bai.some((b) => b.tt !== "xong") && !confirm("Lô trước còn bài chưa gửi. Bỏ các bài đó và xếp lịch mới?")) return;
+  let kq;
+  try {
+    kq = lapLich({
+      videos: S.videos, pages: S.pages.filter((p) => document.querySelector(`[data-page="${p.id}"]`).checked),
+      chia: $("chia").value, cach: S.cach, gioTung: S.gio,
+      khung: { tuNgay: $("tuNgay").value, denNgay: $("denNgay").value, tuGio: $("tuGio").value, denGio: $("denGio").value, cachNhau: +$("gap").value },
+    }, now());
+  } catch (e) { return bao(e.message); }
+  const canh = [];
+  if (kq.chat) canh.push("Khung giờ không đủ chỗ nên một số bài sát nhau hơn khoảng cách bạn đặt.");
+  if (kq.quaNhieu) canh.push("Có page nhận hơn 30 video một ngày, Facebook có thể chặn phần vượt quá.");
+  if (canh.length) bao(canh.join(" "), "");
+
+  S.cfg = { sp, link, km: $("km").value.trim() };
+  S.bai = kq.bai.map((b, i) => ({ ...b, id: i, text: sp === "*" ? $("chung").value.trim() : "", tt: "nhap", loi: "" }));
+  $("duyet").hidden = false; veBai();
+  if (sp !== "*") await vietContent(S.bai);
+  else $("tt").textContent = "Xong. Duyệt bên dưới rồi bấm Gửi lên Facebook.";
+};
+
+// ---- Viết content: mỗi lượt gọi 3 bài, 3 lượt chạy song song ----
+async function vietContent(ds) {
+  const { sp, link, km } = S.cfg, nhom = [];
+  for (let i = 0; i < ds.length; i += 3) nhom.push(ds.slice(i, i + 3));
+  // Góc bài nối tiếp giữa các lô: nhớ đã dùng tới lượt nào của sản phẩm này.
+  const dem = kho("dvf_luot"), goc = +dem[sp] || 0;
+  kho("dvf_luot", { ...dem, [sp]: goc + nhom.length });
+  let xong = 0, stt = 0;
+  khoaNut(true);
+  $("tt").textContent = `Đang viết content 0/${ds.length}…`;
+  const tho = async () => {
+    while (stt < nhom.length) {
+      const k = stt++, g = nhom[k];
+      g.forEach((b) => dat(b, "viet"));
+      try {
+        // Luôn xin đủ 3 bài: số bài đổi thì cách đánh số góc bài lệch và bị trùng.
+        const d = await goiJson("/api/generate-ad-copy", {
+          product: sp, formatLabel: "Bài đăng video trên fanpage (không phải quảng cáo)", cta: link ? "Đặt hàng qua link" : "Nhắn tin cho page",
+          promotion: km, link, count: 3, seed: sp, rotate: goc + k, no_price: true,
+        });
+        g.forEach((b, i) => {
+          const v = d.variants[i];
+          if (!v) return dat(b, "nhap", "AI chưa viết được bài đạt cho video này. Bấm Viết lại hoặc tự nhập.");
+          b.text = link ? v.primary_text : boLinkTrong(v.primary_text);
+          b.canh = [...(v.copy_warnings || []), ...(v.brand_warnings || []).map((w) => (typeof w === "string" ? w : w.phrase || w.label || JSON.stringify(w)))].join(" · ");
+          dat(b, "nhap");
+        });
+      } catch (e) { g.forEach((b) => dat(b, "nhap", e.message)); }
+      xong += g.length;
+      $("tt").textContent = `Đang viết content ${xong}/${ds.length}…`;
+    }
+  };
+  await Promise.all([tho(), tho(), tho()]);
+  khoaNut(false);
+  const thieu = S.bai.filter((b) => !b.text).length;
+  $("tt").textContent = thieu ? `${thieu} bài chưa có content.` : "Xong. Duyệt bên dưới rồi bấm Gửi lên Facebook.";
+}
+
+// ---- 5. Duyệt ----
+function veBai() {
+  $("nb").textContent = S.bai.length;
+  $("ds").innerHTML = S.bai.map((b) => `<div class="bai" data-bai="${b.id}">
+    <div class="dau"><b>${esc(b.page.name)}</b><span class="muted">${b.page.id}</span><input type="datetime-local" class="g" aria-label="Giờ đăng" value="${epochToVn(b.gio)}">
+      <span class="n muted" title="${esc(b.video.name)}">${esc(b.video.name)}</span>
+      ${S.cfg.sp === "*" ? "" : `<button type="button" class="btn ghost" data-viec="viet">Viết lại</button>`}<button type="button" class="btn ghost" data-viec="bo">Bỏ bài</button></div>
+    <textarea rows="9" class="t" aria-label="Content">${esc(b.text)}</textarea><div class="st"></div></div>`).join("");
+  S.bai.forEach((b) => dat(b, b.tt, b.loi));
+}
+/** Cập nhật đúng một bài, không vẽ lại danh sách để khỏi mất chỗ đang gõ. */
+function dat(b, tt, loi = "") {
+  b.tt = tt; b.loi = loi;
+  const o = document.querySelector(`[data-bai="${b.id}"]`);
+  if (!o) return;
+  const khoa = tt !== "nhap" && tt !== "loi";
+  o.querySelector(".t").value = b.text;
+  o.querySelector(".t").disabled = o.querySelector(".g").disabled = khoa;
+  o.querySelectorAll("[data-viec]").forEach((x) => { x.hidden = tt === "xong"; });
+  const st = o.querySelector(".st");
+  st.textContent = loi || { viet: "Đang viết…", gui: `Đang tải lên ${b.pt || 0}%`, xong: `Đã hẹn ${epochToVn(b.gio).replace("T", " ")}` }[tt] || (b.canh ? `Cần xem lại: ${b.canh}` : "");
+  st.className = `st ${loi ? "err" : tt === "xong" ? "ok" : b.canh && tt === "nhap" ? "warn" : ""}`;
+}
+const baiCua = (el) => S.bai.find((b) => String(b.id) === el.closest("[data-bai]")?.dataset.bai);
+$("ds").oninput = (e) => { const b = baiCua(e.target); if (b && e.target.classList.contains("t")) b.text = e.target.value; };
+$("ds").onchange = (e) => { const b = baiCua(e.target); if (b && e.target.classList.contains("g")) { const g = vnToEpoch(e.target.value); if (g) b.gio = g; else e.target.value = epochToVn(b.gio); } };
+$("ds").onclick = (e) => {
+  const v = e.target.dataset.viec, b = baiCua(e.target);
+  if (!v || !b || S.ban) return;
+  if (v === "viet") return vietContent([b]);
+  S.bai = S.bai.filter((x) => x !== b); e.target.closest("[data-bai]").remove(); $("nb").textContent = S.bai.length;
+};
+
+// ---- Gửi lên Facebook ----
+async function guiBai(b) {
+  const url = (step, them = "") => `/api/fanpage-video/upload?step=${step}&page_id=${b.page.id}${them}`;
+  const size = b.video.file.size;
+  // Lần trước đã tải dở thì đi tiếp đúng phiên cũ: vừa nhanh vừa không tạo hai bài.
+  if (!b.phien) {
+    const r = await goiJson(url("start"), { file_size: size });
+    b.phien = { session: r.session, start: r.start, end: r.end };
+  }
+  const p = b.phien;
+  while (p.start < p.end) {
+    let r;
+    for (let lan = 1; ; lan++) {
+      try {
+        r = await goi(url("transfer", `&session=${p.session}&offset=${p.start}`), { method: "POST", headers: { "content-type": "application/octet-stream" }, body: b.video.file.slice(p.start, p.end) });
+        break;
+      } catch (e) { if (lan >= 3) throw e; await new Promise((ok) => setTimeout(ok, lan * 2000)); }
+    }
+    if (r.end > r.start && r.start <= p.start) throw new Error("Facebook không nhận thêm dữ liệu video. Bấm gửi lại.");
+    p.start = r.start; p.end = r.end;
+    b.pt = Math.min(99, Math.round((p.start / size) * 100));
+    dat(b, "gui");
+  }
+  const r = await goiJson(url("finish"), { session: p.session, description: b.text, scheduled_at: b.gio });
+  b.gio = r.scheduled_at;
+  document.querySelector(`[data-bai="${b.id}"] .g`).value = epochToVn(b.gio);
+}
+
+const giuTab = (e) => { e.preventDefault(); e.returnValue = ""; };
+$("chot").onclick = async () => {
+  bao("");
+  const ds = S.bai.filter((b) => b.tt !== "xong");
+  if (!ds.length) return bao("Không còn bài nào chưa gửi.", "");
+  if (!S.quyen) return bao("Token Facebook của CRM chưa có quyền pages_manage_posts nên chưa gửi được.");
+  const trong = ds.filter((b) => !b.text.trim()).length;
+  if (trong) return bao(`${trong} bài chưa có content.`);
+  const saiGio = ds.find((b) => loiGio(b.gio, now()));
+  if (saiGio) return bao(`${saiGio.page.name}, ${saiGio.video.name}: ${loiGio(saiGio.gio, now())}.`);
+  if (!confirm(`Gửi ${ds.length} bài lên ${new Set(ds.map((b) => b.page.id)).size} fanpage? Bài sẽ tự đăng công khai đúng giờ đã hẹn.`)) return;
+
+  khoaNut(true);
+  window.addEventListener("beforeunload", giuTab);
+  let i = 0;
+  const tho = async () => {
+    while (i < ds.length) {
+      const b = ds[i++];
+      dat(b, "gui");
+      try { await guiBai(b); dat(b, "xong"); }
+      catch (e) { dat(b, "loi", e.message); }
+    }
+  };
+  await Promise.all([tho(), tho()]);
+  window.removeEventListener("beforeunload", giuTab);
+  khoaNut(false);
+  const hong = ds.filter((b) => b.tt === "loi").length;
+  bao(hong ? `Đã hẹn ${ds.length - hong} bài, ${hong} bài lỗi. Bấm Gửi lên Facebook lần nữa để gửi lại bài lỗi.` : `Đã hẹn giờ ${ds.length} bài trên Facebook.`, hong ? "err" : "ok");
+};
+
+veVideo(); taiPage();
+</script>
+</body>
+</html>
