@@ -12,7 +12,7 @@ import { getFormat } from "../functions/lib/ad-formats.js";
 test("giá trong catalog khớp PRICING landing 922 / 686", () => {
   // 14/12/2026: 922 lên 239.000đ -> 2 chai 478.000đ, 911+922 458.000đ, 686+922 638.000đ.
   assert.match(PRODUCTS["Noma 922"].priceRange, /239\.000đ \/ chai/);
-  assert.match(PRODUCTS["Noma 922"].priceRange, /478\.000đ/);
+  assert.match(PRODUCTS["Noma 922"].priceRange, /438\.000đ/);   // 30/12/2026: gói 922 + 686 (686 mua kèm 199K) thay gói 2 chai 478K
   assert.match(PRODUCTS["Noma 922"].priceRange, /458\.000đ/);
   assert.match(PRODUCTS["Noma 686"].priceRange, /638\.000đ/);
   assert.match(PRODUCTS["Noma 686"].priceRange, /399\.000đ \/ bộ 2 chai/);

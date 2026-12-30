@@ -718,6 +718,11 @@ LANDING_POS = {
             (1, 1): ("combo-911-922", "NOMA 911 tẩy ố kính + NOMA 922 phủ nano kính"),
             (0, 1): ("le-911",        "1 chai NOMA 911 tẩy ố kính"),
         },
+        # 30/12/2026: landing thay gói 2 chai 922 bằng 922 + bộ 686 (giá mua kèm 199K).
+        # Đúng 1 chai main + 1 đơn vị sản phẩm này, không kèm gì khác.
+        "with_one": {
+            "Noma 686": ("combo-922-686", "NOMA 922 phủ nano kính + NOMA 686 vệ sinh & dưỡng ghế da"),
+        },
     },
     # NOMA 880 (26/10/2026): landing chỉ bán theo SỐ HỘP 880, không ghép SP khác. Quà đổi
     # qua các đợt 250 → 692 → 120 → 955 (luật 24/09/2026) — đều là quà, không tính vào gói.
@@ -749,6 +754,11 @@ def landing_combo_of_order(order, cfg):
     if not units and (m, p) in cfg["combos"]:
         k, lbl = cfg["combos"][(m, p)]
         return k, lbl, gift
+    if (m, p) == (1, 0) and len(units) == 1:
+        extra, n = next(iter(units.items()))
+        if n == 1 and extra in cfg.get("with_one", {}):
+            k, lbl = cfg["with_one"][extra]
+            return k, lbl, gift
     return "khac", "Gói khác (sale bán kèm / sửa đơn)", gift
 
 

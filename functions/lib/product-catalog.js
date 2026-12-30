@@ -90,7 +90,7 @@ export const PRODUCTS = {
     name: "Noma 911",
     brand: "NOMA",
     fullName: "Dung dịch tẩy ố kính Noma 911",
-    priceRange: "219.000đ / chai 100ml (1 chai không kèm quà); gói 911+310 418.000đ, 911+922 458.000đ, 2 chai 438.000đ — mọi gói từ 2 chai tặng 1 chai NOMA 230 làm mới nhựa xe (luật quà 19/12/2026)",
+    priceRange: "219.000đ / chai 100ml (1 chai không kèm quà); gói 911+686 (vệ sinh & dưỡng ghế da) 418.000đ, 911+922 458.000đ, 2 chai 438.000đ — mọi gói từ 2 chai tặng 1 chai NOMA 230 làm mới nhựa xe (luật quà 19/12/2026)",
     category: "Chăm sóc ô tô",
     // Hàng tiêu dùng → KHÔNG có bảo hành. null = bỏ hẳn dòng cam kết bảo hành,
     // khác với để trống (undefined) là dùng chính sách bảo hành mặc định của Doscom.
@@ -492,7 +492,7 @@ export const PRODUCTS = {
     name: "Noma 922",
     brand: "NOMA",
     fullName: "Dung dịch phủ nano kính ô tô Noma 922 — chai 100ml có pad chà gắn sẵn",
-    priceRange: "239.000đ / chai (giá mới từ 14/12/2026; 1 chai không kèm quà) — 2 chai 478.000đ hoặc combo NOMA 911 tẩy ố kính + NOMA 922 458.000đ, cả hai tặng 1 chai NOMA 230 làm mới nhựa xe",
+    priceRange: "239.000đ / chai (giá mới từ 14/12/2026; 1 chai không kèm quà) — combo NOMA 911 tẩy ố kính + NOMA 922 458.000đ hoặc combo NOMA 922 + NOMA 686 vệ sinh & dưỡng ghế da 438.000đ, cả hai tặng 1 chai NOMA 230 làm mới nhựa xe",
     category: "Chăm sóc ô tô — kính (phủ nano chống bám nước)",
     source: "noma-sku-specs.js mã 922 + PRICING + nội dung landing noma922 n922d (đối chiếu 2026-10-22)",
     guarantee: null,
