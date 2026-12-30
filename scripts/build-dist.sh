@@ -48,6 +48,8 @@ cp functions/lib/chot-khong-don.js dist/js/
 cp functions/lib/nhan-tin-lai.js dist/js/
 # Menu "Đăng video fanpage": rải lịch, kiểm giờ dùng chung với functions/api/fanpage-video.
 cp functions/lib/dang-video.js dist/js/
+# Chân bài thương hiệu, gắn vào bài lấy từ kho content (data/kho-content).
+cp functions/lib/ad-brands.js dist/js/
 # Bảng giá vốn từng SKU cho công cụ đó (cost-source/ không được đẩy lên web).
 node scripts/build-sku-costs.mjs
 [ -d demos ] && cp -r demos dist/demos

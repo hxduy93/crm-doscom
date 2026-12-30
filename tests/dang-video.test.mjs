@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { raiNgauNhien, lapLich, vnToEpoch, epochToVn, loiGio, gioChot, boLinkTrong, SOM_NHAT_S, XA_NHAT_S, SAT_GIO_S } from "../functions/lib/dang-video.js";
+import { raiNgauNhien, lapLich, vnToEpoch, epochToVn, loiGio, gioChot, chonTuKho, ghepBai, slugSp, khoaDaDung, SOM_NHAT_S, XA_NHAT_S, SAT_GIO_S } from "../functions/lib/dang-video.js";
 import { GIA_BAN, kiemTraBai } from "../functions/lib/ad-copy-validate.js";
 import { buildUserPrompt } from "../functions/lib/ad-prompts.js";
 import { getFormat } from "../functions/lib/ad-formats.js";
@@ -9,6 +9,8 @@ import { PRODUCTS, getProduct } from "../functions/lib/product-catalog.js";
 import { BAI_MAU_DA_DUYET } from "../functions/lib/ad-approved-examples.js";
 import { onRequestPost } from "../functions/api/fanpage-video/upload.js";
 import { onRequestGet } from "../functions/api/fanpage-video/pages.js";
+import { onRequestGet as layDaDung } from "../functions/api/fanpage-video/da-dung.js";
+import { footerFor } from "../functions/lib/ad-brands.js";
 
 const NOW = vnToEpoch("2027-01-01T06:00");
 const KHUNG = { tuNgay: "2027-01-01", denNgay: "2027-01-03", tuGio: "08:00", denGio: "22:00", cachNhau: 60 };
@@ -62,8 +64,50 @@ test("hẹn từng video: giữ đúng giờ, thiếu hoặc sai giờ thì báo
   assert.equal(gioChot(NOW + 60, NOW), NOW + SAT_GIO_S); assert.equal(gioChot(NOW + 9999, NOW), NOW + 9999);
 });
 
-test("không link thì dòng kêu gọi thành mời nhắn tin", () => {
-  assert.equal(boLinkTrong("A\n👉 Đặt tại đây: {{URL}}\nB"), "A\n👉 Nhắn tin cho page để được tư vấn và đặt hàng\nB");
+const docKho = (sp) => JSON.parse(readFileSync(new URL(`../data/kho-content/${slugSp(sp)}.json`, import.meta.url), "utf8")).bai;
+
+test("kho content: sản phẩm nào cũng có bài, không link trống, không giá", () => {
+  for (const sp of Object.keys(PRODUCTS)) {
+    const ds = docKho(sp);
+    assert.ok(ds.length > 0, sp); assert.equal(new Set(ds.map((b) => b.id)).size, ds.length, sp);
+    for (const b of ds) {
+      assert.ok(b.id.startsWith(slugSp(sp) + "-") && b.goc && b.text.trim(), b.id);
+      assert.doesNotMatch(b.text, /\{\{|URL/, b.id); assert.doesNotMatch(b.text, GIA_BAN, b.id);
+    }
+  }
+});
+
+test("chọn từ kho: né bài page đã đăng, không lặp trong lô, đổi góc liên tiếp", () => {
+  const kho = docKho("Noma 686"), daDung = { 1: Object.fromEntries(kho.slice(0, 150).map((b, i) => [b.id, i + 1])) };
+  const lo = Array.from({ length: 80 }, (_, i) => ({ page: { id: String(1 + (i % 2)) }, gio: 1000 + i, tt: "nhap" }));
+  chonTuKho({ can: lo, lo, kho, daDung });
+  assert.equal(new Set(lo.map((b) => b.kho.id)).size, 80);
+  const p1 = lo.filter((b) => b.page.id === "1");
+  assert.ok(p1.every((b) => !daDung[1][b.kho.id]));
+  lo.filter((b) => b.page.id === "2").forEach((b, i, a) => { if (i) assert.notEqual(b.kho.goc, a[i - 1].kho.goc); });
+  // Đổi bài khác: ra bài khác, các bài còn lại giữ nguyên.
+  const cu = lo.map((b) => b.kho.id);
+  chonTuKho({ can: [lo[5]], lo, kho, daDung });
+  assert.notEqual(lo[5].kho.id, cu[5]); assert.ok(lo.every((b, i) => i === 5 || b.kho.id === cu[i]));
+  // Page đã đăng hết kho: lấy lại bài đăng lâu nhất.
+  const het = [{ page: { id: "1" }, gio: 9999, tt: "nhap" }];
+  chonTuKho({ can: het, lo: het, kho, daDung: { 1: Object.fromEntries(kho.map((b, i) => [b.id, 500 - i])) } });
+  assert.equal(het[0].kho.id, kho.at(-1).id);
+  assert.throws(() => chonTuKho({ can: het, lo: het, kho: [] }), /Kho chưa có bài/);
+  assert.equal(ghepBai({ text: "A" }, "", "F"), "A\n\nF"); assert.equal(ghepBai({ text: "A" }, "Tặng khăn", "F"), "A\n\n🎁 Tặng khăn\n\nF");
+  assert.match(footerFor("NOMA"), /Noma Auto/);
+});
+
+test("API lịch sử kho: gửi xong thì nhớ, đọc lại đúng page, hỏng KV vẫn hẹn được bài", async () => {
+  const m = new Map(), kv = { put: async (k, v, o) => { m.set(k, o.metadata); }, list: async ({ prefix }) => ({ keys: [...m].filter(([k]) => k.startsWith(prefix)).map(([name, metadata]) => ({ name, metadata })) }) };
+  const at = Math.floor(Date.now() / 1000) + 86400, body = JSON.stringify({ session: "5", description: "Bài", scheduled_at: at, kho_id: "noma-686-007" });
+  await giaFetch({ success: true }, () => goiUp("step=finish&page_id=1", body, EMAIL, { FB_POST_TOKEN: "goc", INVENTORY: kv }));
+  assert.deepEqual([...m.keys()], [khoaDaDung("1", "noma-686-007")]);
+  const doc = (qs, headers = EMAIL) => layDaDung({ request: new Request("https://x/?" + qs, { headers }), env: { INVENTORY: kv } });
+  assert.deepEqual((await (await doc("sp=noma-686&page_ids=1,2")).json()).da_dung, { 1: { "noma-686-007": at }, 2: {} });
+  assert.equal((await doc("sp=noma-686&page_ids=1", {})).status, 401); assert.equal((await doc("sp=../x&page_ids=1")).status, 400);
+  const { r } = await giaFetch({ success: true }, () => goiUp("step=finish&page_id=1", body));
+  assert.equal(r.status, 200);
 });
 
 test("cấm giá: bắt mọi kiểu ghi, không bắt nhầm thông số, 22 bài mẫu vẫn đạt", () => {
@@ -128,7 +172,7 @@ test("trang nối đủ vào CRM, danh sách sản phẩm khớp catalog", () =>
   const idx = read("index.html"), sh = read("scripts/build-dist.sh"), html = read("dang-video.html");
   assert.match(idx, /data-view="dang-video"/); assert.match(idx, /id="view-dang-video"/);
   assert.match(idx, /lazyFrame\('dang-video','dvf-frame','\/dang-video'\)/);
-  assert.match(sh, /dang-video\.html/); assert.match(sh, /functions\/lib\/dang-video\.js/); assert.match(read("_headers"), /\/dang-video/);
+  assert.match(sh, /dang-video\.html/); assert.match(sh, /functions\/lib\/dang-video\.js/); assert.match(sh, /functions\/lib\/ad-brands\.js/); assert.doesNotMatch(html, /generate-ad-copy/); assert.match(read("_headers"), /\/dang-video/);
   const khoi = html.slice(html.indexOf("const SP = {"), html.indexOf("const S = {"));
   assert.deepEqual([...khoi.matchAll(/"([^"]+)"/g)].map((m) => m[1]).sort(), Object.keys(PRODUCTS).sort());
 });

@@ -63,7 +63,7 @@
 <div class="wrap">
   <div>
     <h1>Đăng bài tự động</h1>
-    <p class="sub">Chọn sản phẩm, chọn folder video, chọn page, hẹn giờ. Content tự viết, bạn duyệt rồi mới gửi. Facebook giữ lịch và tự đăng đúng giờ.</p>
+    <p class="sub">Chọn sản phẩm, chọn folder video, chọn page, hẹn giờ. Content lấy từ kho đã duyệt, bạn xem lại rồi mới gửi. Facebook giữ lịch và tự đăng đúng giờ.</p>
   </div>
   <div id="msg" role="status" aria-live="polite"></div>
 
@@ -71,8 +71,7 @@
     <h2>1. Sản phẩm và content</h2>
     <div class="row">
       <label class="f">Sản phẩm <select id="sp"><option value="">Chọn sản phẩm</option></select></label>
-      <label class="f grow">Link đặt hàng <input id="link" type="url" placeholder="Để trống: mời khách nhắn tin cho page"></label>
-      <label class="f grow">Khuyến mãi <input id="km" type="text" placeholder="Không bắt buộc, không ghi số tiền"></label>
+      <label class="f grow">Khuyến mãi <input id="km" type="text" placeholder="Không bắt buộc, sẽ thêm vào cuối mỗi bài"></label>
     </div>
     <label class="f" id="tuviet" hidden>Content dùng chung cho cả lô <textarea id="chung" rows="8"></textarea></label>
   </div>
@@ -120,7 +119,7 @@
       <div class="list" id="dsg"></div>
     </div>
     <p class="muted">Giờ Việt Nam. Facebook nhận hẹn từ 30 phút tới 29 ngày kể từ bây giờ.</p>
-    <div class="row" style="align-items:center"><button type="button" class="btn" id="tao">Xếp lịch và viết content</button><span class="muted" id="tt"></span></div>
+    <div class="row" style="align-items:center"><button type="button" class="btn" id="tao">Xếp lịch và lấy content</button><span class="muted" id="tt"></span></div>
   </div>
 
   <div class="panel" id="duyet" hidden>
@@ -131,7 +130,8 @@
 </div>
 
 <script type="module">
-import { lapLich, loiGio, vnToEpoch, epochToVn, boLinkTrong } from "./js/dang-video.js";
+import { lapLich, loiGio, vnToEpoch, epochToVn, slugSp, chonTuKho, ghepBai } from "./js/dang-video.js";
+import { footerFor } from "./js/ad-brands.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -140,7 +140,7 @@ const SP = {
   NOMA: ["Noma 911","Noma 922","Noma 350","Noma 230","Noma 250","Noma 680","Noma 686","Noma 620","Noma 955","Noma 880","Noma 120","Noma 130","Noma 998"],
   Doscom: ["D1","DR1","DA8.1","DA1 Pro"],
 };
-const S = { videos: [], pages: [], quyen: false, gio: {}, cach: "ngaunhien", bai: [], cfg: null, luot: 0, ban: false };
+const S = { videos: [], pages: [], quyen: false, gio: {}, cach: "ngaunhien", bai: [], cfg: null, kho: {}, ban: false };
 
 function bao(text, kind = "err") {
   $("msg").innerHTML = text ? `<div class="msg ${kind}">${esc(text)}</div>` : "";
@@ -158,12 +158,7 @@ const goiJson = (url, body) => goi(url, { method: "POST", headers: { "content-ty
 // ---- 1. Sản phẩm ----
 $("sp").insertAdjacentHTML("beforeend", Object.entries(SP).map(([g, ds]) =>
   `<optgroup label="${g}">${ds.map((x) => `<option>${x}</option>`).join("")}</optgroup>`).join("") + `<option value="*">Tự nhập content</option>`);
-const kho = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)) || {}; localStorage.setItem(k, JSON.stringify(v)); } catch { return {}; } };
-$("sp").onchange = () => {
-  $("tuviet").hidden = $("sp").value !== "*";
-  $("link").value = kho("dvf_link")[$("sp").value] || "";
-};
-$("link").onchange = () => { if ($("sp").value) kho("dvf_link", { ...kho("dvf_link"), [$("sp").value]: $("link").value.trim() }); };
+$("sp").onchange = () => { $("tuviet").hidden = $("sp").value !== "*"; };
 
 // ---- 2. Video ----
 const LA_VIDEO = /\.(mp4|mov|m4v|webm|avi|mkv)$/i;
@@ -228,10 +223,9 @@ function khoaNut(ban) { S.ban = ban; $("tao").disabled = $("chot").disabled = ba
 
 $("tao").onclick = async () => {
   bao("");
-  const sp = $("sp").value, link = $("link").value.trim();
+  const sp = $("sp").value;
   if (!sp) return bao("Chọn sản phẩm.");
   if (sp === "*" && !$("chung").value.trim()) return bao("Nhập content dùng chung.");
-  if (link && !/^https?:\/\/\S+$/i.test(link)) return bao("Link đặt hàng phải bắt đầu bằng http.");
   if (S.bai.some((b) => b.tt === "xong") && S.bai.some((b) => b.tt !== "xong") && !confirm("Lô trước còn bài chưa gửi. Bỏ các bài đó và xếp lịch mới?")) return;
   let kq;
   try {
@@ -246,49 +240,35 @@ $("tao").onclick = async () => {
   if (kq.quaNhieu) canh.push("Có page nhận hơn 30 video một ngày, Facebook có thể chặn phần vượt quá.");
   if (canh.length) bao(canh.join(" "), "");
 
-  S.cfg = { sp, link, km: $("km").value.trim() };
+  S.cfg = { sp, km: $("km").value.trim() };
   S.bai = kq.bai.map((b, i) => ({ ...b, id: i, text: sp === "*" ? $("chung").value.trim() : "", tt: "nhap", loi: "" }));
   $("duyet").hidden = false; veBai();
-  if (sp !== "*") await vietContent(S.bai);
+  if (sp !== "*") await layContent(S.bai);
   else $("tt").textContent = "Xong. Duyệt bên dưới rồi bấm Gửi lên Facebook.";
 };
 
-// ---- Viết content: mỗi lượt gọi 3 bài, 3 lượt chạy song song ----
-async function vietContent(ds) {
-  const { sp, link, km } = S.cfg, nhom = [];
-  for (let i = 0; i < ds.length; i += 3) nhom.push(ds.slice(i, i + 3));
-  // Góc bài nối tiếp giữa các lô: nhớ đã dùng tới lượt nào của sản phẩm này.
-  const dem = kho("dvf_luot"), goc = +dem[sp] || 0;
-  kho("dvf_luot", { ...dem, [sp]: goc + nhom.length });
-  let xong = 0, stt = 0;
+// ---- Lấy content từ kho đã duyệt: không gọi AI nên không tốn tiền, không hết hạn mức ----
+async function layContent(ds) {
+  const { sp, km } = S.cfg, slug = slugSp(sp);
   khoaNut(true);
-  $("tt").textContent = `Đang viết content 0/${ds.length}…`;
-  const tho = async () => {
-    while (stt < nhom.length) {
-      const k = stt++, g = nhom[k];
-      g.forEach((b) => dat(b, "viet"));
-      try {
-        // Luôn xin đủ 3 bài: số bài đổi thì cách đánh số góc bài lệch và bị trùng.
-        const d = await goiJson("/api/generate-ad-copy", {
-          product: sp, formatLabel: "Bài đăng video trên fanpage (không phải quảng cáo)", cta: link ? "Đặt hàng qua link" : "Nhắn tin cho page",
-          promotion: km, link, count: 3, seed: sp, rotate: goc + k, no_price: true,
-        });
-        g.forEach((b, i) => {
-          const v = d.variants[i];
-          if (!v) return dat(b, "nhap", "AI chưa viết được bài đạt cho video này. Bấm Viết lại hoặc tự nhập.");
-          b.text = link ? v.primary_text : boLinkTrong(v.primary_text);
-          b.canh = [...(v.copy_warnings || []), ...(v.brand_warnings || []).map((w) => (typeof w === "string" ? w : w.phrase || w.label || JSON.stringify(w)))].join(" · ");
-          dat(b, "nhap");
-        });
-      } catch (e) { g.forEach((b) => dat(b, "nhap", e.message)); }
-      xong += g.length;
-      $("tt").textContent = `Đang viết content ${xong}/${ds.length}…`;
-    }
-  };
-  await Promise.all([tho(), tho(), tho()]);
+  $("tt").textContent = "Đang lấy bài từ kho…";
+  try {
+    const kho = (S.kho[slug] ??= (await goi(`./data/kho-content/${slug}.json`)).bai);
+    let daDung = {}, canh = "";
+    try {
+      const ids = [...new Set(ds.map((b) => b.page.id))];
+      daDung = (await goi(`/api/fanpage-video/da-dung?sp=${slug}&page_ids=${ids.join(",")}`)).da_dung;
+    } catch { canh = " Chưa đọc được lịch sử đăng nên có thể trùng bài đã đăng trước đây."; }
+    chonTuKho({ can: ds, lo: S.bai, kho, daDung });
+    const chan = footerFor(SP.NOMA.includes(sp) ? "NOMA" : "DOSCOM");
+    ds.forEach((b) => { b.text = ghepBai(b.kho, km, chan); dat(b, "nhap"); });
+    const lap = ds.filter((b) => daDung[b.page.id]?.[b.kho.id]).length;
+    $("tt").textContent = `Xong. Duyệt bên dưới rồi bấm Gửi lên Facebook.${lap ? ` ${lap} bài phải dùng lại vì page đã đăng hết kho.` : ""}${canh}`;
+  } catch (e) {
+    ds.forEach((b) => dat(b, "nhap", b.text ? "" : "Chưa lấy được bài từ kho. Bấm Đổi bài khác để thử lại hoặc tự nhập."));
+    $("tt").textContent = ""; bao(e.message);
+  }
   khoaNut(false);
-  const thieu = S.bai.filter((b) => !b.text).length;
-  $("tt").textContent = thieu ? `${thieu} bài chưa có content.` : "Xong. Duyệt bên dưới rồi bấm Gửi lên Facebook.";
 }
 
 // ---- 5. Duyệt ----
@@ -297,7 +277,7 @@ function veBai() {
   $("ds").innerHTML = S.bai.map((b) => `<div class="bai" data-bai="${b.id}">
     <div class="dau"><b>${esc(b.page.name)}</b><span class="muted">${b.page.id}</span><input type="datetime-local" class="g" aria-label="Giờ đăng" value="${epochToVn(b.gio)}">
       <span class="n muted" title="${esc(b.video.name)}">${esc(b.video.name)}</span>
-      ${S.cfg.sp === "*" ? "" : `<button type="button" class="btn ghost" data-viec="viet">Viết lại</button>`}<button type="button" class="btn ghost" data-viec="bo">Bỏ bài</button></div>
+      ${S.cfg.sp === "*" ? "" : `<button type="button" class="btn ghost" data-viec="viet">Đổi bài khác</button>`}<button type="button" class="btn ghost" data-viec="bo">Bỏ bài</button></div>
     <textarea rows="9" class="t" aria-label="Content">${esc(b.text)}</textarea><div class="st"></div></div>`).join("");
   S.bai.forEach((b) => dat(b, b.tt, b.loi));
 }
@@ -311,8 +291,8 @@ function dat(b, tt, loi = "") {
   o.querySelector(".t").disabled = o.querySelector(".g").disabled = khoa;
   o.querySelectorAll("[data-viec]").forEach((x) => { x.hidden = tt === "xong"; });
   const st = o.querySelector(".st");
-  st.textContent = loi || { viet: "Đang viết…", gui: `Đang tải lên ${b.pt || 0}%`, xong: `Đã hẹn ${epochToVn(b.gio).replace("T", " ")}` }[tt] || (b.canh ? `Cần xem lại: ${b.canh}` : "");
-  st.className = `st ${loi ? "err" : tt === "xong" ? "ok" : b.canh && tt === "nhap" ? "warn" : ""}`;
+  st.textContent = loi || { gui: `Đang tải lên ${b.pt || 0}%`, xong: `Đã hẹn ${epochToVn(b.gio).replace("T", " ")}` }[tt] || (b.kho ? `Bài kho số ${+b.kho.id.slice(-3)}, góc: ${b.kho.goc}` : "");
+  st.className = `st ${loi ? "err" : tt === "xong" ? "ok" : ""}`;
 }
 const baiCua = (el) => S.bai.find((b) => String(b.id) === el.closest("[data-bai]")?.dataset.bai);
 $("ds").oninput = (e) => { const b = baiCua(e.target); if (b && e.target.classList.contains("t")) b.text = e.target.value; };
@@ -320,7 +300,7 @@ $("ds").onchange = (e) => { const b = baiCua(e.target); if (b && e.target.classL
 $("ds").onclick = (e) => {
   const v = e.target.dataset.viec, b = baiCua(e.target);
   if (!v || !b || S.ban) return;
-  if (v === "viet") return vietContent([b]);
+  if (v === "viet") return layContent([b]);
   S.bai = S.bai.filter((x) => x !== b); e.target.closest("[data-bai]").remove(); $("nb").textContent = S.bai.length;
 };
 
@@ -347,7 +327,7 @@ async function guiBai(b) {
     b.pt = Math.min(99, Math.round((p.start / size) * 100));
     dat(b, "gui");
   }
-  const r = await goiJson(url("finish"), { session: p.session, description: b.text, scheduled_at: b.gio });
+  const r = await goiJson(url("finish"), { session: p.session, description: b.text, scheduled_at: b.gio, kho_id: b.kho?.id });
   b.gio = r.scheduled_at;
   document.querySelector(`[data-bai="${b.id}"] .g`).value = epochToVn(b.gio);
 }

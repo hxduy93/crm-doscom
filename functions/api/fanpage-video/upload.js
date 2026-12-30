@@ -1,11 +1,11 @@
 // POST /api/fanpage-video/upload?step=start|transfer|finish&page_id=…
 //   start    JSON { file_size }                       → { session, video_id, start, end }
 //   transfer ?session=…&offset=…  body = byte của phần → { start, end } (bằng nhau = đủ file)
-//   finish   JSON { session, description, scheduled_at } → { scheduled_at }
+//   finish   JSON { session, description, scheduled_at, kho_id? } → { scheduled_at }
 //
 // Byte đi qua Function từng phần nhỏ do Facebook chỉ định, nên video lớn vẫn lọt giới hạn
 // dung lượng mỗi request và token không lộ ra trình duyệt.
-import { gioChot, XA_NHAT_S } from "../../lib/dang-video.js";
+import { gioChot, khoaDaDung, XA_NHAT_S } from "../../lib/dang-video.js";
 import { chanNguoiLa, giaiThich, guiVideo, json } from "./_lib.js";
 
 const MAX_PHAN = 90 * 1024 * 1024;
@@ -51,6 +51,11 @@ export async function onRequestPost(context) {
         published: "false", unpublished_content_type: "SCHEDULED", scheduled_publish_time: at,
       });
       if (r.success === false) throw new Error("Facebook từ chối hẹn giờ bài này");
+      // Nhớ page này đã nhận bài kho nào. Lỗi KV không được làm hỏng bài đã hẹn thành công.
+      if (/^[a-z0-9-]{1,60}$/.test(String(b.kho_id || ""))) {
+        try { await env.INVENTORY.put(khoaDaDung(pageId, b.kho_id), "", { metadata: { t: at } }); }
+        catch (e) { console.error("Không ghi được lịch sử kho content", e); }
+      }
       return json({ ok: true, scheduled_at: at });
     }
     return json({ ok: false, error: "step không hợp lệ" }, 400);

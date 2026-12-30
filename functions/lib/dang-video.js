@@ -132,10 +132,48 @@ export function gioChot(epoch, now) {
   return Math.max(Math.floor(epoch), now + SAT_GIO_S);
 }
 
-/** Bài không có link đặt hàng: đổi dòng kêu gọi có {{URL}} thành mời nhắn tin. */
-export function boLinkTrong(text) {
-  return String(text || "")
-    .split("\n")
-    .map((l) => (/\{\{?\s*URL\s*\}?\}/i.test(l) ? "👉 Nhắn tin cho page để được tư vấn và đặt hàng" : l))
-    .join("\n");
+// ---- Kho content đã duyệt (data/kho-content/<slug>.json, mỗi sản phẩm một file) ----
+
+/** "Noma 686" → "noma-686", "DA8.1" → "da8-1": tên file kho và đầu mã bài. */
+export const slugSp = (sp) => String(sp).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
+/** Khoá KV ghi nhớ page nào đã nhận bài nào. */
+export const khoaDaDung = (pageId, ma) => `khobai:${pageId}:${ma}`;
+
+/**
+ * Chọn bài trong kho cho từng lượt đăng, gán b.kho = bài chọn được.
+ * Thứ tự ưu tiên: chưa đăng trên page đó (đăng hết rồi thì lấy bài đăng lâu nhất) → chưa
+ * xuất hiện trong lô → khác góc với bài liền trước trên cùng page → ngẫu nhiên.
+ * @param {object} o
+ * @param {object[]} o.can     các bài cần content
+ * @param {object[]} o.lo      cả lô (để không lặp với bài đã chọn trước đó)
+ * @param {{id:string,goc:string,text:string}[]} o.kho
+ * @param {object} o.daDung    { [page_id]: { [mã bài]: epoch } }
+ */
+export function chonTuKho({ can, lo, kho, daDung = {} }, rnd = Math.random) {
+  if (!kho.length) throw new Error("Kho chưa có bài nào của sản phẩm này");
+  const dem = {}, tranh = new Map();
+  for (const b of can) if (b.kho) tranh.set(b, b.kho.id);
+  for (const b of lo) if (b.kho && b.tt !== "xong") dem[b.kho.id] = (dem[b.kho.id] || 0) + 1;
+  // Bài vừa gửi xong trong lô này cũng tính là đã dùng, KV có thể chưa kịp cập nhật.
+  const dung = (b, id) => Math.max((daDung[b.page.id] || {})[id] || 0,
+    ...lo.filter((x) => x !== b && x.page.id === b.page.id && x.kho && x.kho.id === id).map((x) => x.gio));
+  for (const b of [...can].sort((x, y) => x.gio - y.gio)) {
+    const truoc = lo.filter((x) => x !== b && x.page.id === b.page.id && x.kho && x.gio <= b.gio)
+      .sort((x, y) => y.gio - x.gio)[0];
+    let tot = null;
+    for (const k of kho) {
+      if (kho.length > 1 && tranh.get(b) === k.id) continue;
+      const d = [dung(b, k.id), dem[k.id] || 0, truoc && truoc.kho.goc === k.goc ? 1 : 0, rnd()];
+      const i = tot ? d.findIndex((x, j) => x !== tot.d[j]) : 0;
+      if (!tot || (i >= 0 && d[i] < tot.d[i])) tot = { d, k };
+    }
+    b.kho = tot.k;
+    dem[tot.k.id] = (dem[tot.k.id] || 0) + 1;
+  }
+}
+
+/** Bài đăng hoàn chỉnh: bài kho + khuyến mãi (nếu nhập) + chân bài thương hiệu. */
+export function ghepBai(bai, khuyenMai, footer) {
+  return [bai.text, khuyenMai && `🎁 ${khuyenMai}`, footer].filter(Boolean).join("\n\n");
 }
