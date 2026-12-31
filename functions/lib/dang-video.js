@@ -87,14 +87,37 @@ export function loiGio(epoch, now) {
 }
 
 /**
+ * Chia `tong` thành các phần nguyên theo trọng số, tổng luôn đúng bằng `tong`:
+ * lấy phần nguyên trước, phần dư trao cho nơi có số lẻ lớn nhất.
+ */
+export function chiaTheoTiLe(tong, trongSo) {
+  const cong = trongSo.reduce((a, b) => a + b, 0);
+  if (!(cong > 0)) return trongSo.map(() => 0);
+  const phan = trongSo.map((w) => Math.floor((tong * w) / cong));
+  const le = trongSo.map((w, i) => ({ i, du: (tong * w) % cong })).sort((x, y) => y.du - x.du || x.i - y.i);
+  const con = tong - phan.reduce((a, b) => a + b, 0);
+  for (let k = 0; k < con; k++) phan[le[k].i]++;
+  return phan;
+}
+
+/** % của từng page: page đã nhập tay giữ nguyên, các page còn lại chia đều phần còn thiếu tới 100. */
+export function dienTiLe(ids, daNhap) {
+  const coNhap = (id) => daNhap[id] !== undefined;
+  const conLai = Math.max(0, 100 - ids.filter(coNhap).reduce((a, id) => a + daNhap[id], 0));
+  const trong = ids.filter((id) => !coNhap(id)), phan = chiaTheoTiLe(conLai, trong.map(() => 1));
+  return Object.fromEntries(ids.map((id) => [id, coNhap(id) ? daNhap[id] : phan[trong.indexOf(id)]]));
+}
+
+/**
  * Ghép video × page × giờ thành danh sách bài.
- * chia: "tatca" = video nào cũng lên mọi page; "deu" = mỗi video chỉ lên một page.
+ * chia: "tatca" = video nào cũng lên mọi page; "deu" = mỗi video chỉ lên một page;
+ * "tile" = mỗi video chỉ lên một page, số video mỗi page theo tiLe[page_id] (%, tổng 100).
  * cach: "ngaunhien" dùng `khung`; "tung" dùng `gioTung[videoKey]`.
  */
-export function lapLich({ videos, pages, chia, cach, khung, gioTung }, now, rnd = Math.random) {
+export function lapLich({ videos, pages, chia, tiLe = {}, cach, khung, gioTung }, now, rnd = Math.random) {
   if (!videos.length) throw new Error("Chưa chọn video nào");
   if (!pages.length) throw new Error("Chọn ít nhất một page");
-  const tong = chia === "deu" ? videos.length : videos.length * pages.length;
+  const tong = chia === "tatca" ? videos.length * pages.length : videos.length;
   if (tong > MAX_BAI) throw new Error(`Lô này ra ${tong} bài, tối đa ${MAX_BAI}. Chia nhỏ lô ra.`);
 
   if (cach === "tung") {
@@ -103,10 +126,20 @@ export function lapLich({ videos, pages, chia, cach, khung, gioTung }, now, rnd 
       if (loi) throw new Error(`${v.name}: ${loi}`);
     }
   }
+  let phanTiLe = null;
+  if (chia === "tile") {
+    const pt = pages.map((p) => tiLe[p.id]);
+    if (pt.some((x) => !Number.isInteger(x) || x < 0)) throw new Error("Tỉ lệ của mỗi page phải là số nguyên từ 0 tới 100");
+    const cong = pt.reduce((a, b) => a + b, 0);
+    if (cong !== 100) throw new Error(`Tổng tỉ lệ các page đang là ${cong}%, cần đúng 100%`);
+    // Xáo trước khi cắt để page nào cũng nhận video rải khắp folder, không dồn theo tên file.
+    const tron = xaoTron([...videos], rnd);
+    phanTiLe = chiaTheoTiLe(videos.length, pt).map((n) => tron.splice(0, n));
+  }
   let chat = false;
   const bai = [];
   pages.forEach((page, pi) => {
-    const cua = chia === "deu" ? videos.filter((_, i) => i % pages.length === pi) : videos;
+    const cua = phanTiLe ? phanTiLe[pi] : chia === "deu" ? videos.filter((_, i) => i % pages.length === pi) : videos;
     if (!cua.length) return;
     if (cach === "tung") {
       cua.forEach((v) => bai.push({ page, video: v, gio: gioTung[v.key] }));

@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { raiNgauNhien, lapLich, vnToEpoch, epochToVn, loiGio, gioChot, chonTuKho, ghepBai, slugSp, khoaDaDung, SOM_NHAT_S, XA_NHAT_S, SAT_GIO_S } from "../functions/lib/dang-video.js";
+import { raiNgauNhien, lapLich, chiaTheoTiLe, dienTiLe, vnToEpoch, epochToVn, loiGio, gioChot, chonTuKho, ghepBai, slugSp, khoaDaDung, SOM_NHAT_S, XA_NHAT_S, SAT_GIO_S } from "../functions/lib/dang-video.js";
 import { GIA_BAN, kiemTraBai } from "../functions/lib/ad-copy-validate.js";
 import { buildUserPrompt } from "../functions/lib/ad-prompts.js";
 import { getFormat } from "../functions/lib/ad-formats.js";
@@ -53,6 +53,25 @@ test("ghép lịch: tất cả page / chia đều, mỗi video đúng một lầ
   const cap = (r) => r.bai.map((b) => b.page.id + b.video.key).sort();
   assert.deepEqual(cap(lapLich(goc, NOW)), ["1a", "1b", "1c", "1d", "2a", "2b", "2c", "2d"]);
   assert.deepEqual(cap(lapLich({ ...goc, chia: "deu" }, NOW)), ["1a", "1c", "2b", "2d"]);
+});
+
+test("chia theo tỉ lệ: đúng số video, không trùng, không sót, tổng phải 100%", () => {
+  assert.deepEqual(chiaTheoTiLe(10, [50, 30, 20]), [5, 3, 2]);
+  assert.deepEqual(chiaTheoTiLe(7, [50, 30, 20]), [4, 2, 1]);
+  assert.deepEqual(chiaTheoTiLe(3, [0, 0]), [0, 0]);
+  assert.deepEqual(dienTiLe(["1", "2", "3"], {}), { 1: 34, 2: 33, 3: 33 });
+  assert.deepEqual(dienTiLe(["1", "2", "3"], { 2: 60 }), { 1: 20, 2: 60, 3: 20 });
+  assert.deepEqual(dienTiLe(["1", "2"], { 1: 0 }), { 1: 0, 2: 100 });
+  const videos = Array.from({ length: 20 }, (_, i) => ({ key: `v${i}`, name: `v${i}.mp4` }));
+  const o = { ...goc, videos, chia: "tile", tiLe: { 1: 70, 2: 30 } };
+  const gioTung = Object.fromEntries(videos.map((v) => [v.key, NOW + 7200]));
+  for (const r of [lapLich(o, NOW), lapLich({ ...o, cach: "tung", gioTung }, NOW)]) {
+    assert.equal(r.bai.filter((b) => b.page.id === "1").length, 14);
+    assert.equal(r.bai.length, 20); assert.equal(new Set(r.bai.map((b) => b.video.key)).size, 20);
+  }
+  assert.ok(lapLich({ ...o, tiLe: { 1: 100, 2: 0 } }, NOW).bai.every((b) => b.page.id === "1"));
+  assert.throws(() => lapLich({ ...o, tiLe: { 1: 70, 2: 20 } }, NOW), /90%/);
+  assert.throws(() => lapLich({ ...o, tiLe: { 1: 100 } }, NOW), /số nguyên/);
 });
 
 test("hẹn từng video: giữ đúng giờ, thiếu hoặc sai giờ thì báo tên file", () => {
