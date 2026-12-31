@@ -757,6 +757,54 @@ export const PRODUCTS = {
   // hãng): KHÔNG chống nước, đêm đen trắng, pin chờ 15 ngày nhưng quay liên tục ~10 giờ.
   // NOMA 250 (25/11/2026): giá + quà lấy từ PRICING landing noma250 (n250d), cách dùng và
   // giới hạn lấy nguyên từ landing đang chạy. Ảnh hãng có claim sai, xem avoidWords.
+  // 692 (thêm 31/12/2026 cho menu Đăng bài tự động; chưa có landing/pixel nên KHÔNG khai ở ads-creator.html).
+  "Noma 692": {
+    name: "Noma 692",
+    brand: "NOMA",
+    fullName: "Dung dịch vệ sinh nội thất và trần xe Noma 692 — chai xịt 300ml, dùng cho nỉ, da và trần xe",
+    priceRange: "209.000đ / chai 300ml",
+    category: "Chăm sóc ô tô — nội thất (ghế nỉ, ghế da, trần xe)",
+    source: "noma-sku-specs.js mã 692 + Hồ sơ sản phẩm NOMA (CAR-011) + noma.vn SP 32465 (đối chiếu 2026-12-31)",
+    guarantee: null,
+    usps: [
+      "Một chai dùng cho cả ghế nỉ, ghế da và trần xe",
+      "Ngấm vào sợi vải và vân da, tạo bọt kéo chất bẩn lên bề mặt để lau đi",
+      "Tính dàn trải cao: dung dịch lan đều, sạch đều màu, hạn chế vệt loang",
+      "Khử mùi ẩm mốc bám trên nỉ và trần xe, để lại mùi thơm nhẹ",
+      "Lau xong khô trong khoảng 1-5 phút, không cần xả nước",
+    ],
+    painPoints: [
+      "Ghế nỉ, ghế da bám mồ hôi, dầu và bụi, lau khăn ướt không ra",
+      "Trần xe ố bẩn nhưng ngại dọn vì sợ làm ướt quá thì bong keo",
+      "Lau xong để lại vệt loang, chỗ đậm chỗ nhạt",
+      "Khoang xe có mùi ẩm mốc bám trong ghế và trần nỉ",
+    ],
+    usage: [
+      "Lắc đều chai, chuẩn bị khăn microfiber sạch khô, hút bụi sơ bề mặt",
+      "Xịt dung dịch lên KHĂN rồi lau (bắt buộc với trần xe); với ghế có thể xịt trực tiếp cách 40cm",
+      "Lau nhẹ theo vòng tròn hoặc một chiều; vết bẩn cứng đầu chờ khoảng 1 phút rồi lặp lại 1-2 lần",
+      "Lau lại bằng khăn sạch khô",
+    ],
+    effectDuration: "Sạch ngay sau khi lau khô; giữ bề mặt sạch 2-4 tuần tuỳ cách sử dụng xe; nên làm lại 1-2 tháng/lần",
+    limits: [
+      "Trần xe: xịt lên KHĂN trước rồi lau, KHÔNG xịt trực tiếp, không làm ướt đẫm",
+      "KHÔNG dùng cho da lộn, da nubuck, gỗ tự nhiên, gương, kính; không xịt lên màn hình, cổng USB, thiết bị điện",
+      "Tổn thương mắt nghiêm trọng nếu dính vào mắt: tránh xịt vào mắt; có chất bảo quản dễ gây dị ứng nên đeo găng tay, mở cửa xe cho thoáng",
+      "Da thật cao cấp, da màu sáng: thử trước ở vùng nhỏ khuất",
+      "Chỉ làm sạch, không dưỡng da — muốn dưỡng ghế da thì dùng NOMA 686",
+    ],
+    targetAudience: "Chủ ô tô tự dọn nội thất tại nhà, xe gia đình, xe chạy dịch vụ",
+    tonePreferred: "Nói thẳng vết bẩn trên ghế, trần xe rồi giới thiệu ngay dung dịch. Nhấn một chai dùng cho nỉ, da và trần xe",
+    avoidWords: [
+      "rẻ", "siêu rẻ", "số 1", "tốt nhất", "đỉnh", "vượt trội", "đột phá", "tiên tiến",
+      "100%", "tuyệt đối", "hoàn toàn", "triệt để", "như mới", "an toàn", "độc quyền", "diệt khuẩn", "vĩnh viễn",
+      "Made in USA", "chính hãng Mỹ", "công nghệ Mỹ", "sản xuất tại Mỹ", "nhập khẩu từ Mỹ",
+    ],
+    fbPolicyNotes:
+      "Không viết 'an toàn cho trẻ em' hay 'không hoá chất': tài liệu MSDS ghi tổn thương mắt và dị ứng. " +
+      "Nhắc trần xe thì phải nói xịt lên khăn trước. Không lẫn với NOMA 686 (bộ vệ sinh + dưỡng ghế da) và NOMA 680 (bọt tuyết đa năng).",
+  },
+
   "Noma 250": {
     name: "Noma 250",
     brand: "NOMA",

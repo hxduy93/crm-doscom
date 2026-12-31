@@ -277,6 +277,19 @@ export const CONG_THUC_SAN_PHAM = {
       { re: "mặt ngoài|bên trong", msg: "chỉ xử lý ố ở mặt ngoài, không xử lý ố bên trong cụm đèn" },
     ],
   },
+  // 692 (31/12/2026): CHƯA qua vòng duyệt nào.
+  "Noma 692": {
+    dongMoBai: ["Dung dịch vệ sinh nội thất Noma 692 dùng chung cho ghế nỉ, ghế da và trần xe"],
+    trongTam: ["Xoáy vào ghế nỉ, ghế da, trần xe; mùi ẩm mốc và vệt loang là ý phụ"],
+    tranh: [
+      "Không lẫn với NOMA 686 (có bước dưỡng da) và NOMA 680 (bọt tuyết đa năng, có bàn chải)",
+      "Không nhắc tên hoạt chất trong bài",
+    ],
+    batBuoc: [
+      { re: "mắt", msg: "tránh xịt vào mắt" },
+      { re: "lên khăn", msg: "trần xe phải xịt lên khăn trước rồi lau" },
+    ],
+  },
   // 250 (25/11/2026): CHƯA qua vòng duyệt nào, câu mở bài theo khuôn đã duyệt.
   "Noma 250": {
     dongMoBai: [

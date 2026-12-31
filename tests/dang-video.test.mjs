@@ -96,6 +96,12 @@ test("kho content: sản phẩm nào cũng có bài, không link trống, không
   }
 });
 
+test("kho Noma 692: đủ 300 bài, bài nào cũng có cảnh báo mắt và dặn xịt lên khăn", () => {
+  const ds = docKho("Noma 692");
+  assert.equal(ds.length, 300); assert.equal(new Set(ds.map((b) => b.text)).size, 300);
+  for (const b of ds) { assert.match(b.text, /mắt/, b.id); assert.match(b.text, /lên khăn/, b.id); }
+});
+
 test("chọn từ kho: né bài page đã đăng, không lặp trong lô, đổi góc liên tiếp", () => {
   const kho = docKho("Noma 686"), daDung = { 1: Object.fromEntries(kho.slice(0, 150).map((b, i) => [b.id, i + 1])) };
   const lo = Array.from({ length: 80 }, (_, i) => ({ page: { id: String(1 + (i % 2)) }, gio: 1000 + i, tt: "nhap" }));

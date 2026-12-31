@@ -13,7 +13,7 @@ export async function onRequestGet(context) {
     return json({ ok: false, error: "Thiếu sản phẩm hoặc page" }, 400);
   }
   try {
-    // Mỗi sản phẩm 200 bài nên một lượt list (1000 khoá) là đủ.
+    // Mỗi sản phẩm 200-300 bài nên một lượt list (1000 khoá) là đủ.
     const ds = await Promise.all(pages.map((p) => context.env.INVENTORY.list({ prefix: khoaDaDung(p, `${sp}-`) })));
     return json({ ok: true, da_dung: Object.fromEntries(pages.map((p, i) => [p, Object.fromEntries(
       ds[i].keys.map((k) => [k.name.slice(khoaDaDung(p, "").length), (k.metadata && k.metadata.t) || 1]),
