@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-31 13:32 UTC",
+  "generated_at": "2027-01-01 00:01 UTC",
   "window_days": 90,
   "total_orders": 6107,
   "top_products_website_by_period": {
     "today": {
       "label": "Hôm nay",
+      "date_range": {
+        "start": "2027-01-01",
+        "end": "2027-01-01"
+      },
+      "total_revenue": 0,
+      "total_orders": 0,
+      "top_products": []
+    },
+    "yesterday": {
+      "label": "Hôm qua",
       "date_range": {
         "start": "2026-12-31",
         "end": "2026-12-31"
@@ -32,46 +42,11 @@
         }
       ]
     },
-    "yesterday": {
-      "label": "Hôm qua",
-      "date_range": {
-        "start": "2026-12-30",
-        "end": "2026-12-30"
-      },
-      "total_revenue": 6214000,
-      "total_orders": 3,
-      "top_products": [
-        {
-          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-          "revenue": 3000000,
-          "orders": 1,
-          "units": 1
-        },
-        {
-          "product": "Máy ghi âm DR9",
-          "revenue": 2100000,
-          "orders": 1,
-          "units": 1
-        },
-        {
-          "product": "Camera DA3.3",
-          "revenue": 790000,
-          "orders": 1,
-          "units": 1
-        },
-        {
-          "product": "Thẻ 64GB",
-          "revenue": 699000,
-          "orders": 1,
-          "units": 1
-        }
-      ]
-    },
     "this_week": {
       "label": "Tuần này",
       "date_range": {
         "start": "2026-12-28",
-        "end": "2026-12-31"
+        "end": "2027-01-01"
       },
       "total_revenue": 49403000,
       "total_orders": 15,
@@ -212,6 +187,16 @@
     "this_month": {
       "label": "Tháng này",
       "date_range": {
+        "start": "2027-01-01",
+        "end": "2027-01-01"
+      },
+      "total_revenue": 0,
+      "total_orders": 0,
+      "top_products": []
+    },
+    "last_month": {
+      "label": "Tháng trước",
+      "date_range": {
         "start": "2026-12-01",
         "end": "2026-12-31"
       },
@@ -280,91 +265,26 @@
         }
       ]
     },
-    "last_month": {
-      "label": "Tháng trước",
-      "date_range": {
-        "start": "2026-11-01",
-        "end": "2026-11-30"
-      },
-      "total_revenue": 159222000,
-      "total_orders": 94,
-      "top_products": [
-        {
-          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D3 PRO DOSCOM",
-          "revenue": 40000000,
-          "orders": 5,
-          "units": 5
-        },
-        {
-          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-          "revenue": 27000000,
-          "orders": 9,
-          "units": 9
-        },
-        {
-          "product": "Máy ghi âm DR4 pro",
-          "revenue": 17200000,
-          "orders": 10,
-          "units": 10
-        },
-        {
-          "product": "Máy ghi âm DR1",
-          "revenue": 15600000,
-          "orders": 11,
-          "units": 12
-        },
-        {
-          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D1 PRO MAX DOSCOM",
-          "revenue": 12000000,
-          "orders": 3,
-          "units": 3
-        },
-        {
-          "product": "DA6.1 4G - BG54",
-          "revenue": 7200000,
-          "orders": 4,
-          "units": 4
-        },
-        {
-          "product": "Máy ghi âm DR9",
-          "revenue": 6300000,
-          "orders": 3,
-          "units": 3
-        },
-        {
-          "product": "Máy ghi âm DR1 móc khóa",
-          "revenue": 5400000,
-          "orders": 6,
-          "units": 6
-        },
-        {
-          "product": "DA1 Pro ZoomX6 + Sim Vstarcam",
-          "revenue": 4600000,
-          "orders": 2,
-          "units": 2
-        },
-        {
-          "product": "Máy ghi âm DR2 New",
-          "revenue": 4200000,
-          "orders": 3,
-          "units": 3
-        }
-      ]
-    },
     "last_7d": {
       "label": "7 ngày qua",
       "date_range": {
-        "start": "2026-12-24",
-        "end": "2026-12-30"
+        "start": "2026-12-25",
+        "end": "2026-12-31"
       },
-      "total_revenue": 47556000,
-      "total_orders": 16,
+      "total_revenue": 56665000,
+      "total_orders": 19,
       "top_products": [
         {
           "product": "Chống ghi âm DI2 pro",
           "revenue": 30000000,
           "orders": 1,
           "units": 1
+        },
+        {
+          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
+          "revenue": 12000000,
+          "orders": 4,
+          "units": 4
         },
         {
           "product": "Thiết bị dò tìm và phát hiện camera giấu kín D1 PRO MAX DOSCOM",
@@ -377,12 +297,6 @@
           "revenue": 4200000,
           "orders": 2,
           "units": 2
-        },
-        {
-          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-          "revenue": 3000000,
-          "orders": 1,
-          "units": 1
         },
         {
           "product": "Máy ghi âm DR1",
@@ -409,15 +323,15 @@
           "units": 1
         },
         {
+          "product": "Noma 620",
+          "revenue": 537000,
+          "orders": 2,
+          "units": 3
+        },
+        {
           "product": "Noma 911",
           "revenue": 438000,
           "orders": 2,
-          "units": 2
-        },
-        {
-          "product": "Noma 620",
-          "revenue": 358000,
-          "orders": 1,
           "units": 2
         }
       ]
@@ -425,12 +339,18 @@
     "last_30d": {
       "label": "30 ngày qua",
       "date_range": {
-        "start": "2026-12-01",
-        "end": "2026-12-30"
+        "start": "2026-12-02",
+        "end": "2026-12-31"
       },
-      "total_revenue": 185899600,
-      "total_orders": 83,
+      "total_revenue": 192093600,
+      "total_orders": 86,
       "top_products": [
+        {
+          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
+          "revenue": 30000000,
+          "orders": 10,
+          "units": 10
+        },
         {
           "product": "Chống ghi âm DI2 pro",
           "revenue": 30000000,
@@ -448,12 +368,6 @@
           "revenue": 25000000,
           "orders": 9,
           "units": 19
-        },
-        {
-          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-          "revenue": 24000000,
-          "orders": 8,
-          "units": 8
         },
         {
           "product": "Thiết bị dò tìm và phát hiện camera giấu kín D3 PRO DOSCOM",
@@ -496,23 +410,23 @@
     "last_90d": {
       "label": "90 ngày qua",
       "date_range": {
-        "start": "2026-10-02",
-        "end": "2026-12-30"
+        "start": "2026-10-03",
+        "end": "2026-12-31"
       },
-      "total_revenue": 522741600,
-      "total_orders": 275,
+      "total_revenue": 532169600,
+      "total_orders": 280,
       "top_products": [
+        {
+          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
+          "revenue": 81000000,
+          "orders": 26,
+          "units": 27
+        },
         {
           "product": "Thiết bị dò tìm và phát hiện camera giấu kín D3 PRO DOSCOM",
           "revenue": 80000000,
           "orders": 10,
           "units": 10
-        },
-        {
-          "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-          "revenue": 72000000,
-          "orders": 23,
-          "units": 24
         },
         {
           "product": "Thiết bị dò tìm và phát hiện camera giấu kín D1 PRO MAX DOSCOM",
@@ -568,6 +482,80 @@
   "category_breakdown_by_period": {
     "today": {
       "label": "Hôm nay",
+      "date_range": {
+        "start": "2027-01-01",
+        "end": "2027-01-01"
+      },
+      "total_revenue": 0,
+      "total_orders": 0,
+      "categories": {
+        "MAY_DO": {
+          "label": "Máy dò",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "CAMERA_WIFI": {
+          "label": "Camera wifi",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "CAMERA_4G": {
+          "label": "Camera 4G",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "CAMERA_VIDEO_CALL": {
+          "label": "Camera gọi video 2 chiều",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "GHI_AM": {
+          "label": "Máy ghi âm",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "CHONG_GHI_AM": {
+          "label": "Chống ghi âm",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "DINH_VI": {
+          "label": "Định vị",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "NOMA": {
+          "label": "NOMA",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "OTHER": {
+          "label": "Khác",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        }
+      }
+    },
+    "yesterday": {
+      "label": "Hôm qua",
       "date_range": {
         "start": "2026-12-31",
         "end": "2026-12-31"
@@ -660,112 +648,11 @@
         }
       }
     },
-    "yesterday": {
-      "label": "Hôm qua",
-      "date_range": {
-        "start": "2026-12-30",
-        "end": "2026-12-30"
-      },
-      "total_revenue": 6589000,
-      "total_orders": 3,
-      "categories": {
-        "MAY_DO": {
-          "label": "Máy dò",
-          "revenue": 0,
-          "orders": 0,
-          "units": 0,
-          "top_products": []
-        },
-        "CAMERA_WIFI": {
-          "label": "Camera wifi",
-          "revenue": 790000,
-          "orders": 1,
-          "units": 1,
-          "top_products": [
-            {
-              "product": "Camera DA3.3",
-              "revenue": 790000,
-              "orders": 1,
-              "units": 1
-            }
-          ]
-        },
-        "CAMERA_4G": {
-          "label": "Camera 4G",
-          "revenue": 0,
-          "orders": 0,
-          "units": 0,
-          "top_products": []
-        },
-        "CAMERA_VIDEO_CALL": {
-          "label": "Camera gọi video 2 chiều",
-          "revenue": 0,
-          "orders": 0,
-          "units": 0,
-          "top_products": []
-        },
-        "GHI_AM": {
-          "label": "Máy ghi âm",
-          "revenue": 2100000,
-          "orders": 1,
-          "units": 1,
-          "top_products": [
-            {
-              "product": "Máy ghi âm DR9",
-              "revenue": 2100000,
-              "orders": 1,
-              "units": 1
-            }
-          ]
-        },
-        "CHONG_GHI_AM": {
-          "label": "Chống ghi âm",
-          "revenue": 0,
-          "orders": 0,
-          "units": 0,
-          "top_products": []
-        },
-        "DINH_VI": {
-          "label": "Định vị",
-          "revenue": 0,
-          "orders": 0,
-          "units": 0,
-          "top_products": []
-        },
-        "NOMA": {
-          "label": "NOMA",
-          "revenue": 0,
-          "orders": 0,
-          "units": 0,
-          "top_products": []
-        },
-        "OTHER": {
-          "label": "Khác",
-          "revenue": 3699000,
-          "orders": 2,
-          "units": 2,
-          "top_products": [
-            {
-              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-              "revenue": 3000000,
-              "orders": 1,
-              "units": 1
-            },
-            {
-              "product": "Thẻ 64GB",
-              "revenue": 699000,
-              "orders": 1,
-              "units": 1
-            }
-          ]
-        }
-      }
-    },
     "this_week": {
       "label": "Tuần này",
       "date_range": {
         "start": "2026-12-28",
-        "end": "2026-12-31"
+        "end": "2027-01-01"
       },
       "total_revenue": 54802000,
       "total_orders": 15,
@@ -1053,6 +940,80 @@
     "this_month": {
       "label": "Tháng này",
       "date_range": {
+        "start": "2027-01-01",
+        "end": "2027-01-01"
+      },
+      "total_revenue": 0,
+      "total_orders": 0,
+      "categories": {
+        "MAY_DO": {
+          "label": "Máy dò",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "CAMERA_WIFI": {
+          "label": "Camera wifi",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "CAMERA_4G": {
+          "label": "Camera 4G",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "CAMERA_VIDEO_CALL": {
+          "label": "Camera gọi video 2 chiều",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "GHI_AM": {
+          "label": "Máy ghi âm",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "CHONG_GHI_AM": {
+          "label": "Chống ghi âm",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "DINH_VI": {
+          "label": "Định vị",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "NOMA": {
+          "label": "NOMA",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        },
+        "OTHER": {
+          "label": "Khác",
+          "revenue": 0,
+          "orders": 0,
+          "units": 0,
+          "top_products": []
+        }
+      }
+    },
+    "last_month": {
+      "label": "Tháng trước",
+      "date_range": {
         "start": "2026-12-01",
         "end": "2026-12-31"
       },
@@ -1270,245 +1231,14 @@
         }
       }
     },
-    "last_month": {
-      "label": "Tháng trước",
-      "date_range": {
-        "start": "2026-11-01",
-        "end": "2026-11-30"
-      },
-      "total_revenue": 174535000,
-      "total_orders": 94,
-      "categories": {
-        "MAY_DO": {
-          "label": "Máy dò",
-          "revenue": 0,
-          "orders": 0,
-          "units": 0,
-          "top_products": []
-        },
-        "CAMERA_WIFI": {
-          "label": "Camera wifi",
-          "revenue": 8850000,
-          "orders": 5,
-          "units": 5,
-          "top_products": [
-            {
-              "product": "Camera giám sát ghi hình ảnh - DA1 pro (CB75)",
-              "revenue": 4200000,
-              "orders": 2,
-              "units": 2
-            },
-            {
-              "product": "Camera DA3 Pro Zoom x10",
-              "revenue": 3800000,
-              "orders": 2,
-              "units": 2
-            },
-            {
-              "product": "Camera DA4",
-              "revenue": 850000,
-              "orders": 1,
-              "units": 1
-            }
-          ]
-        },
-        "CAMERA_4G": {
-          "label": "Camera 4G",
-          "revenue": 14100000,
-          "orders": 7,
-          "units": 7,
-          "top_products": [
-            {
-              "product": "DA6.1 4G - BG54",
-              "revenue": 7200000,
-              "orders": 4,
-              "units": 4
-            },
-            {
-              "product": "DA1 Pro ZoomX6 + Sim Vstarcam",
-              "revenue": 4600000,
-              "orders": 2,
-              "units": 2
-            },
-            {
-              "product": "Camera giám sát ghi hình ảnh dùng trong gia đình DA1 pro zoomX6 ( CB75D)",
-              "revenue": 2300000,
-              "orders": 1,
-              "units": 1
-            }
-          ]
-        },
-        "CAMERA_VIDEO_CALL": {
-          "label": "Camera gọi video 2 chiều",
-          "revenue": 1250000,
-          "orders": 1,
-          "units": 1,
-          "top_products": [
-            {
-              "product": "Camera giám sát ghi hình ảnh (dùng trong gia đình) - DA8.1 DOSCOM màu trắng",
-              "revenue": 1250000,
-              "orders": 1,
-              "units": 1
-            }
-          ]
-        },
-        "GHI_AM": {
-          "label": "Máy ghi âm",
-          "revenue": 56200000,
-          "orders": 36,
-          "units": 39,
-          "top_products": [
-            {
-              "product": "Máy ghi âm DR4 pro",
-              "revenue": 17200000,
-              "orders": 10,
-              "units": 10
-            },
-            {
-              "product": "Máy ghi âm DR1",
-              "revenue": 15600000,
-              "orders": 11,
-              "units": 12
-            },
-            {
-              "product": "Máy ghi âm DR9",
-              "revenue": 6300000,
-              "orders": 3,
-              "units": 3
-            },
-            {
-              "product": "Máy ghi âm DR1 móc khóa",
-              "revenue": 5400000,
-              "orders": 6,
-              "units": 6
-            },
-            {
-              "product": "Máy ghi âm DR2 New",
-              "revenue": 4200000,
-              "orders": 3,
-              "units": 3
-            }
-          ]
-        },
-        "CHONG_GHI_AM": {
-          "label": "Chống ghi âm",
-          "revenue": 0,
-          "orders": 0,
-          "units": 0,
-          "top_products": []
-        },
-        "DINH_VI": {
-          "label": "Định vị",
-          "revenue": 4460000,
-          "orders": 3,
-          "units": 4,
-          "top_products": [
-            {
-              "product": "DV5.1 + Sim Itel",
-              "revenue": 2500000,
-              "orders": 1,
-              "units": 1
-            },
-            {
-              "product": "Doscom Tag DT2",
-              "revenue": 1780000,
-              "orders": 1,
-              "units": 2
-            },
-            {
-              "product": "Định vị DT1",
-              "revenue": 180000,
-              "orders": 1,
-              "units": 1
-            }
-          ]
-        },
-        "NOMA": {
-          "label": "NOMA",
-          "revenue": 8478000,
-          "orders": 25,
-          "units": 44,
-          "top_products": [
-            {
-              "product": "Noma 692",
-              "revenue": 1672000,
-              "orders": 4,
-              "units": 8
-            },
-            {
-              "product": "Noma 911",
-              "revenue": 1533000,
-              "orders": 7,
-              "units": 7
-            },
-            {
-              "product": "Noma 880",
-              "revenue": 780000,
-              "orders": 2,
-              "units": 2
-            },
-            {
-              "product": "Noma 922",
-              "revenue": 677000,
-              "orders": 3,
-              "units": 3
-            },
-            {
-              "product": "Noma 955",
-              "revenue": 600000,
-              "orders": 3,
-              "units": 3
-            }
-          ]
-        },
-        "OTHER": {
-          "label": "Khác",
-          "revenue": 81197000,
-          "orders": 20,
-          "units": 21,
-          "top_products": [
-            {
-              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D3 PRO DOSCOM",
-              "revenue": 40000000,
-              "orders": 5,
-              "units": 5
-            },
-            {
-              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-              "revenue": 27000000,
-              "orders": 9,
-              "units": 9
-            },
-            {
-              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D1 PRO MAX DOSCOM",
-              "revenue": 12000000,
-              "orders": 3,
-              "units": 3
-            },
-            {
-              "product": "Thẻ 64GB",
-              "revenue": 2097000,
-              "orders": 2,
-              "units": 3
-            },
-            {
-              "product": "Sim Wintel",
-              "revenue": 100000,
-              "orders": 1,
-              "units": 1
-            }
-          ]
-        }
-      }
-    },
     "last_7d": {
       "label": "7 ngày qua",
       "date_range": {
-        "start": "2026-12-24",
-        "end": "2026-12-30"
+        "start": "2026-12-25",
+        "end": "2026-12-31"
       },
-      "total_revenue": 53224000,
-      "total_orders": 16,
+      "total_revenue": 62333000,
+      "total_orders": 19,
       "categories": {
         "MAY_DO": {
           "label": "Máy dò",
@@ -1594,20 +1324,20 @@
         },
         "NOMA": {
           "label": "NOMA",
-          "revenue": 1437000,
+          "revenue": 1546000,
           "orders": 7,
-          "units": 11,
+          "units": 10,
           "top_products": [
+            {
+              "product": "Noma 620",
+              "revenue": 537000,
+              "orders": 2,
+              "units": 3
+            },
             {
               "product": "Noma 911",
               "revenue": 438000,
               "orders": 2,
-              "units": 2
-            },
-            {
-              "product": "Noma 620",
-              "revenue": 358000,
-              "orders": 1,
               "units": 2
             },
             {
@@ -1623,30 +1353,30 @@
               "units": 2
             },
             {
-              "product": "Khăn lau microfiber",
-              "revenue": 105000,
-              "orders": 2,
-              "units": 3
+              "product": "NOMA 680",
+              "revenue": 99000,
+              "orders": 1,
+              "units": 1
             }
           ]
         },
         "OTHER": {
           "label": "Khác",
-          "revenue": 11897000,
-          "orders": 5,
-          "units": 5,
+          "revenue": 20897000,
+          "orders": 8,
+          "units": 8,
           "top_products": [
+            {
+              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
+              "revenue": 12000000,
+              "orders": 4,
+              "units": 4
+            },
             {
               "product": "Thiết bị dò tìm và phát hiện camera giấu kín D1 PRO MAX DOSCOM",
               "revenue": 8000000,
               "orders": 2,
               "units": 2
-            },
-            {
-              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-              "revenue": 3000000,
-              "orders": 1,
-              "units": 1
             },
             {
               "product": "Thẻ 64GB",
@@ -1667,11 +1397,11 @@
     "last_30d": {
       "label": "30 ngày qua",
       "date_range": {
-        "start": "2026-12-01",
-        "end": "2026-12-30"
+        "start": "2026-12-02",
+        "end": "2026-12-31"
       },
-      "total_revenue": 215010000,
-      "total_orders": 83,
+      "total_revenue": 221189000,
+      "total_orders": 86,
       "categories": {
         "MAY_DO": {
           "label": "Máy dò",
@@ -1808,9 +1538,9 @@
         },
         "NOMA": {
           "label": "NOMA",
-          "revenue": 18075000,
-          "orders": 26,
-          "units": 104,
+          "revenue": 18254000,
+          "orders": 27,
+          "units": 105,
           "top_products": [
             {
               "product": "Noma 911",
@@ -1846,21 +1576,21 @@
         },
         "OTHER": {
           "label": "Khác",
-          "revenue": 78295000,
-          "orders": 22,
-          "units": 22,
+          "revenue": 84295000,
+          "orders": 24,
+          "units": 24,
           "top_products": [
+            {
+              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
+              "revenue": 30000000,
+              "orders": 10,
+              "units": 10
+            },
             {
               "product": "Thiết bị dò tìm và phát hiện camera giấu kín D1 PRO MAX DOSCOM",
               "revenue": 28000000,
               "orders": 7,
               "units": 7
-            },
-            {
-              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-              "revenue": 24000000,
-              "orders": 8,
-              "units": 8
             },
             {
               "product": "Thiết bị dò tìm và phát hiện camera giấu kín D3 PRO DOSCOM",
@@ -1887,11 +1617,11 @@
     "last_90d": {
       "label": "90 ngày qua",
       "date_range": {
-        "start": "2026-10-02",
-        "end": "2026-12-30"
+        "start": "2026-10-03",
+        "end": "2026-12-31"
       },
-      "total_revenue": 582644000,
-      "total_orders": 275,
+      "total_revenue": 592042000,
+      "total_orders": 280,
       "categories": {
         "MAY_DO": {
           "label": "Máy dò",
@@ -2089,15 +1819,15 @@
         },
         "NOMA": {
           "label": "NOMA",
-          "revenue": 32014000,
-          "orders": 68,
-          "units": 178,
+          "revenue": 32412000,
+          "orders": 70,
+          "units": 180,
           "top_products": [
             {
               "product": "Noma 911",
-              "revenue": 7665000,
-              "orders": 26,
-              "units": 35
+              "revenue": 7884000,
+              "orders": 27,
+              "units": 36
             },
             {
               "product": "Noma 692",
@@ -2127,21 +1857,21 @@
         },
         "OTHER": {
           "label": "Khác",
-          "revenue": 229890000,
-          "orders": 61,
-          "units": 64,
+          "revenue": 238890000,
+          "orders": 64,
+          "units": 67,
           "top_products": [
+            {
+              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
+              "revenue": 81000000,
+              "orders": 26,
+              "units": 27
+            },
             {
               "product": "Thiết bị dò tìm và phát hiện camera giấu kín D3 PRO DOSCOM",
               "revenue": 80000000,
               "orders": 10,
               "units": 10
-            },
-            {
-              "product": "Thiết bị dò tìm và phát hiện camera giấu kín D2 PRO DOSCOM",
-              "revenue": 72000000,
-              "orders": 23,
-              "units": 24
             },
             {
               "product": "Thiết bị dò tìm và phát hiện camera giấu kín D1 PRO MAX DOSCOM",
@@ -3824,6 +3554,14 @@
       "c": "GHI_AM"
     },
     {
+      "d": "2026-10-16",
+      "oid": "WOO26589",
+      "n": "Máy ghi âm DR7 Pro",
+      "q": 1,
+      "r": 1500000,
+      "c": "GHI_AM"
+    },
+    {
       "d": "2026-10-15",
       "oid": 176813,
       "n": "Máy ghi âm DR8",
@@ -3882,14 +3620,6 @@
     {
       "d": "2026-10-17",
       "oid": 178147,
-      "n": "Máy ghi âm DR7 Pro",
-      "q": 1,
-      "r": 1500000,
-      "c": "GHI_AM"
-    },
-    {
-      "d": "2026-10-16",
-      "oid": "WOO26589",
       "n": "Máy ghi âm DR7 Pro",
       "q": 1,
       "r": 1500000,
@@ -5027,13 +4757,12 @@
     "2026-12-21": 133,
     "2026-12-20": 143,
     "2026-12-19": 107,
-    "2026-12-31": 47,
+    "2026-12-31": 48,
     "2026-12-30": 27,
     "2026-12-29": 44,
     "2026-12-28": 123,
     "2026-12-27": 30,
-    "2026-12-26": 55,
-    "2026-10-02": 1
+    "2026-12-26": 55
   },
   "order_revenue_by_status_by_date": {
     "delivered": {
@@ -5114,17 +4843,17 @@
       "2026-12-14": 26224000.0,
       "2026-12-13": 17071000.0,
       "2026-12-12": 22067000.0,
-      "2026-12-25": 6873100.0,
+      "2026-12-25": 6987100.0,
       "2026-12-24": 10870000.0,
       "2026-12-23": 18786000.0,
       "2026-12-22": 11232000.0,
-      "2026-12-21": 29911000.0,
+      "2026-12-21": 30105000.0,
       "2026-12-20": 28870000.0,
       "2026-12-19": 25481000.0,
-      "2026-12-30": 4385000.0,
+      "2026-12-30": 4579000.0,
       "2026-12-29": 10176000.0,
       "2026-12-28": 20634000.0,
-      "2026-12-27": 1491000.0,
+      "2026-12-27": 1685000.0,
       "2026-12-26": 16464000.0
     },
     "returning": {
@@ -5244,7 +4973,6 @@
       "2026-11-16": 915000.0,
       "2026-11-26": 1900000.0,
       "2026-10-09": 0.0,
-      "2026-10-02": 0.0,
       "2026-10-12": 0.0,
       "2026-10-23": 0.0,
       "2026-10-21": 0.0,
@@ -5269,6 +4997,7 @@
       "2026-11-09": 0.0,
       "2026-11-08": 0.0,
       "2026-11-07": 0.0,
+      "2026-11-21": 0.0,
       "2026-11-20": 0.0,
       "2026-11-19": 0.0,
       "2026-11-17": 0.0,
@@ -5276,7 +5005,6 @@
       "2026-11-25": 0.0,
       "2026-11-24": 0.0,
       "2026-11-22": 0.0,
-      "2026-11-21": 0.0,
       "2026-11-28": 0.0,
       "2026-12-22": 0.0,
       "2026-12-29": 0.0,
@@ -5291,18 +5019,18 @@
       "2026-12-17": 2462000.0,
       "2026-12-16": 8199000.0,
       "2026-12-12": 213000.0,
-      "2026-12-25": 14356000.0,
+      "2026-12-25": 14242000.0,
       "2026-12-24": 10861000.0,
       "2026-12-23": 10445000.0,
       "2026-12-22": 15935000.0,
-      "2026-12-21": 15268000.0,
+      "2026-12-21": 15074000.0,
       "2026-12-20": 13803000.0,
       "2026-12-19": 11819000.0,
       "2026-12-31": 24459000.0,
-      "2026-12-30": 14340000.0,
+      "2026-12-30": 14146000.0,
       "2026-12-29": 43475000.0,
       "2026-12-28": 25991000.0,
-      "2026-12-27": 4269000.0,
+      "2026-12-27": 4075000.0,
       "2026-12-26": 6491000.0,
       "2026-12-03": 3200000.0,
       "2026-11-06": 4000000.0,
@@ -5402,17 +5130,17 @@
       "2026-12-14": 69,
       "2026-12-13": 76,
       "2026-12-12": 61,
-      "2026-12-25": 30,
+      "2026-12-25": 31,
       "2026-12-24": 39,
       "2026-12-23": 36,
       "2026-12-22": 42,
-      "2026-12-21": 70,
+      "2026-12-21": 71,
       "2026-12-20": 80,
       "2026-12-19": 49,
-      "2026-12-30": 7,
+      "2026-12-30": 8,
       "2026-12-29": 17,
       "2026-12-28": 42,
-      "2026-12-27": 8,
+      "2026-12-27": 9,
       "2026-12-26": 32
     },
     "returning": {
@@ -5532,7 +5260,6 @@
       "2026-11-16": 3,
       "2026-11-26": 2,
       "2026-10-09": 1,
-      "2026-10-02": 1,
       "2026-10-12": 3,
       "2026-10-23": 12,
       "2026-10-21": 13,
@@ -5557,6 +5284,7 @@
       "2026-11-09": 3,
       "2026-11-08": 1,
       "2026-11-07": 5,
+      "2026-11-21": 5,
       "2026-11-20": 1,
       "2026-11-19": 1,
       "2026-11-17": 2,
@@ -5564,7 +5292,6 @@
       "2026-11-25": 2,
       "2026-11-24": 3,
       "2026-11-22": 4,
-      "2026-11-21": 5,
       "2026-11-28": 1,
       "2026-12-22": 1,
       "2026-12-29": 2,
@@ -5579,18 +5306,18 @@
       "2026-12-17": 18,
       "2026-12-16": 8,
       "2026-12-12": 2,
-      "2026-12-25": 48,
+      "2026-12-25": 47,
       "2026-12-24": 43,
       "2026-12-23": 45,
       "2026-12-22": 65,
-      "2026-12-21": 57,
+      "2026-12-21": 56,
       "2026-12-20": 53,
       "2026-12-19": 48,
-      "2026-12-31": 47,
-      "2026-12-30": 20,
+      "2026-12-31": 48,
+      "2026-12-30": 19,
       "2026-12-29": 25,
       "2026-12-28": 75,
-      "2026-12-27": 22,
+      "2026-12-27": 21,
       "2026-12-26": 22,
       "2026-12-03": 3,
       "2026-11-06": 1,
@@ -5613,8 +5340,8 @@
   },
   "summary": {
     "delivered": {
-      "orders": 4342,
-      "total": 1677859215.0
+      "orders": 4346,
+      "total": 1678555215.0
     },
     "returning": {
       "orders": 3,
@@ -5625,12 +5352,12 @@
       "total": 432431000.0
     },
     "canceled": {
-      "orders": 261,
+      "orders": 260,
       "total": 24847000.0
     },
     "other": {
-      "orders": 685,
-      "total": 279881000.0
+      "orders": 682,
+      "total": 279185000.0
     }
   },
   "products": {
@@ -11712,9 +11439,9 @@
         }
       },
       "Noma 680": {
-        "total": 88103773.58490565,
-        "orders": 675,
-        "units": 890,
+        "total": 88202773.58490565,
+        "orders": 676,
+        "units": 891,
         "by_date": {
           "2026-10-03": 99000.0,
           "2026-11-13": 891000.0,
@@ -11757,7 +11484,7 @@
           "2026-12-14": 2178000.0,
           "2026-12-13": 2079000.0,
           "2026-12-12": 1386000.0,
-          "2026-12-25": 1683000.0,
+          "2026-12-25": 1782000.0,
           "2026-12-24": 2178000.0,
           "2026-12-23": 891000.0,
           "2026-12-22": 2178000.0,
@@ -11817,7 +11544,7 @@
           "2026-12-14": 19,
           "2026-12-13": 19,
           "2026-12-12": 12,
-          "2026-12-25": 11,
+          "2026-12-25": 12,
           "2026-12-24": 15,
           "2026-12-23": 7,
           "2026-12-22": 16,
@@ -11877,7 +11604,7 @@
           "2026-12-14": 22,
           "2026-12-13": 21,
           "2026-12-12": 14,
-          "2026-12-25": 17,
+          "2026-12-25": 18,
           "2026-12-24": 22,
           "2026-12-23": 9,
           "2026-12-22": 22,
@@ -12170,9 +11897,9 @@
         }
       },
       "Noma 620": {
-        "total": 130393010.05025126,
-        "orders": 716,
-        "units": 729,
+        "total": 130930010.05025126,
+        "orders": 719,
+        "units": 732,
         "by_date": {
           "2026-11-13": 179000.0,
           "2026-11-12": 358000.0,
@@ -12215,13 +11942,13 @@
           "2026-12-24": 3580000.0,
           "2026-12-23": 3401000.0,
           "2026-12-22": 3938000.0,
-          "2026-12-21": 5012000.0,
+          "2026-12-21": 5191000.0,
           "2026-12-20": 5012000.0,
           "2026-12-19": 1790000.0,
-          "2026-12-30": 895000.0,
+          "2026-12-30": 1074000.0,
           "2026-12-29": 2148000.0,
           "2026-12-28": 3321000.0,
-          "2026-12-27": 1074000.0,
+          "2026-12-27": 1253000.0,
           "2026-12-26": 2685000.0,
           "2026-10-24": 179000.0,
           "2026-11-10": 179000.0
@@ -12268,13 +11995,13 @@
           "2026-12-24": 19,
           "2026-12-23": 19,
           "2026-12-22": 20,
-          "2026-12-21": 27,
+          "2026-12-21": 28,
           "2026-12-20": 27,
           "2026-12-19": 10,
-          "2026-12-30": 5,
+          "2026-12-30": 6,
           "2026-12-29": 11,
           "2026-12-28": 19,
-          "2026-12-27": 6,
+          "2026-12-27": 7,
           "2026-12-26": 14,
           "2026-10-24": 1,
           "2026-11-10": 1
@@ -12321,13 +12048,13 @@
           "2026-12-24": 20,
           "2026-12-23": 19,
           "2026-12-22": 22,
-          "2026-12-21": 28,
+          "2026-12-21": 29,
           "2026-12-20": 28,
           "2026-12-19": 10,
-          "2026-12-30": 5,
+          "2026-12-30": 6,
           "2026-12-29": 12,
           "2026-12-28": 19,
-          "2026-12-27": 6,
+          "2026-12-27": 7,
           "2026-12-26": 15,
           "2026-10-24": 1,
           "2026-11-10": 1
@@ -16792,14 +16519,13 @@
         }
       },
       "Noma 680": {
-        "total": 3762000.0,
-        "orders": 28,
-        "units": 38,
+        "total": 3663000.0,
+        "orders": 27,
+        "units": 37,
         "by_date": {
           "2026-11-25": 99000.0,
           "2026-12-18": 792000.0,
           "2026-12-16": 99000.0,
-          "2026-12-25": 99000.0,
           "2026-12-24": 198000.0,
           "2026-12-23": 297000.0,
           "2026-12-22": 297000.0,
@@ -16815,7 +16541,6 @@
           "2026-11-25": 1,
           "2026-12-18": 5,
           "2026-12-16": 1,
-          "2026-12-25": 1,
           "2026-12-24": 2,
           "2026-12-23": 2,
           "2026-12-22": 2,
@@ -16831,7 +16556,6 @@
           "2026-11-25": 1,
           "2026-12-18": 8,
           "2026-12-16": 1,
-          "2026-12-25": 1,
           "2026-12-24": 2,
           "2026-12-23": 3,
           "2026-12-22": 3,
@@ -16890,9 +16614,9 @@
         }
       },
       "Noma 620": {
-        "total": 18079000.0,
-        "orders": 97,
-        "units": 101,
+        "total": 17542000.0,
+        "orders": 94,
+        "units": 98,
         "by_date": {
           "2026-12-18": 179000.0,
           "2026-12-17": 179000.0,
@@ -16901,14 +16625,14 @@
           "2026-12-24": 179000.0,
           "2026-12-23": 358000.0,
           "2026-12-22": 895000.0,
-          "2026-12-21": 1253000.0,
+          "2026-12-21": 1074000.0,
           "2026-12-19": 179000.0,
           "2026-12-31": 6444000.0,
-          "2026-12-30": 1969000.0,
+          "2026-12-30": 1790000.0,
           "2026-12-29": 1790000.0,
           "2026-12-28": 1969000.0,
-          "2026-12-27": 358000.0,
-          "2026-12-26": 716000.0
+          "2026-12-26": 716000.0,
+          "2026-12-27": 179000.0
         },
         "orders_by_date": {
           "2026-12-18": 1,
@@ -16918,14 +16642,14 @@
           "2026-12-24": 1,
           "2026-12-23": 2,
           "2026-12-22": 5,
-          "2026-12-21": 6,
+          "2026-12-21": 5,
           "2026-12-19": 1,
           "2026-12-31": 34,
-          "2026-12-30": 11,
+          "2026-12-30": 10,
           "2026-12-29": 10,
           "2026-12-28": 11,
-          "2026-12-27": 2,
-          "2026-12-26": 4
+          "2026-12-26": 4,
+          "2026-12-27": 1
         },
         "units_by_date": {
           "2026-12-18": 1,
@@ -16935,14 +16659,14 @@
           "2026-12-24": 1,
           "2026-12-23": 2,
           "2026-12-22": 5,
-          "2026-12-21": 7,
+          "2026-12-21": 6,
           "2026-12-19": 1,
           "2026-12-31": 36,
-          "2026-12-30": 11,
+          "2026-12-30": 10,
           "2026-12-29": 10,
           "2026-12-28": 11,
-          "2026-12-27": 2,
-          "2026-12-26": 4
+          "2026-12-26": 4,
+          "2026-12-27": 1
         }
       },
       "Noma 890": {
@@ -17187,17 +16911,17 @@
           "2026-12-14": 9228000.0,
           "2026-12-13": 8838000.0,
           "2026-12-12": 9473000.0,
-          "2026-12-25": 3529100.0,
+          "2026-12-25": 3643100.0,
           "2026-12-24": 5478000.0,
           "2026-12-23": 10437000.0,
           "2026-12-22": 3955000.0,
-          "2026-12-21": 13830000.0,
+          "2026-12-21": 14024000.0,
           "2026-12-20": 10960000.0,
           "2026-12-19": 7389000.0,
           "2026-12-30": 388000.0,
           "2026-12-29": 4392000.0,
           "2026-12-28": 8868000.0,
-          "2026-12-27": 715000.0,
+          "2026-12-27": 909000.0,
           "2026-12-26": 3658000.0
         },
         "returning": {
@@ -17299,18 +17023,18 @@
           "2026-12-17": 2462000.0,
           "2026-12-16": 840000.0,
           "2026-12-12": 213000.0,
-          "2026-12-25": 7098000.0,
+          "2026-12-25": 6984000.0,
           "2026-12-24": 7266000.0,
           "2026-12-23": 6966000.0,
           "2026-12-22": 8091000.0,
-          "2026-12-21": 12043000.0,
+          "2026-12-21": 11849000.0,
           "2026-12-20": 4908000.0,
           "2026-12-19": 9424000.0,
           "2026-12-31": 7484000.0,
           "2026-12-30": 4564000.0,
           "2026-12-29": 3915000.0,
           "2026-12-28": 9576000.0,
-          "2026-12-27": 3254000.0,
+          "2026-12-27": 3060000.0,
           "2026-12-26": 3588000.0
         }
       },
@@ -17393,17 +17117,17 @@
           "2026-12-14": 45,
           "2026-12-13": 46,
           "2026-12-12": 41,
-          "2026-12-25": 14,
+          "2026-12-25": 15,
           "2026-12-24": 24,
           "2026-12-23": 21,
           "2026-12-22": 23,
-          "2026-12-21": 33,
+          "2026-12-21": 34,
           "2026-12-20": 43,
           "2026-12-19": 25,
           "2026-12-30": 2,
           "2026-12-29": 9,
           "2026-12-28": 22,
-          "2026-12-27": 4,
+          "2026-12-27": 5,
           "2026-12-26": 19
         },
         "returning": {
@@ -17505,25 +17229,25 @@
           "2026-12-17": 16,
           "2026-12-16": 3,
           "2026-12-12": 1,
-          "2026-12-25": 30,
+          "2026-12-25": 29,
           "2026-12-24": 34,
           "2026-12-23": 30,
           "2026-12-22": 46,
-          "2026-12-21": 43,
+          "2026-12-21": 42,
           "2026-12-20": 28,
           "2026-12-19": 36,
           "2026-12-31": 21,
           "2026-12-30": 8,
           "2026-12-29": 9,
           "2026-12-28": 55,
-          "2026-12-27": 17,
+          "2026-12-27": 16,
           "2026-12-26": 15
         }
       },
       "summary": {
         "delivered": {
-          "orders": 2175,
-          "total": 602838600.0
+          "orders": 2178,
+          "total": 603340600.0
         },
         "returning": {
           "orders": 2,
@@ -17538,8 +17262,8 @@
           "total": 5324000.0
         },
         "other": {
-          "orders": 426,
-          "total": 100202000.0
+          "orders": 423,
+          "total": 99700000.0
         }
       },
       "products": {
@@ -22151,9 +21875,9 @@
             }
           },
           "Noma 680": {
-            "total": 59294773.58490566,
-            "orders": 445,
-            "units": 599,
+            "total": 59393773.58490566,
+            "orders": 446,
+            "units": 600,
             "by_date": {
               "2026-10-03": 99000.0,
               "2026-11-13": 693000.0,
@@ -22196,7 +21920,7 @@
               "2026-12-14": 1287000.0,
               "2026-12-13": 495000.0,
               "2026-12-12": 594000.0,
-              "2026-12-25": 1683000.0,
+              "2026-12-25": 1782000.0,
               "2026-12-24": 2178000.0,
               "2026-12-23": 792000.0,
               "2026-12-22": 1980000.0,
@@ -22249,7 +21973,7 @@
               "2026-12-14": 11,
               "2026-12-13": 5,
               "2026-12-12": 5,
-              "2026-12-25": 11,
+              "2026-12-25": 12,
               "2026-12-24": 15,
               "2026-12-23": 6,
               "2026-12-22": 14,
@@ -22302,7 +22026,7 @@
               "2026-12-14": 13,
               "2026-12-13": 5,
               "2026-12-12": 6,
-              "2026-12-25": 17,
+              "2026-12-25": 18,
               "2026-12-24": 22,
               "2026-12-23": 8,
               "2026-12-22": 20,
@@ -22474,9 +22198,9 @@
             "units_by_date": {}
           },
           "Noma 620": {
-            "total": 63885010.05025126,
-            "orders": 350,
-            "units": 357,
+            "total": 64243010.05025126,
+            "orders": 352,
+            "units": 359,
             "by_date": {
               "2026-11-13": 179000.0,
               "2026-11-12": 358000.0,
@@ -22519,13 +22243,13 @@
               "2026-12-24": 1253000.0,
               "2026-12-23": 1790000.0,
               "2026-12-22": 1432000.0,
-              "2026-12-21": 2327000.0,
+              "2026-12-21": 2506000.0,
               "2026-12-20": 3222000.0,
               "2026-12-19": 1432000.0,
               "2026-12-30": 358000.0,
               "2026-12-29": 1253000.0,
               "2026-12-28": 1074000.0,
-              "2026-12-27": 358000.0,
+              "2026-12-27": 537000.0,
               "2026-12-26": 1253000.0
             },
             "orders_by_date": {
@@ -22570,13 +22294,13 @@
               "2026-12-24": 7,
               "2026-12-23": 10,
               "2026-12-22": 8,
-              "2026-12-21": 13,
+              "2026-12-21": 14,
               "2026-12-20": 17,
               "2026-12-19": 8,
               "2026-12-30": 2,
               "2026-12-29": 6,
               "2026-12-28": 6,
-              "2026-12-27": 2,
+              "2026-12-27": 3,
               "2026-12-26": 6
             },
             "units_by_date": {
@@ -22621,13 +22345,13 @@
               "2026-12-24": 7,
               "2026-12-23": 10,
               "2026-12-22": 8,
-              "2026-12-21": 13,
+              "2026-12-21": 14,
               "2026-12-20": 18,
               "2026-12-19": 8,
               "2026-12-30": 2,
               "2026-12-29": 7,
               "2026-12-28": 6,
-              "2026-12-27": 2,
+              "2026-12-27": 3,
               "2026-12-26": 7
             }
           },
@@ -26251,14 +25975,13 @@
             "units_by_date": {}
           },
           "Noma 680": {
-            "total": 3069000.0,
-            "orders": 22,
-            "units": 31,
+            "total": 2970000.0,
+            "orders": 21,
+            "units": 30,
             "by_date": {
               "2026-11-25": 99000.0,
               "2026-12-18": 693000.0,
               "2026-12-16": 99000.0,
-              "2026-12-25": 99000.0,
               "2026-12-24": 198000.0,
               "2026-12-23": 99000.0,
               "2026-12-22": 297000.0,
@@ -26271,7 +25994,6 @@
               "2026-11-25": 1,
               "2026-12-18": 4,
               "2026-12-16": 1,
-              "2026-12-25": 1,
               "2026-12-24": 2,
               "2026-12-23": 1,
               "2026-12-22": 2,
@@ -26284,7 +26006,6 @@
               "2026-11-25": 1,
               "2026-12-18": 7,
               "2026-12-16": 1,
-              "2026-12-25": 1,
               "2026-12-24": 2,
               "2026-12-23": 1,
               "2026-12-22": 3,
@@ -26325,9 +26046,9 @@
             "units_by_date": {}
           },
           "Noma 620": {
-            "total": 8234000.0,
-            "orders": 44,
-            "units": 46,
+            "total": 7876000.0,
+            "orders": 42,
+            "units": 44,
             "by_date": {
               "2026-12-18": 179000.0,
               "2026-12-17": 179000.0,
@@ -26336,13 +26057,12 @@
               "2026-12-24": 179000.0,
               "2026-12-23": 179000.0,
               "2026-12-22": 179000.0,
-              "2026-12-21": 537000.0,
+              "2026-12-21": 358000.0,
               "2026-12-19": 179000.0,
               "2026-12-31": 3580000.0,
               "2026-12-30": 716000.0,
               "2026-12-29": 716000.0,
               "2026-12-28": 716000.0,
-              "2026-12-27": 179000.0,
               "2026-12-26": 179000.0
             },
             "orders_by_date": {
@@ -26353,13 +26073,12 @@
               "2026-12-24": 1,
               "2026-12-23": 1,
               "2026-12-22": 1,
-              "2026-12-21": 3,
+              "2026-12-21": 2,
               "2026-12-19": 1,
               "2026-12-31": 18,
               "2026-12-30": 4,
               "2026-12-29": 4,
               "2026-12-28": 4,
-              "2026-12-27": 1,
               "2026-12-26": 1
             },
             "units_by_date": {
@@ -26370,13 +26089,12 @@
               "2026-12-24": 1,
               "2026-12-23": 1,
               "2026-12-22": 1,
-              "2026-12-21": 3,
+              "2026-12-21": 2,
               "2026-12-19": 1,
               "2026-12-31": 20,
               "2026-12-30": 4,
               "2026-12-29": 4,
               "2026-12-28": 4,
-              "2026-12-27": 1,
               "2026-12-26": 1
             }
           },
@@ -30027,7 +29745,7 @@
               "2026-12-14": 1110000.0,
               "2026-12-13": 456000.0,
               "2026-12-12": 555000.0,
-              "2026-12-25": 2026100.0,
+              "2026-12-25": 2140100.0,
               "2026-12-24": 2468000.0,
               "2026-12-23": 882000.0,
               "2026-12-22": 2076000.0,
@@ -30074,7 +29792,6 @@
             },
             "other": {
               "2026-12-18": 639000.0,
-              "2026-12-25": 114000.0,
               "2026-12-24": 228000.0,
               "2026-12-23": 114000.0,
               "2026-12-22": 327000.0,
@@ -30128,7 +29845,7 @@
               "2026-12-14": 8,
               "2026-12-13": 4,
               "2026-12-12": 4,
-              "2026-12-25": 11,
+              "2026-12-25": 12,
               "2026-12-24": 14,
               "2026-12-23": 6,
               "2026-12-22": 13,
@@ -30175,7 +29892,6 @@
             },
             "other": {
               "2026-12-18": 3,
-              "2026-12-25": 1,
               "2026-12-24": 2,
               "2026-12-23": 1,
               "2026-12-22": 2,
@@ -30229,7 +29945,7 @@
               "2026-12-14": 225012.0,
               "2026-12-13": 75004.0,
               "2026-12-12": 112506.0,
-              "2026-12-25": 471900.0,
+              "2026-12-25": 490651.0,
               "2026-12-24": 565655.0,
               "2026-12-23": 187510.0,
               "2026-12-22": 468775.0,
@@ -30276,7 +29992,6 @@
             },
             "other": {
               "2026-12-18": 168759.0,
-              "2026-12-25": 18751.0,
               "2026-12-24": 37502.0,
               "2026-12-23": 18751.0,
               "2026-12-22": 75004.0,
@@ -30398,7 +30113,7 @@
                   "2026-12-14": 684000.0,
                   "2026-12-13": 456000.0,
                   "2026-12-12": 342000.0,
-                  "2026-12-25": 456000.0,
+                  "2026-12-25": 570000.0,
                   "2026-12-24": 684000.0,
                   "2026-12-23": 456000.0,
                   "2026-12-22": 798000.0,
@@ -30410,7 +30125,6 @@
                   "2026-12-26": 570000.0
                 },
                 "other": {
-                  "2026-12-25": 114000.0,
                   "2026-12-24": 228000.0,
                   "2026-12-23": 114000.0,
                   "2026-12-22": 114000.0,
@@ -30478,7 +30192,7 @@
                   "2026-12-14": 112506.0,
                   "2026-12-13": 75004.0,
                   "2026-12-12": 56253.0,
-                  "2026-12-25": 75004.0,
+                  "2026-12-25": 93755.0,
                   "2026-12-24": 112506.0,
                   "2026-12-23": 75004.0,
                   "2026-12-22": 131257.0,
@@ -30490,7 +30204,6 @@
                   "2026-12-26": 93755.0
                 },
                 "other": {
-                  "2026-12-25": 18751.0,
                   "2026-12-24": 37502.0,
                   "2026-12-23": 18751.0,
                   "2026-12-22": 18751.0,
@@ -30938,13 +30651,13 @@
               "2026-12-24": 1358000.0,
               "2026-12-23": 1940000.0,
               "2026-12-22": 1552000.0,
-              "2026-12-21": 2741000.0,
+              "2026-12-21": 2935000.0,
               "2026-12-20": 3696000.0,
               "2026-12-19": 1358000.0,
               "2026-12-30": 388000.0,
               "2026-12-29": 1343000.0,
               "2026-12-28": 1164000.0,
-              "2026-12-27": 388000.0,
+              "2026-12-27": 582000.0,
               "2026-12-26": 1343000.0
             },
             "returned": {
@@ -30990,13 +30703,12 @@
               "2026-12-24": 194000.0,
               "2026-12-23": 413000.0,
               "2026-12-22": 194000.0,
-              "2026-12-21": 582000.0,
+              "2026-12-21": 388000.0,
               "2026-12-19": 194000.0,
               "2026-12-31": 4069000.0,
               "2026-12-30": 776000.0,
               "2026-12-29": 776000.0,
               "2026-12-28": 776000.0,
-              "2026-12-27": 194000.0,
               "2026-12-26": 194000.0
             },
             "returning": {
@@ -31046,13 +30758,13 @@
               "2026-12-24": 7,
               "2026-12-23": 10,
               "2026-12-22": 8,
-              "2026-12-21": 13,
+              "2026-12-21": 14,
               "2026-12-20": 17,
               "2026-12-19": 7,
               "2026-12-30": 2,
               "2026-12-29": 6,
               "2026-12-28": 6,
-              "2026-12-27": 2,
+              "2026-12-27": 3,
               "2026-12-26": 6
             },
             "returned": {
@@ -31098,13 +30810,12 @@
               "2026-12-24": 1,
               "2026-12-23": 1,
               "2026-12-22": 1,
-              "2026-12-21": 3,
+              "2026-12-21": 2,
               "2026-12-19": 1,
               "2026-12-31": 18,
               "2026-12-30": 4,
               "2026-12-29": 4,
               "2026-12-28": 4,
-              "2026-12-27": 1,
               "2026-12-26": 1
             },
             "returning": {
@@ -31154,13 +30865,13 @@
               "2026-12-24": 237923.0,
               "2026-12-23": 339890.0,
               "2026-12-22": 271912.0,
-              "2026-12-21": 503737.0,
+              "2026-12-21": 537726.0,
               "2026-12-20": 692433.0,
               "2026-12-19": 237923.0,
               "2026-12-30": 67978.0,
               "2026-12-29": 256674.0,
               "2026-12-28": 203934.0,
-              "2026-12-27": 67978.0,
+              "2026-12-27": 101967.0,
               "2026-12-26": 256674.0
             },
             "returned": {
@@ -31206,13 +30917,12 @@
               "2026-12-24": 33989.0,
               "2026-12-23": 95869.0,
               "2026-12-22": 33989.0,
-              "2026-12-21": 101967.0,
+              "2026-12-21": 67978.0,
               "2026-12-19": 33989.0,
               "2026-12-31": 779162.0,
               "2026-12-30": 135956.0,
               "2026-12-29": 135956.0,
               "2026-12-28": 135956.0,
-              "2026-12-27": 33989.0,
               "2026-12-26": 33989.0
             },
             "returning": {
@@ -31317,13 +31027,13 @@
                   "2026-12-24": 1358000.0,
                   "2026-12-23": 1940000.0,
                   "2026-12-22": 1552000.0,
-                  "2026-12-21": 2328000.0,
+                  "2026-12-21": 2522000.0,
                   "2026-12-20": 2910000.0,
                   "2026-12-19": 1358000.0,
                   "2026-12-30": 388000.0,
                   "2026-12-29": 970000.0,
                   "2026-12-28": 1164000.0,
-                  "2026-12-27": 388000.0,
+                  "2026-12-27": 582000.0,
                   "2026-12-26": 970000.0
                 },
                 "returned": {
@@ -31367,13 +31077,12 @@
                   "2026-12-25": 388000.0,
                   "2026-12-24": 194000.0,
                   "2026-12-22": 194000.0,
-                  "2026-12-21": 582000.0,
+                  "2026-12-21": 388000.0,
                   "2026-12-19": 194000.0,
                   "2026-12-31": 2910000.0,
                   "2026-12-30": 776000.0,
                   "2026-12-29": 776000.0,
                   "2026-12-28": 776000.0,
-                  "2026-12-27": 194000.0,
                   "2026-12-26": 194000.0
                 },
                 "returning": {
@@ -31423,13 +31132,13 @@
                   "2026-12-24": 237923.0,
                   "2026-12-23": 339890.0,
                   "2026-12-22": 271912.0,
-                  "2026-12-21": 407868.0,
+                  "2026-12-21": 441857.0,
                   "2026-12-20": 509835.0,
                   "2026-12-19": 237923.0,
                   "2026-12-30": 67978.0,
                   "2026-12-29": 169945.0,
                   "2026-12-28": 203934.0,
-                  "2026-12-27": 67978.0,
+                  "2026-12-27": 101967.0,
                   "2026-12-26": 169945.0
                 },
                 "returned": {
@@ -31473,13 +31182,12 @@
                   "2026-12-25": 67978.0,
                   "2026-12-24": 33989.0,
                   "2026-12-22": 33989.0,
-                  "2026-12-21": 101967.0,
+                  "2026-12-21": 67978.0,
                   "2026-12-19": 33989.0,
                   "2026-12-31": 509835.0,
                   "2026-12-30": 135956.0,
                   "2026-12-29": 135956.0,
                   "2026-12-28": 135956.0,
-                  "2026-12-27": 33989.0,
                   "2026-12-26": 33989.0
                 },
                 "returning": {
@@ -32950,7 +32658,7 @@
           "2026-12-21": 8187000.0,
           "2026-12-20": 13416000.0,
           "2026-12-19": 5842000.0,
-          "2026-12-30": 582000.0,
+          "2026-12-30": 776000.0,
           "2026-12-29": 2290000.0,
           "2026-12-28": 11428000.0,
           "2026-12-27": 776000.0,
@@ -33067,7 +32775,7 @@
           "2026-12-20": 7974000.0,
           "2026-12-19": 2161000.0,
           "2026-12-31": 6297000.0,
-          "2026-12-30": 1577000.0,
+          "2026-12-30": 1383000.0,
           "2026-12-29": 7485000.0,
           "2026-12-28": 10215000.0,
           "2026-12-27": 901000.0,
@@ -33160,7 +32868,7 @@
           "2026-12-21": 33,
           "2026-12-20": 34,
           "2026-12-19": 21,
-          "2026-12-30": 3,
+          "2026-12-30": 4,
           "2026-12-29": 5,
           "2026-12-28": 18,
           "2026-12-27": 4,
@@ -33277,7 +32985,7 @@
           "2026-12-20": 15,
           "2026-12-19": 6,
           "2026-12-31": 18,
-          "2026-12-30": 7,
+          "2026-12-30": 6,
           "2026-12-29": 9,
           "2026-12-28": 17,
           "2026-12-27": 3,
@@ -33286,8 +32994,8 @@
       },
       "summary": {
         "delivered": {
-          "orders": 1807,
-          "total": 645511515.0
+          "orders": 1808,
+          "total": 645705515.0
         },
         "returning": {
           "orders": 1,
@@ -33302,8 +33010,8 @@
           "total": 4278000.0
         },
         "other": {
-          "orders": 138,
-          "total": 62759000.0
+          "orders": 137,
+          "total": 62565000.0
         }
       },
       "products": {
@@ -37640,9 +37348,9 @@
             "units_by_date": {}
           },
           "Noma 620": {
-            "total": 62471000.0,
-            "orders": 343,
-            "units": 349,
+            "total": 62650000.0,
+            "orders": 344,
+            "units": 350,
             "by_date": {
               "2026-11-20": 1432000.0,
               "2026-11-19": 1074000.0,
@@ -37684,7 +37392,7 @@
               "2026-12-21": 2506000.0,
               "2026-12-20": 1611000.0,
               "2026-12-19": 358000.0,
-              "2026-12-30": 537000.0,
+              "2026-12-30": 716000.0,
               "2026-12-29": 716000.0,
               "2026-12-28": 2148000.0,
               "2026-12-27": 716000.0,
@@ -37731,7 +37439,7 @@
               "2026-12-21": 13,
               "2026-12-20": 9,
               "2026-12-19": 2,
-              "2026-12-30": 3,
+              "2026-12-30": 4,
               "2026-12-29": 4,
               "2026-12-28": 12,
               "2026-12-27": 4,
@@ -37778,7 +37486,7 @@
               "2026-12-21": 14,
               "2026-12-20": 9,
               "2026-12-19": 2,
-              "2026-12-30": 3,
+              "2026-12-30": 4,
               "2026-12-29": 4,
               "2026-12-28": 12,
               "2026-12-27": 4,
@@ -41157,16 +40865,16 @@
             "units_by_date": {}
           },
           "Noma 620": {
-            "total": 9129000.0,
-            "orders": 50,
-            "units": 51,
+            "total": 8950000.0,
+            "orders": 49,
+            "units": 50,
             "by_date": {
               "2026-12-25": 716000.0,
               "2026-12-23": 179000.0,
               "2026-12-22": 716000.0,
               "2026-12-21": 716000.0,
               "2026-12-31": 2685000.0,
-              "2026-12-30": 1253000.0,
+              "2026-12-30": 1074000.0,
               "2026-12-29": 895000.0,
               "2026-12-28": 1253000.0,
               "2026-12-27": 179000.0,
@@ -41178,7 +40886,7 @@
               "2026-12-22": 4,
               "2026-12-21": 3,
               "2026-12-31": 15,
-              "2026-12-30": 7,
+              "2026-12-30": 6,
               "2026-12-29": 5,
               "2026-12-28": 7,
               "2026-12-27": 1,
@@ -41190,7 +40898,7 @@
               "2026-12-22": 4,
               "2026-12-21": 4,
               "2026-12-31": 15,
-              "2026-12-30": 7,
+              "2026-12-30": 6,
               "2026-12-29": 5,
               "2026-12-28": 7,
               "2026-12-27": 1,
@@ -45209,7 +44917,7 @@
               "2026-12-21": 2701000.0,
               "2026-12-20": 1746000.0,
               "2026-12-19": 388000.0,
-              "2026-12-30": 582000.0,
+              "2026-12-30": 776000.0,
               "2026-12-29": 875000.0,
               "2026-12-28": 2328000.0,
               "2026-12-27": 776000.0,
@@ -45256,7 +44964,7 @@
               "2026-12-22": 1214000.0,
               "2026-12-21": 761000.0,
               "2026-12-31": 3009000.0,
-              "2026-12-30": 1164000.0,
+              "2026-12-30": 970000.0,
               "2026-12-29": 776000.0,
               "2026-12-28": 1358000.0,
               "2026-12-27": 194000.0,
@@ -45305,7 +45013,7 @@
               "2026-12-21": 13,
               "2026-12-20": 9,
               "2026-12-19": 2,
-              "2026-12-30": 3,
+              "2026-12-30": 4,
               "2026-12-29": 4,
               "2026-12-28": 12,
               "2026-12-27": 4,
@@ -45352,7 +45060,7 @@
               "2026-12-22": 4,
               "2026-12-21": 3,
               "2026-12-31": 15,
-              "2026-12-30": 6,
+              "2026-12-30": 5,
               "2026-12-29": 4,
               "2026-12-28": 7,
               "2026-12-27": 1,
@@ -45401,7 +45109,7 @@
               "2026-12-21": 494597.0,
               "2026-12-20": 305901.0,
               "2026-12-19": 67978.0,
-              "2026-12-30": 101967.0,
+              "2026-12-30": 135956.0,
               "2026-12-29": 173458.0,
               "2026-12-28": 407868.0,
               "2026-12-27": 135956.0,
@@ -45448,7 +45156,7 @@
               "2026-12-22": 259716.0,
               "2026-12-21": 154707.0,
               "2026-12-31": 547337.0,
-              "2026-12-30": 203934.0,
+              "2026-12-30": 169945.0,
               "2026-12-29": 135956.0,
               "2026-12-28": 237923.0,
               "2026-12-27": 33989.0,
@@ -45548,7 +45256,7 @@
                   "2026-12-21": 2328000.0,
                   "2026-12-20": 1746000.0,
                   "2026-12-19": 388000.0,
-                  "2026-12-30": 582000.0,
+                  "2026-12-30": 776000.0,
                   "2026-12-29": 582000.0,
                   "2026-12-28": 2328000.0,
                   "2026-12-27": 776000.0,
@@ -45595,7 +45303,7 @@
                   "2026-12-22": 388000.0,
                   "2026-12-21": 388000.0,
                   "2026-12-31": 2716000.0,
-                  "2026-12-30": 1164000.0,
+                  "2026-12-30": 970000.0,
                   "2026-12-29": 776000.0,
                   "2026-12-28": 1358000.0,
                   "2026-12-27": 194000.0,
@@ -45644,7 +45352,7 @@
                   "2026-12-21": 407868.0,
                   "2026-12-20": 305901.0,
                   "2026-12-19": 67978.0,
-                  "2026-12-30": 101967.0,
+                  "2026-12-30": 135956.0,
                   "2026-12-29": 101967.0,
                   "2026-12-28": 407868.0,
                   "2026-12-27": 135956.0,
@@ -45691,7 +45399,7 @@
                   "2026-12-22": 67978.0,
                   "2026-12-21": 67978.0,
                   "2026-12-31": 475846.0,
-                  "2026-12-30": 203934.0,
+                  "2026-12-30": 169945.0,
                   "2026-12-29": 135956.0,
                   "2026-12-28": 237923.0,
                   "2026-12-27": 33989.0,
@@ -51476,12 +51184,12 @@
         "2026-10-07": 1,
         "2026-10-06": 1,
         "2026-10-04": 3,
+        "2026-10-16": 1,
         "2026-10-15": 1,
         "2026-10-12": 3,
         "2026-10-22": 1,
         "2026-10-19": 2,
         "2026-10-17": 1,
-        "2026-10-16": 1,
         "2026-10-30": 2,
         "2026-10-28": 2,
         "2026-10-27": 1,
@@ -55583,12 +55291,12 @@
             "2026-10-07": 1,
             "2026-10-06": 1,
             "2026-10-04": 3,
+            "2026-10-16": 1,
             "2026-10-15": 1,
             "2026-10-12": 3,
             "2026-10-22": 1,
             "2026-10-19": 2,
             "2026-10-17": 1,
-            "2026-10-16": 1,
             "2026-10-30": 2,
             "2026-10-28": 2,
             "2026-10-27": 1,
@@ -55814,12 +55522,12 @@
               "orders_by_date": {
                 "2026-10-06": 1,
                 "2026-10-04": 1,
+                "2026-10-16": 1,
                 "2026-10-15": 1,
                 "2026-10-12": 3,
                 "2026-10-22": 1,
                 "2026-10-19": 2,
                 "2026-10-17": 1,
-                "2026-10-16": 1,
                 "2026-10-30": 2,
                 "2026-10-28": 2,
                 "2026-10-27": 1,
@@ -60299,7 +60007,6 @@
         "2026-10-05": 8,
         "2026-10-04": 3,
         "2026-10-03": 7,
-        "2026-10-02": 1,
         "2026-10-15": 2,
         "2026-10-14": 3,
         "2026-10-13": 2,
@@ -60333,6 +60040,7 @@
         "2026-11-09": 4,
         "2026-11-08": 2,
         "2026-11-07": 6,
+        "2026-11-21": 6,
         "2026-11-20": 2,
         "2026-11-19": 2,
         "2026-11-18": 4,
@@ -60345,7 +60053,6 @@
         "2026-11-25": 5,
         "2026-11-24": 8,
         "2026-11-22": 5,
-        "2026-11-21": 6,
         "2026-12-04": 1,
         "2026-12-03": 3,
         "2026-12-02": 9,
@@ -60359,6 +60066,7 @@
         "2026-12-08": 6,
         "2026-12-07": 10,
         "2026-12-05": 1,
+        "2026-12-19": 6,
         "2026-12-18": 5,
         "2026-12-17": 4,
         "2026-12-16": 6,
@@ -60372,8 +60080,7 @@
         "2026-12-22": 4,
         "2026-12-21": 3,
         "2026-12-20": 12,
-        "2026-12-19": 6,
-        "2026-12-31": 3,
+        "2026-12-31": 4,
         "2026-12-30": 4,
         "2026-12-29": 9,
         "2026-12-28": 7,
@@ -60472,7 +60179,6 @@
           "2026-10-05": 0.0,
           "2026-10-04": 0.0,
           "2026-10-03": 0.0,
-          "2026-10-02": 0.0,
           "2026-10-15": 0.0,
           "2026-10-12": 0.0,
           "2026-10-10": 4000000.0,
@@ -60502,6 +60208,7 @@
           "2026-11-09": 0.0,
           "2026-11-08": 0.0,
           "2026-11-07": 0.0,
+          "2026-11-21": 0.0,
           "2026-11-20": 0.0,
           "2026-11-19": 0.0,
           "2026-11-18": 0.0,
@@ -60514,7 +60221,6 @@
           "2026-11-25": 0.0,
           "2026-11-24": 0.0,
           "2026-11-22": 0.0,
-          "2026-11-21": 0.0,
           "2026-11-29": 0.0,
           "2026-11-28": 0.0,
           "2026-12-22": 0.0,
@@ -60533,6 +60239,7 @@
           "2026-12-09": 625000.0,
           "2026-12-08": 0.0,
           "2026-12-07": 0.0,
+          "2026-12-19": 234000.0,
           "2026-12-18": 0.0,
           "2026-12-17": 0.0,
           "2026-12-16": 0.0,
@@ -60546,7 +60253,6 @@
           "2026-12-22": 0.0,
           "2026-12-21": 234000.0,
           "2026-12-20": 921000.0,
-          "2026-12-19": 234000.0,
           "2026-12-31": 1250000.0,
           "2026-12-30": 5400000.0,
           "2026-12-29": 4628000.0,
@@ -60646,7 +60352,6 @@
           "2026-10-05": 5,
           "2026-10-04": 1,
           "2026-10-03": 3,
-          "2026-10-02": 1,
           "2026-10-15": 1,
           "2026-10-12": 3,
           "2026-10-10": 2,
@@ -60676,6 +60381,7 @@
           "2026-11-09": 3,
           "2026-11-08": 1,
           "2026-11-07": 5,
+          "2026-11-21": 5,
           "2026-11-20": 1,
           "2026-11-19": 1,
           "2026-11-18": 2,
@@ -60688,7 +60394,6 @@
           "2026-11-25": 2,
           "2026-11-24": 3,
           "2026-11-22": 4,
-          "2026-11-21": 5,
           "2026-11-29": 1,
           "2026-11-28": 1,
           "2026-12-22": 1,
@@ -60707,6 +60412,7 @@
           "2026-12-09": 5,
           "2026-12-08": 5,
           "2026-12-07": 6,
+          "2026-12-19": 6,
           "2026-12-18": 1,
           "2026-12-17": 2,
           "2026-12-16": 3,
@@ -60720,8 +60426,7 @@
           "2026-12-22": 1,
           "2026-12-21": 3,
           "2026-12-20": 10,
-          "2026-12-19": 6,
-          "2026-12-31": 3,
+          "2026-12-31": 4,
           "2026-12-30": 4,
           "2026-12-29": 4,
           "2026-12-27": 2,
@@ -60742,11 +60447,11 @@
           "total": 17105000.0
         },
         "canceled": {
-          "orders": 218,
+          "orders": 217,
           "total": 4000000.0
         },
         "other": {
-          "orders": 94,
+          "orders": 95,
           "total": 20160000.0
         }
       },
@@ -65700,7 +65405,6 @@
             "2026-10-05": 8,
             "2026-10-04": 3,
             "2026-10-03": 7,
-            "2026-10-02": 1,
             "2026-10-15": 2,
             "2026-10-14": 3,
             "2026-10-13": 2,
@@ -65734,6 +65438,7 @@
             "2026-11-09": 4,
             "2026-11-08": 2,
             "2026-11-07": 6,
+            "2026-11-21": 6,
             "2026-11-20": 2,
             "2026-11-19": 2,
             "2026-11-18": 4,
@@ -65746,7 +65451,6 @@
             "2026-11-25": 5,
             "2026-11-24": 8,
             "2026-11-22": 5,
-            "2026-11-21": 6,
             "2026-12-04": 1,
             "2026-12-03": 3,
             "2026-12-02": 9,
@@ -65760,6 +65464,7 @@
             "2026-12-08": 6,
             "2026-12-07": 10,
             "2026-12-05": 1,
+            "2026-12-19": 6,
             "2026-12-18": 5,
             "2026-12-17": 4,
             "2026-12-16": 6,
@@ -65773,8 +65478,7 @@
             "2026-12-22": 4,
             "2026-12-21": 3,
             "2026-12-20": 12,
-            "2026-12-19": 6,
-            "2026-12-31": 3,
+            "2026-12-31": 4,
             "2026-12-30": 4,
             "2026-12-29": 9,
             "2026-12-28": 7,
@@ -65858,7 +65562,6 @@
               "2026-10-05": 0.0,
               "2026-10-04": 0.0,
               "2026-10-03": 0.0,
-              "2026-10-02": 0.0,
               "2026-10-15": 0.0,
               "2026-10-12": 0.0,
               "2026-10-10": 4000000.0,
@@ -65888,6 +65591,7 @@
               "2026-11-09": 0.0,
               "2026-11-08": 0.0,
               "2026-11-07": 0.0,
+              "2026-11-21": 0.0,
               "2026-11-20": 0.0,
               "2026-11-19": 0.0,
               "2026-11-18": 0.0,
@@ -65900,7 +65604,6 @@
               "2026-11-25": 0.0,
               "2026-11-24": 0.0,
               "2026-11-22": 0.0,
-              "2026-11-21": 0.0,
               "2026-11-29": 0.0,
               "2026-11-28": 0.0,
               "2026-12-22": 0.0,
@@ -65933,6 +65636,7 @@
               "2026-12-09": 625000.0,
               "2026-12-08": 0.0,
               "2026-12-07": 0.0,
+              "2026-12-19": 234000.0,
               "2026-12-18": 0.0,
               "2026-12-17": 0.0,
               "2026-12-16": 0.0,
@@ -65946,7 +65650,6 @@
               "2026-12-22": 0.0,
               "2026-12-21": 234000.0,
               "2026-12-20": 921000.0,
-              "2026-12-19": 234000.0,
               "2026-12-31": 1250000.0,
               "2026-12-30": 5400000.0,
               "2026-12-29": 4628000.0,
@@ -66031,7 +65734,6 @@
               "2026-10-05": 5,
               "2026-10-04": 1,
               "2026-10-03": 3,
-              "2026-10-02": 1,
               "2026-10-15": 1,
               "2026-10-12": 3,
               "2026-10-10": 2,
@@ -66061,6 +65763,7 @@
               "2026-11-09": 3,
               "2026-11-08": 1,
               "2026-11-07": 5,
+              "2026-11-21": 5,
               "2026-11-20": 1,
               "2026-11-19": 1,
               "2026-11-18": 2,
@@ -66073,7 +65776,6 @@
               "2026-11-25": 2,
               "2026-11-24": 3,
               "2026-11-22": 4,
-              "2026-11-21": 5,
               "2026-11-29": 1,
               "2026-11-28": 1,
               "2026-12-22": 1,
@@ -66106,6 +65808,7 @@
               "2026-12-09": 5,
               "2026-12-08": 5,
               "2026-12-07": 6,
+              "2026-12-19": 6,
               "2026-12-18": 1,
               "2026-12-17": 2,
               "2026-12-16": 3,
@@ -66119,8 +65822,7 @@
               "2026-12-22": 1,
               "2026-12-21": 3,
               "2026-12-20": 10,
-              "2026-12-19": 6,
-              "2026-12-31": 3,
+              "2026-12-31": 4,
               "2026-12-30": 4,
               "2026-12-29": 4,
               "2026-12-27": 2,
@@ -66204,7 +65906,6 @@
               "2026-10-05": 0.0,
               "2026-10-04": 0.0,
               "2026-10-03": 0.0,
-              "2026-10-02": 0.0,
               "2026-10-15": 0.0,
               "2026-10-12": 0.0,
               "2026-10-10": 0.0,
@@ -66234,6 +65935,7 @@
               "2026-11-09": 0.0,
               "2026-11-08": 0.0,
               "2026-11-07": 0.0,
+              "2026-11-21": 0.0,
               "2026-11-20": 0.0,
               "2026-11-19": 0.0,
               "2026-11-18": 0.0,
@@ -66246,7 +65948,6 @@
               "2026-11-25": 0.0,
               "2026-11-24": 0.0,
               "2026-11-22": 0.0,
-              "2026-11-21": 0.0,
               "2026-11-29": 0.0,
               "2026-11-28": 0.0,
               "2026-12-22": 0.0,
@@ -66279,6 +65980,7 @@
               "2026-12-09": 211505.0,
               "2026-12-08": 62840.0,
               "2026-12-07": 0.0,
+              "2026-12-19": 43129.0,
               "2026-12-18": 0.0,
               "2026-12-17": 0.0,
               "2026-12-16": 0.0,
@@ -66292,7 +65994,6 @@
               "2026-12-22": 0.0,
               "2026-12-21": 43129.0,
               "2026-12-20": 192227.0,
-              "2026-12-19": 43129.0,
               "2026-12-31": 311848.0,
               "2026-12-30": 1467486.0,
               "2026-12-29": 1100248.0,
@@ -66311,7 +66012,6 @@
                 "2026-10-05": 7,
                 "2026-10-04": 2,
                 "2026-10-03": 6,
-                "2026-10-02": 1,
                 "2026-10-15": 2,
                 "2026-10-14": 2,
                 "2026-10-13": 1,
@@ -66344,6 +66044,7 @@
                 "2026-11-09": 4,
                 "2026-11-08": 1,
                 "2026-11-07": 6,
+                "2026-11-21": 6,
                 "2026-11-20": 1,
                 "2026-11-19": 2,
                 "2026-11-18": 3,
@@ -66356,7 +66057,6 @@
                 "2026-11-25": 4,
                 "2026-11-24": 7,
                 "2026-11-22": 4,
-                "2026-11-21": 6,
                 "2026-12-04": 1,
                 "2026-12-03": 3,
                 "2026-12-02": 7,
@@ -66370,6 +66070,7 @@
                 "2026-12-08": 5,
                 "2026-12-07": 10,
                 "2026-12-05": 1,
+                "2026-12-19": 6,
                 "2026-12-18": 4,
                 "2026-12-17": 4,
                 "2026-12-16": 6,
@@ -66383,8 +66084,7 @@
                 "2026-12-22": 4,
                 "2026-12-21": 3,
                 "2026-12-20": 11,
-                "2026-12-19": 6,
-                "2026-12-31": 3,
+                "2026-12-31": 4,
                 "2026-12-30": 4,
                 "2026-12-29": 9,
                 "2026-12-28": 6,
@@ -66400,7 +66100,6 @@
                   "2026-10-05": 0.0,
                   "2026-10-04": 0.0,
                   "2026-10-03": 0.0,
-                  "2026-10-02": 0.0,
                   "2026-10-15": 0.0,
                   "2026-10-12": 0.0,
                   "2026-10-10": 4000000.0,
@@ -66429,6 +66128,7 @@
                   "2026-11-09": 0.0,
                   "2026-11-08": 0.0,
                   "2026-11-07": 0.0,
+                  "2026-11-21": 0.0,
                   "2026-11-20": 0.0,
                   "2026-11-19": 0.0,
                   "2026-11-18": 0.0,
@@ -66441,7 +66141,6 @@
                   "2026-11-25": 0.0,
                   "2026-11-24": 0.0,
                   "2026-11-22": 0.0,
-                  "2026-11-21": 0.0,
                   "2026-11-29": 0.0,
                   "2026-11-28": 0.0,
                   "2026-12-22": 0.0,
@@ -66527,6 +66226,7 @@
                   "2026-12-09": 0.0,
                   "2026-12-08": 0.0,
                   "2026-12-07": 0.0,
+                  "2026-12-19": 234000.0,
                   "2026-12-18": 0.0,
                   "2026-12-17": 0.0,
                   "2026-12-16": 0.0,
@@ -66540,7 +66240,6 @@
                   "2026-12-22": 0.0,
                   "2026-12-21": 234000.0,
                   "2026-12-20": 468000.0,
-                  "2026-12-19": 234000.0,
                   "2026-12-31": 1250000.0,
                   "2026-12-30": 5400000.0,
                   "2026-12-29": 4628000.0,
@@ -66557,7 +66256,6 @@
                   "2026-10-05": 0.0,
                   "2026-10-04": 0.0,
                   "2026-10-03": 0.0,
-                  "2026-10-02": 0.0,
                   "2026-10-15": 0.0,
                   "2026-10-12": 0.0,
                   "2026-10-10": 0.0,
@@ -66586,6 +66284,7 @@
                   "2026-11-09": 0.0,
                   "2026-11-08": 0.0,
                   "2026-11-07": 0.0,
+                  "2026-11-21": 0.0,
                   "2026-11-20": 0.0,
                   "2026-11-19": 0.0,
                   "2026-11-18": 0.0,
@@ -66598,7 +66297,6 @@
                   "2026-11-25": 0.0,
                   "2026-11-24": 0.0,
                   "2026-11-22": 0.0,
-                  "2026-11-21": 0.0,
                   "2026-11-29": 0.0,
                   "2026-11-28": 0.0,
                   "2026-12-22": 0.0,
@@ -66684,6 +66382,7 @@
                   "2026-12-09": 0.0,
                   "2026-12-08": 0.0,
                   "2026-12-07": 0.0,
+                  "2026-12-19": 43129.0,
                   "2026-12-18": 0.0,
                   "2026-12-17": 0.0,
                   "2026-12-16": 0.0,
@@ -66697,7 +66396,6 @@
                   "2026-12-22": 0.0,
                   "2026-12-21": 43129.0,
                   "2026-12-20": 86258.0,
-                  "2026-12-19": 43129.0,
                   "2026-12-31": 311848.0,
                   "2026-12-30": 1467486.0,
                   "2026-12-29": 1100248.0,
@@ -88137,7 +87835,7 @@
     {
       "order_id": 227774,
       "phone9": "977477460",
-      "status": 2,
+      "status": 3,
       "inserted_at": "2026-12-25T08:07:03.030381",
       "vn_date": "2026-12-25",
       "cod": 114000.0,
@@ -90621,7 +90319,7 @@
     {
       "order_id": 225327,
       "phone9": "395515555",
-      "status": 2,
+      "status": 3,
       "inserted_at": "2026-12-21T02:53:43.183219",
       "vn_date": "2026-12-21",
       "cod": 194000.0,
@@ -93303,7 +93001,7 @@
     {
       "order_id": 228363,
       "phone9": "919031699",
-      "status": 2,
+      "status": 3,
       "inserted_at": "2026-12-27T04:47:39.995416",
       "vn_date": "2026-12-27",
       "cod": 194000.0,
@@ -114390,7 +114088,7 @@
     {
       "order_id": 229202,
       "phone9": "909091999",
-      "status": 2,
+      "status": 3,
       "inserted_at": "2026-12-30T02:33:57.869956",
       "vn_date": "2026-12-30",
       "cod": 194000.0,
@@ -116503,6 +116201,15 @@
       "source_name": "Zalo OA"
     },
     {
+      "order_id": "WOO26589",
+      "phone9": "979633456",
+      "status": 6,
+      "inserted_at": "2026-10-16T13:33:14.000000",
+      "vn_date": "2026-10-16",
+      "cod": 1300000.0,
+      "source_name": "Zalo OA"
+    },
+    {
       "order_id": 176813,
       "phone9": "912568767",
       "status": 3,
@@ -116571,15 +116278,6 @@
       "status": 3,
       "inserted_at": "2026-10-17T04:45:29.901906",
       "vn_date": "2026-10-17",
-      "cod": 1300000.0,
-      "source_name": "Zalo OA"
-    },
-    {
-      "order_id": "WOO26589",
-      "phone9": "979633456",
-      "status": 6,
-      "inserted_at": "2026-10-16T13:33:14.000000",
-      "vn_date": "2026-10-16",
       "cod": 1300000.0,
       "source_name": "Zalo OA"
     },
@@ -117871,15 +117569,6 @@
       "source_name": "Facebook"
     },
     {
-      "order_id": 169754,
-      "phone9": "911557166",
-      "status": 6,
-      "inserted_at": "2026-10-02T15:48:21.477678",
-      "vn_date": "2026-10-02",
-      "cod": 0.0,
-      "source_name": "Facebook"
-    },
-    {
       "order_id": 176735,
       "phone9": "336114868",
       "status": 3,
@@ -118039,6 +117728,33 @@
       "inserted_at": "2026-10-10T04:20:09.279067",
       "vn_date": "2026-10-10",
       "cod": 213000.0,
+      "source_name": "Facebook"
+    },
+    {
+      "order_id": 182938,
+      "phone9": "393686808",
+      "status": 6,
+      "inserted_at": "2026-10-23T16:19:56.986756",
+      "vn_date": "2026-10-23",
+      "cod": 0.0,
+      "source_name": "Facebook"
+    },
+    {
+      "order_id": 182899,
+      "phone9": "964355399",
+      "status": 6,
+      "inserted_at": "2026-10-23T14:52:47.145805",
+      "vn_date": "2026-10-23",
+      "cod": 0.0,
+      "source_name": "Facebook"
+    },
+    {
+      "order_id": 182859,
+      "phone9": "917381636",
+      "status": 6,
+      "inserted_at": "2026-10-23T13:44:33.565929",
+      "vn_date": "2026-10-23",
+      "cod": 0.0,
       "source_name": "Facebook"
     },
     {
@@ -119194,29 +118910,11 @@
       "source_name": "Facebook"
     },
     {
-      "order_id": 182938,
-      "phone9": "393686808",
+      "order_id": 189768,
+      "phone9": "907779839",
       "status": 6,
-      "inserted_at": "2026-10-23T16:19:56.986756",
-      "vn_date": "2026-10-23",
-      "cod": 0.0,
-      "source_name": "Facebook"
-    },
-    {
-      "order_id": 182899,
-      "phone9": "964355399",
-      "status": 6,
-      "inserted_at": "2026-10-23T14:52:47.145805",
-      "vn_date": "2026-10-23",
-      "cod": 0.0,
-      "source_name": "Facebook"
-    },
-    {
-      "order_id": 182859,
-      "phone9": "917381636",
-      "status": 6,
-      "inserted_at": "2026-10-23T13:44:33.565929",
-      "vn_date": "2026-10-23",
+      "inserted_at": "2026-11-06T14:40:43.945765",
+      "vn_date": "2026-11-06",
       "cod": 0.0,
       "source_name": "Facebook"
     },
@@ -119388,6 +119086,15 @@
       "status": 6,
       "inserted_at": "2026-10-31T02:48:01.027368",
       "vn_date": "2026-10-31",
+      "cod": 0.0,
+      "source_name": "Facebook"
+    },
+    {
+      "order_id": 194341,
+      "phone9": "339653674",
+      "status": 6,
+      "inserted_at": "2026-11-13T15:22:06.649754",
+      "vn_date": "2026-11-13",
       "cod": 0.0,
       "source_name": "Facebook"
     },
@@ -119698,11 +119405,11 @@
       "source_name": "Facebook"
     },
     {
-      "order_id": 189768,
-      "phone9": "907779839",
+      "order_id": 198752,
+      "phone9": "582196843",
       "status": 6,
-      "inserted_at": "2026-11-06T14:40:43.945765",
-      "vn_date": "2026-11-06",
+      "inserted_at": "2026-11-20T23:53:54.521314",
+      "vn_date": "2026-11-21",
       "cod": 0.0,
       "source_name": "Facebook"
     },
@@ -119941,11 +119648,11 @@
       "source_name": "Facebook"
     },
     {
-      "order_id": 194341,
-      "phone9": "339653674",
+      "order_id": 202749,
+      "phone9": "335439043",
       "status": 6,
-      "inserted_at": "2026-11-13T15:22:06.649754",
-      "vn_date": "2026-11-13",
+      "inserted_at": "2026-11-27T14:01:54.266611",
+      "vn_date": "2026-11-27",
       "cod": 0.0,
       "source_name": "Facebook"
     },
@@ -120206,15 +119913,6 @@
       "phone9": "912000427",
       "status": 6,
       "inserted_at": "2026-11-21T01:54:32.542617",
-      "vn_date": "2026-11-21",
-      "cod": 0.0,
-      "source_name": "Facebook"
-    },
-    {
-      "order_id": 198752,
-      "phone9": "582196843",
-      "status": 6,
-      "inserted_at": "2026-11-20T23:53:54.521314",
       "vn_date": "2026-11-21",
       "cod": 0.0,
       "source_name": "Facebook"
@@ -120535,15 +120233,6 @@
       "source_name": "Facebook"
     },
     {
-      "order_id": 202749,
-      "phone9": "335439043",
-      "status": 6,
-      "inserted_at": "2026-11-27T14:01:54.266611",
-      "vn_date": "2026-11-27",
-      "cod": 0.0,
-      "source_name": "Facebook"
-    },
-    {
       "order_id": 214327,
       "phone9": "888111595",
       "status": 0,
@@ -120838,6 +120527,15 @@
       "inserted_at": "2026-12-05T00:21:04.635845",
       "vn_date": "2026-12-05",
       "cod": 1100000.0,
+      "source_name": "Facebook"
+    },
+    {
+      "order_id": 223414,
+      "phone9": "963151687",
+      "status": 0,
+      "inserted_at": "2026-12-18T23:11:35.154589",
+      "vn_date": "2026-12-19",
+      "cod": 0.0,
       "source_name": "Facebook"
     },
     {
@@ -121561,11 +121259,11 @@
       "source_name": "Facebook"
     },
     {
-      "order_id": 223414,
-      "phone9": "963151687",
+      "order_id": 229553,
+      "phone9": "922933581",
       "status": 0,
-      "inserted_at": "2026-12-18T23:11:35.154589",
-      "vn_date": "2026-12-19",
+      "inserted_at": "2026-12-31T16:56:40.072882",
+      "vn_date": "2026-12-31",
       "cod": 0.0,
       "source_name": "Facebook"
     },
